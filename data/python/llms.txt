@@ -1,46 +1,34 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-11-27.
+> Uncontaminated bugs merged after 2026-11-28.
 
-### [Under-Research-Labs/SNAGLINE] fix(adapters): accept and forward intent in observe_openai_call and observe_anthropic_call
-- **Base Commit:** `9ceb7b56616cfd35320d33dac0b0c562c3327ca1`
-- **Solution PR:** https://github.com/Under-Research-Labs/SNAGLINE/pull/784
+### [tropicalbee/WorksFr] fix(frontend): show full bookmarklet guide on the hosted site
+- **Base Commit:** `6ed104085131700cbd08e269dd99e1f59ed96cf4`
+- **Solution PR:** https://github.com/tropicalbee/WorksFr/pull/3
 
-### [sktime/skpro] [BUG] Fix Pareto _pdf and _log_pdf returning nonzero values outside support
-- **Base Commit:** `8790aeebad5a597a36d3b3e8299cd111824727bc`
-- **Solution PR:** https://github.com/sktime/skpro/pull/968
+### [tile-ai/tilelang] [CI] Fix release asset JSON parsing in nightly wheel publishing
+- **Base Commit:** `b4c675972ebeb956b2408bd5c3bf39100c6a9fbf`
+- **Solution PR:** https://github.com/tile-ai/tilelang/pull/4488
 
-### [eh-homelab/ScadBuddy] fix(camera): a lost path whose source does not validate reports stopped
-- **Base Commit:** `eb415b74b5bacede8a234ceedbd519b95738820a`
-- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/8369
+### [neuml/txtai] Exit the console at the end of input
+- **Base Commit:** `95409a29342a77878bb2bced248df5ae2035316e`
+- **Solution PR:** https://github.com/neuml/txtai/pull/1729
 
-### [eh-homelab/ScadBuddy] fix(inventory): an ended unit's status select asks for a status; a golden skips with its test (#8256)
-- **Base Commit:** `eb415b74b5bacede8a234ceedbd519b95738820a`
-- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/8492
+### [neuml/txtai] Delete ids when only subindexes are enabled
+- **Base Commit:** `95409a29342a77878bb2bced248df5ae2035316e`
+- **Solution PR:** https://github.com/neuml/txtai/pull/1726
 
-### [eh-homelab/ScadBuddy] fix(inventory): a non-retryable failure ends the operation's record failed (#8256)
-- **Base Commit:** `eb415b74b5bacede8a234ceedbd519b95738820a`
-- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/8490
+### [The-PR-Agent/pr-agent] fix(mosaico): accept the documented @json bearer-token form at startup
+- **Base Commit:** `4111f603179195be6cc829c1a9990e2b422b71e3`
+- **Solution PR:** https://github.com/The-PR-Agent/pr-agent/pull/5198
 
-### [eh-homelab/ScadBuddy] fix(inventory): an item with no source is manual and an empty source is 422, as in Python (#8256)
-- **Base Commit:** `eb415b74b5bacede8a234ceedbd519b95738820a`
-- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/8488
+### [The-PR-Agent/pr-agent] fix(yaml): recover tilde YAML blocks embedded in prose
+- **Base Commit:** `97de097459a45954887806792427219827d00009`
+- **Solution PR:** https://github.com/The-PR-Agent/pr-agent/pull/5176
 
-### [Under-Research-Labs/SNAGLINE] fix(cli): forward agent identity during security evaluation
-- **Base Commit:** `bf60c2d18e152a869cf1854436e6367a55c4053a`
-- **Solution PR:** https://github.com/Under-Research-Labs/SNAGLINE/pull/818
+### [eh-homelab/ScadBuddy] fix(fleetd): a refused re-register is the machine's failure, not the session's refusal (#8804)
+- **Base Commit:** `1a82903e386d4161b6a61dcb136ce16135061f6f`
+- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/8875
 
-### [eh-homelab/ScadBuddy] fix(inventory): Registry.Implement panics on a handler the catalog lacks (#8256)
-- **Base Commit:** `eb415b74b5bacede8a234ceedbd519b95738820a`
-- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/8487
-
-### [HKUDS/DeepTutor] fix(reading): preserve original extensions on long multilingual filenames
-- **Base Commit:** `32acc5889ab65ffeb0b9d13f3da77c939c61b871`
-- **Solution PR:** https://github.com/HKUDS/DeepTutor/pull/2780
-
-### [EinSofINTEREST/Aaestro] [FIX#729] 종결 상태 없이 끊긴 A2A 응답을 재시도 불가 A2A_003 으로 분류하기
-- **Base Commit:** `0c7a0d62db56bda09532dcd72cbbbd67f0f564d7`
-- **Solution PR:** https://github.com/EinSofINTEREST/Aaestro/pull/751
-
-### [XTM-One-Platform/xtm-one] fix(ctem): drop a kept gate answer older than the gate's current ask (#2779)
-- **Base Commit:** `3835cf68395a05901a5a8633c1621e4bc9c4c39e`
-- **Solution PR:** https://github.com/XTM-One-Platform/xtm-one/pull/2783
+### [neuml/txtai] Fix typos and outdated links in the documentation
+- **Base Commit:** `95409a29342a77878bb2bced248df5ae2035316e`
+- **Solution PR:** https://github.com/neuml/txtai/pull/1725

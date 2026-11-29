@@ -1,18 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-11-27.
+> Uncontaminated bugs merged after 2026-11-28.
 
-### [usadamasa/agents-daemon] 依存図で辺でつながる区切りどうしを寄せて並べる
-- **Base Commit:** `7dc1321c46d0438ab54ddad72858beb86b16802a`
-- **Solution PR:** https://github.com/usadamasa/agents-daemon/pull/766
+### [Chemaclass/agnostic-ai] fix(commands): note a command field a tool's command file drops
+- **Base Commit:** `b4bd3947cd1d04559a51d18bfcd7cf9cdff0b460`
+- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4177
 
-### [opensro-dev/opensro] fix(server): Gori exchanges every Magic Pop result card in one talk
-- **Base Commit:** `f068154050a45cb07114ad7a986e904916b57317`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/4825
+### [yldm-tech/Kando] fix(player): count a film's words off the UI goroutine
+- **Base Commit:** `1e4356752e96bff57eee4512ee4ef68b83e213fd`
+- **Solution PR:** https://github.com/yldm-tech/Kando/pull/567
 
-### [opensro-dev/opensro] fix(server): Floor 6 stage monsters nested elsewhere keep their tactics (#4817)
-- **Base Commit:** `1c01aa9190712b3ebe4b2c4312e992c52e9a6c57`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/4818
+### [Chemaclass/agnostic-ai] fix(commands): report only populated fields sync omits
+- **Base Commit:** `919326e8e548cf3b513add2bae106ff44a1e5d79`
+- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4180
 
-### [opensro-dev/opensro] fix(server): Floor 5's exits lead where the drawn portal order stands them (#4814)
-- **Base Commit:** `0b3be3ecafdd8a41891a0c5034550666564cb092`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/4816
+### [ModAVD/ModAVDManager] 诊断模式切换不再把正在退出的旧 logcat 客户端当成外部采集；修两项偶发失败的测试
+- **Base Commit:** `4d9860be945dd3d54feda561da7c69e9f794034b`
+- **Solution PR:** https://github.com/ModAVD/ModAVDManager/pull/226
+
+### [nsgo-dev/nsgo] fix(windows): draw nothing of a partial frame whose areas lie outside the window
+- **Base Commit:** `fb0d3befdbe0f47d87670b27f0673c2f648bf952`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/2764
+
+### [xdoubleu/tools.xdoubleu.com] wardcase: accept Apple container 1.6 or newer
+- **Base Commit:** `1287b97dd0903f8c5ccb0dd8957b8c9abde54d48`
+- **Solution PR:** https://github.com/xdoubleu/tools.xdoubleu.com/pull/3572
+
+### [signal18/replication-manager] Support chat state: GWARN026 renumbered GWARN028
+- **Base Commit:** `8529cc31a1353d8ed22af23596d7532ccb5ef15d`
+- **Solution PR:** https://github.com/signal18/replication-manager/pull/2471

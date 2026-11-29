@@ -1,26 +1,26 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-11-27.
+> Uncontaminated bugs merged after 2026-11-28.
 
-### [krovomi/WorkPilot-AI] fix(release): run the REA audit on a Node.js the pin accepts
-- **Base Commit:** `202ef1180ede743fbee4acd0cf5a178fd4518670`
-- **Solution PR:** https://github.com/krovomi/WorkPilot-AI/pull/1386
+### [nvisycom/sdk-ts] fix: correct release link repo slugs and drop stale gitignore entry
+- **Base Commit:** `18fdba8ac5b36dc3774f22d50d1e0b931f7ba32e`
+- **Solution PR:** https://github.com/nvisycom/sdk-ts/pull/143
 
-### [three-feathers/agent-durbar] 001 T609: check-status-tooltip survives a window blur while the pointer rests on a pill
-- **Base Commit:** `f72c7062a6b8a3c70ae548b52362da3f0436bab5`
-- **Solution PR:** https://github.com/three-feathers/agent-durbar/pull/2179
+### [krovomi/WorkPilot-AI] fix(server): a request acts with its account's platform role as it is now
+- **Base Commit:** `ed2affe6a1c40e4049a45bdd5c03445e51f8c6f3`
+- **Solution PR:** https://github.com/krovomi/WorkPilot-AI/pull/1457
 
-### [MerciHanrim/loop-studio] Lint: LoopEdge holds the L2 badge's place for a step in state; cap 56 -> 50 (#625 item 5)
-- **Base Commit:** `06e9f73a5f8b59b6a7fb50f9e759ac183aa5ba63`
-- **Solution PR:** https://github.com/MerciHanrim/loop-studio/pull/719
+### [krovomi/WorkPilot-AI] fix(streaming): the streaming server main starts admits the app's own page
+- **Base Commit:** `036afd43dfaaad3ba209ce9636817855805bdf89`
+- **Solution PR:** https://github.com/krovomi/WorkPilot-AI/pull/1456
 
-### [UmTioAii/ASTRO-Harness] test: wait for the aborted child to die instead of a fixed window
-- **Base Commit:** `35ddc5c301a8c9beee47df00d0628c0f060e8604`
-- **Solution PR:** https://github.com/UmTioAii/ASTRO-Harness/pull/698
+### [x-real-ip/open-nutrilog] Move the trend weight by day, so weekly weigh-ins don't lag behind
+- **Base Commit:** `d8f73502e79e99523f2c1631ebd1abe411e5d8a1`
+- **Solution PR:** https://github.com/x-real-ip/open-nutrilog/pull/37
 
-### [seira-bot/seira] Check the digest of the Microsoft Store CLI before the job uses a credential
-- **Base Commit:** `8d8147fc33e779e6a28c5fbe8ba8dd57f2507246`
-- **Solution PR:** https://github.com/seira-bot/seira/pull/713
+### [tokama-dev/tokama] fix(desktop): Esc in a typed Request changes note keeps the note and the drawer
+- **Base Commit:** `6b0025b484297685f36d7ef7c19d29504039771f`
+- **Solution PR:** https://github.com/tokama-dev/tokama/pull/530
 
-### [storybookjs/storybook] CLI: Fail init on a closed stdin and skip the Playwright question without a terminal
-- **Base Commit:** `f5eb21772bbdc939a0f9cab5c8a21c85fa281de6`
-- **Solution PR:** https://github.com/storybookjs/storybook/pull/37814
+### [MANGKONYOK/cafe-queue-services] CDX-01: call-next selects only the requested counter's WAITING tickets
+- **Base Commit:** `56f281e77537225c919dfa08f1992a53fb2205d0`
+- **Solution PR:** https://github.com/MANGKONYOK/cafe-queue-services/pull/30
