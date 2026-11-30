@@ -1,30 +1,26 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-11-28.
+> Uncontaminated bugs merged after 2026-11-29.
 
-### [Chemaclass/agnostic-ai] fix(commands): note a command field a tool's command file drops
-- **Base Commit:** `b4bd3947cd1d04559a51d18bfcd7cf9cdff0b460`
-- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4177
+### [zakiego/palui] fix(config)!: refuse a short or placeholder MASTER_KEY at start in production
+- **Base Commit:** `e50ad318992324149efb8b61983f774ba8937561`
+- **Solution PR:** https://github.com/zakiego/palui/pull/79
 
-### [yldm-tech/Kando] fix(player): count a film's words off the UI goroutine
-- **Base Commit:** `1e4356752e96bff57eee4512ee4ef68b83e213fd`
-- **Solution PR:** https://github.com/yldm-tech/Kando/pull/567
+### [autobrr/qui] fix(proxy): stop non-POST writes from skipping proxy checks
+- **Base Commit:** `c375853009d3fa4dd6605352a9a0213513fccf86`
+- **Solution PR:** https://github.com/autobrr/qui/pull/4806
 
-### [Chemaclass/agnostic-ai] fix(commands): report only populated fields sync omits
-- **Base Commit:** `919326e8e548cf3b513add2bae106ff44a1e5d79`
-- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4180
+### [calbebop/batesian] fix(a2a): redact card and task report URLs
+- **Base Commit:** `e3e710ea1093ab3a7b5d2182516a4ed62efd88bf`
+- **Solution PR:** https://github.com/calbebop/batesian/pull/701
 
-### [ModAVD/ModAVDManager] 诊断模式切换不再把正在退出的旧 logcat 客户端当成外部采集；修两项偶发失败的测试
-- **Base Commit:** `4d9860be945dd3d54feda561da7c69e9f794034b`
-- **Solution PR:** https://github.com/ModAVD/ModAVDManager/pull/226
+### [mongodb/mongo-go-driver] Merge release/2.10 into master
+- **Base Commit:** `0b146289fd1c92194caec4a45527eea240ae4951`
+- **Solution PR:** https://github.com/mongodb/mongo-go-driver/pull/2740
 
-### [nsgo-dev/nsgo] fix(windows): draw nothing of a partial frame whose areas lie outside the window
-- **Base Commit:** `fb0d3befdbe0f47d87670b27f0673c2f648bf952`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/2764
+### [Silo-Server/silo-server] fix(web): show unmatched items' type and status in the interface language
+- **Base Commit:** `7082df5a687c730e8714052050ed474a7108b58e`
+- **Solution PR:** https://github.com/Silo-Server/silo-server/pull/5023
 
-### [xdoubleu/tools.xdoubleu.com] wardcase: accept Apple container 1.6 or newer
-- **Base Commit:** `1287b97dd0903f8c5ccb0dd8957b8c9abde54d48`
-- **Solution PR:** https://github.com/xdoubleu/tools.xdoubleu.com/pull/3572
-
-### [signal18/replication-manager] Support chat state: GWARN026 renumbered GWARN028
-- **Base Commit:** `8529cc31a1353d8ed22af23596d7532ccb5ef15d`
-- **Solution PR:** https://github.com/signal18/replication-manager/pull/2471
+### [Silo-Server/silo-server] fix(web): let a scheduled task's breadcrumb wrap at large text
+- **Base Commit:** `bc17dc056d587d20a1387c4c00b782c1e77a8e36`
+- **Solution PR:** https://github.com/Silo-Server/silo-server/pull/5643

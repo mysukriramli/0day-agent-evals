@@ -1,26 +1,26 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-11-28.
+> Uncontaminated bugs merged after 2026-11-29.
 
-### [nvisycom/sdk-ts] fix: correct release link repo slugs and drop stale gitignore entry
-- **Base Commit:** `18fdba8ac5b36dc3774f22d50d1e0b931f7ba32e`
-- **Solution PR:** https://github.com/nvisycom/sdk-ts/pull/143
+### [morluto/rea] fix(artifacts): normalize Godot PCK member paths for extraction
+- **Base Commit:** `4886a406f9c86f7a286ea20cc1a9b46c2bfd3913`
+- **Solution PR:** https://github.com/morluto/rea/pull/8810
 
-### [krovomi/WorkPilot-AI] fix(server): a request acts with its account's platform role as it is now
-- **Base Commit:** `ed2affe6a1c40e4049a45bdd5c03445e51f8c6f3`
-- **Solution PR:** https://github.com/krovomi/WorkPilot-AI/pull/1457
+### [BabylonJS/Babylon.js] WebGPU: wait for the clear quad during initialization
+- **Base Commit:** `91869d024cb8399558360d53c61e9a72c0453c1d`
+- **Solution PR:** https://github.com/BabylonJS/Babylon.js/pull/19249
 
-### [krovomi/WorkPilot-AI] fix(streaming): the streaming server main starts admits the app's own page
-- **Base Commit:** `036afd43dfaaad3ba209ce9636817855805bdf89`
-- **Solution PR:** https://github.com/krovomi/WorkPilot-AI/pull/1456
+### [open-mercato/open-mercato] test(configs): match the icon-based inactive integration badge in TC-CONF-009
+- **Base Commit:** `5bc43e26d9f69993e1d05d8394ea72801017a530`
+- **Solution PR:** https://github.com/open-mercato/open-mercato/pull/11290
 
-### [x-real-ip/open-nutrilog] Move the trend weight by day, so weekly weigh-ins don't lag behind
-- **Base Commit:** `d8f73502e79e99523f2c1631ebd1abe411e5d8a1`
-- **Solution PR:** https://github.com/x-real-ip/open-nutrilog/pull/37
+### [dpologdvinity/daydaze] fix(avatar): level the shoulder-length hair texture so the crown is not pale
+- **Base Commit:** `92bd64033c8265ce68e2afc2284f0e23c4683e72`
+- **Solution PR:** https://github.com/dpologdvinity/daydaze/pull/584
 
-### [tokama-dev/tokama] fix(desktop): Esc in a typed Request changes note keeps the note and the drawer
-- **Base Commit:** `6b0025b484297685f36d7ef7c19d29504039771f`
-- **Solution PR:** https://github.com/tokama-dev/tokama/pull/530
+### [nuxt-modules/mcp-toolkit] fix(module): declare @nuxt/devtools-kit dependency
+- **Base Commit:** `effd6f73f277d581c25a5013cd804f01d1c64cd3`
+- **Solution PR:** https://github.com/nuxt-modules/mcp-toolkit/pull/438
 
-### [MANGKONYOK/cafe-queue-services] CDX-01: call-next selects only the requested counter's WAITING tickets
-- **Base Commit:** `56f281e77537225c919dfa08f1992a53fb2205d0`
-- **Solution PR:** https://github.com/MANGKONYOK/cafe-queue-services/pull/30
+### [betagouv/anssi-portail] Corrige l’affichage des icônes sur les boutons
+- **Base Commit:** `607422c3c8845ab95722a49436c0708dfeafd65c`
+- **Solution PR:** https://github.com/betagouv/anssi-portail/pull/2218

@@ -1,34 +1,26 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-11-28.
+> Uncontaminated bugs merged after 2026-11-29.
 
-### [tropicalbee/WorksFr] fix(frontend): show full bookmarklet guide on the hosted site
-- **Base Commit:** `6ed104085131700cbd08e269dd99e1f59ed96cf4`
-- **Solution PR:** https://github.com/tropicalbee/WorksFr/pull/3
+### [ANSER-Logistics/ANSER_AI_Logistics] fix(hoa-don): đặt trần số mục bảng thuế suất và bảng phí
+- **Base Commit:** `f20214355cb280949597826fef9f4300cd88a665`
+- **Solution PR:** https://github.com/ANSER-Logistics/ANSER_AI_Logistics/pull/298
 
-### [tile-ai/tilelang] [CI] Fix release asset JSON parsing in nightly wheel publishing
-- **Base Commit:** `b4c675972ebeb956b2408bd5c3bf39100c6a9fbf`
-- **Solution PR:** https://github.com/tile-ai/tilelang/pull/4488
+### [huntridge-labs/argus] fix: use / in check_version_refs paths on every OS
+- **Base Commit:** `9e6ecaabbafd86858929f6aef5eaeabbfdb195ee`
+- **Solution PR:** https://github.com/huntridge-labs/argus/pull/620
 
-### [neuml/txtai] Exit the console at the end of input
-- **Base Commit:** `95409a29342a77878bb2bced248df5ae2035316e`
-- **Solution PR:** https://github.com/neuml/txtai/pull/1729
+### [NMRLipids/FAIRMD_lipids] 565 fix intenisve tests windows
+- **Base Commit:** `8f7460865af29163c6f7f049d6d1bc28ca4bda07`
+- **Solution PR:** https://github.com/NMRLipids/FAIRMD_lipids/pull/566
 
-### [neuml/txtai] Delete ids when only subindexes are enabled
-- **Base Commit:** `95409a29342a77878bb2bced248df5ae2035316e`
-- **Solution PR:** https://github.com/neuml/txtai/pull/1726
+### [pfsensible/core] [pfsense_interface] Read the assignable ports with config_get_path()
+- **Base Commit:** `6c289731846e3dbec6d6e8e62f6792ee4359ed98`
+- **Solution PR:** https://github.com/pfsensible/core/pull/411
 
-### [The-PR-Agent/pr-agent] fix(mosaico): accept the documented @json bearer-token form at startup
-- **Base Commit:** `4111f603179195be6cc829c1a9990e2b422b71e3`
-- **Solution PR:** https://github.com/The-PR-Agent/pr-agent/pull/5198
+### [SeraphimSerapis/tool-eval-bench] fix(tests): use Windows-safe temp directory names in test_yaml_loader
+- **Base Commit:** `d1203b0e0c08548f87cf7adda1acd8029f1070b6`
+- **Solution PR:** https://github.com/SeraphimSerapis/tool-eval-bench/pull/373
 
-### [The-PR-Agent/pr-agent] fix(yaml): recover tilde YAML blocks embedded in prose
-- **Base Commit:** `97de097459a45954887806792427219827d00009`
-- **Solution PR:** https://github.com/The-PR-Agent/pr-agent/pull/5176
-
-### [eh-homelab/ScadBuddy] fix(fleetd): a refused re-register is the machine's failure, not the session's refusal (#8804)
-- **Base Commit:** `1a82903e386d4161b6a61dcb136ce16135061f6f`
-- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/8875
-
-### [neuml/txtai] Fix typos and outdated links in the documentation
-- **Base Commit:** `95409a29342a77878bb2bced248df5ae2035316e`
-- **Solution PR:** https://github.com/neuml/txtai/pull/1725
+### [arnavk2319/prod-rag-tool] test: include login and public metrics settings in the env var name set
+- **Base Commit:** `0c40b62755fe5c672ea7ee3aae20d737b86148ed`
+- **Solution PR:** https://github.com/arnavk2319/prod-rag-tool/pull/97
