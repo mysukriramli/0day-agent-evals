@@ -1,26 +1,42 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-11-29.
+> Uncontaminated bugs merged after 2026-11-30.
 
-### [morluto/rea] fix(artifacts): normalize Godot PCK member paths for extraction
-- **Base Commit:** `4886a406f9c86f7a286ea20cc1a9b46c2bfd3913`
-- **Solution PR:** https://github.com/morluto/rea/pull/8810
+### [gleanwork/mcp-server-tester] fix(evals): resolve unnamed AT-SPI actions by index
+- **Base Commit:** `c1cda78e8d1b07a9d7ed731eddc88186176cde6f`
+- **Solution PR:** https://github.com/gleanwork/mcp-server-tester/pull/640
 
-### [BabylonJS/Babylon.js] WebGPU: wait for the clear quad during initialization
-- **Base Commit:** `91869d024cb8399558360d53c61e9a72c0453c1d`
-- **Solution PR:** https://github.com/BabylonJS/Babylon.js/pull/19249
+### [Altitutor/altitutor-monorepo] fix(admin): handle malformed attachment uploads (DEV-441)
+- **Base Commit:** `dc9efb13a109bf8e4a608a0ce3bc17ba251550eb`
+- **Solution PR:** https://github.com/Altitutor/altitutor-monorepo/pull/459
 
-### [open-mercato/open-mercato] test(configs): match the icon-based inactive integration badge in TC-CONF-009
-- **Base Commit:** `5bc43e26d9f69993e1d05d8394ea72801017a530`
-- **Solution PR:** https://github.com/open-mercato/open-mercato/pull/11290
+### [theholocron/holocron] fix(cli): 🐛 the released-packages test does not sign its temporary commits
+- **Base Commit:** `8b57ba4b8d42b3071a8ee2f8f10c2433094e1995`
+- **Solution PR:** https://github.com/theholocron/holocron/pull/2811
 
-### [dpologdvinity/daydaze] fix(avatar): level the shoulder-length hair texture so the crown is not pale
-- **Base Commit:** `92bd64033c8265ce68e2afc2284f0e23c4683e72`
-- **Solution PR:** https://github.com/dpologdvinity/daydaze/pull/584
+### [oruga-ui/theme-tailwind] fix(notification): modified default variant & correct close icon position
+- **Base Commit:** `8019538fe21bf6ed7b17e422a9829c36bdeeb897`
+- **Solution PR:** https://github.com/oruga-ui/theme-tailwind/pull/32
 
-### [nuxt-modules/mcp-toolkit] fix(module): declare @nuxt/devtools-kit dependency
-- **Base Commit:** `effd6f73f277d581c25a5013cd804f01d1c64cd3`
-- **Solution PR:** https://github.com/nuxt-modules/mcp-toolkit/pull/438
+### [Tysonbb9/GroupB] Ask before logging out
+- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
+- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/231
 
-### [betagouv/anssi-portail] Corrige l’affichage des icônes sur les boutons
-- **Base Commit:** `607422c3c8845ab95722a49436c0708dfeafd65c`
-- **Solution PR:** https://github.com/betagouv/anssi-portail/pull/2218
+### [Tysonbb9/GroupB] Stop promising that saved hours already estimate for other students
+- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
+- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/230
+
+### [Tysonbb9/GroupB] Accept hours written without a leading zero, like .5
+- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
+- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/228
+
+### [Tysonbb9/GroupB] Call assignment hours 'Estimated hours' and say what to count
+- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
+- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/227
+
+### [Tysonbb9/GroupB] Keep the Add estimate box outside the area that opens an assignment's details
+- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
+- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/224
+
+### [Tysonbb9/GroupB] Say which field is missing when saving a new course without a code or name
+- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
+- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/223

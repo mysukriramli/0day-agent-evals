@@ -1,26 +1,34 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-11-29.
+> Uncontaminated bugs merged after 2026-11-30.
 
-### [zakiego/palui] fix(config)!: refuse a short or placeholder MASTER_KEY at start in production
-- **Base Commit:** `e50ad318992324149efb8b61983f774ba8937561`
-- **Solution PR:** https://github.com/zakiego/palui/pull/79
+### [safebucket/safebucket] fix: deployment env file
+- **Base Commit:** `8eac1f7c140c3fb97baec7901c5457260659134a`
+- **Solution PR:** https://github.com/safebucket/safebucket/pull/1535
 
-### [autobrr/qui] fix(proxy): stop non-POST writes from skipping proxy checks
-- **Base Commit:** `c375853009d3fa4dd6605352a9a0213513fccf86`
-- **Solution PR:** https://github.com/autobrr/qui/pull/4806
+### [safebucket/safebucket] fix: click outside doesn't close the dialog
+- **Base Commit:** `6562d714a20d3c9aea42af84c93dfab9bb195008`
+- **Solution PR:** https://github.com/safebucket/safebucket/pull/1534
 
-### [calbebop/batesian] fix(a2a): redact card and task report URLs
-- **Base Commit:** `e3e710ea1093ab3a7b5d2182516a4ed62efd88bf`
-- **Solution PR:** https://github.com/calbebop/batesian/pull/701
+### [TrueTickets/api-aggregator] 🐛 Preserve 204 status for gzip-accepting clients
+- **Base Commit:** `b4d5476ad3ebc02829a5db3a56f0cdda0d1a1068`
+- **Solution PR:** https://github.com/TrueTickets/api-aggregator/pull/14
 
-### [mongodb/mongo-go-driver] Merge release/2.10 into master
-- **Base Commit:** `0b146289fd1c92194caec4a45527eea240ae4951`
-- **Solution PR:** https://github.com/mongodb/mongo-go-driver/pull/2740
+### [Chemaclass/agnostic-ai] fix(ci): pin the unaffected tar 7 release
+- **Base Commit:** `c52bc77eecc928442b0e613b03e56dfcb2154878`
+- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4325
 
-### [Silo-Server/silo-server] fix(web): show unmatched items' type and status in the interface language
-- **Base Commit:** `7082df5a687c730e8714052050ed474a7108b58e`
-- **Solution PR:** https://github.com/Silo-Server/silo-server/pull/5023
+### [nwverse/persona] fix(node): avoid hijacking external runtime launchers into herdr agy panes (#20010)
+- **Base Commit:** `ba203350756dd5f5465e13ccf04d8359cfd9d53e`
+- **Solution PR:** https://github.com/nwverse/persona/pull/20012
 
-### [Silo-Server/silo-server] fix(web): let a scheduled task's breadcrumb wrap at large text
-- **Base Commit:** `bc17dc056d587d20a1387c4c00b782c1e77a8e36`
-- **Solution PR:** https://github.com/Silo-Server/silo-server/pull/5643
+### [team-loco/loco] fix(charts): keep loco.platform.service.name off workload telemetry
+- **Base Commit:** `37b5c63d2e50ee3ff5a4a2cc5b7d415c839def08`
+- **Solution PR:** https://github.com/team-loco/loco/pull/3971
+
+### [Netcracker/qubership-authz-agent] fix(deps): update module golang.org/x/oauth2 to v0.38.0
+- **Base Commit:** `319cce42e6e079cc105e4ea43fa2a9dccd335533`
+- **Solution PR:** https://github.com/Netcracker/qubership-authz-agent/pull/418
+
+### [JRpersonal/streborn] fix(phone): the volume on the phone remote follows a level set elsewhere, so + and - step from the speaker's real level
+- **Base Commit:** `fca73176b31d09332233009bc09a8785eaf86c82`
+- **Solution PR:** https://github.com/JRpersonal/streborn/pull/2216

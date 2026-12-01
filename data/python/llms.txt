@@ -1,26 +1,34 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-11-29.
+> Uncontaminated bugs merged after 2026-11-30.
 
-### [ANSER-Logistics/ANSER_AI_Logistics] fix(hoa-don): đặt trần số mục bảng thuế suất và bảng phí
-- **Base Commit:** `f20214355cb280949597826fef9f4300cd88a665`
-- **Solution PR:** https://github.com/ANSER-Logistics/ANSER_AI_Logistics/pull/298
+### [aeon-toolkit/aeon] [MNT] add regression tests for barycentre averaging with derivative distances
+- **Base Commit:** `776b887e2c0a602c773043ef613548c02ef73c60`
+- **Solution PR:** https://github.com/aeon-toolkit/aeon/pull/3937
 
-### [huntridge-labs/argus] fix: use / in check_version_refs paths on every OS
-- **Base Commit:** `9e6ecaabbafd86858929f6aef5eaeabbfdb195ee`
-- **Solution PR:** https://github.com/huntridge-labs/argus/pull/620
+### [generative-computing/mellea] fix: propagate backend_name to ModelOutputThunk generation hooks
+- **Base Commit:** `7cb4fa17cc31b02494cd30b0e79037c03228409a`
+- **Solution PR:** https://github.com/generative-computing/mellea/pull/1868
 
-### [NMRLipids/FAIRMD_lipids] 565 fix intenisve tests windows
-- **Base Commit:** `8f7460865af29163c6f7f049d6d1bc28ca4bda07`
-- **Solution PR:** https://github.com/NMRLipids/FAIRMD_lipids/pull/566
+### [sepandhaghighi/nafas] Fix convert_time formatting for hour-plus and rounded durations
+- **Base Commit:** `a2880e0ce5e83688f36d74e8bccdbd2359c2ce01`
+- **Solution PR:** https://github.com/sepandhaghighi/nafas/pull/222
 
-### [pfsensible/core] [pfsense_interface] Read the assignable ports with config_get_path()
-- **Base Commit:** `6c289731846e3dbec6d6e8e62f6792ee4359ed98`
-- **Solution PR:** https://github.com/pfsensible/core/pull/411
+### [pydantic/pydantic-ai] Return `-32002` (`Resource not found`) for unknown ACP sessions
+- **Base Commit:** `19d670a765b3182bd26ddba222a44c5531e2bc95`
+- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/15738
 
-### [SeraphimSerapis/tool-eval-bench] fix(tests): use Windows-safe temp directory names in test_yaml_loader
-- **Base Commit:** `d1203b0e0c08548f87cf7adda1acd8029f1070b6`
-- **Solution PR:** https://github.com/SeraphimSerapis/tool-eval-bench/pull/373
+### [ansible/ansible] get_url module: add support for ca_path
+- **Base Commit:** `cd313f0a8650ded36707a24e2bad61375f1214ce`
+- **Solution PR:** https://github.com/ansible/ansible/pull/87976
 
-### [arnavk2319/prod-rag-tool] test: include login and public metrics settings in the env var name set
-- **Base Commit:** `0c40b62755fe5c672ea7ee3aae20d737b86148ed`
-- **Solution PR:** https://github.com/arnavk2319/prod-rag-tool/pull/97
+### [angr/angr] Phoenix: Do not absorb the region head into an incomplete switch-case node.
+- **Base Commit:** `d8acea8808d46e76e6946e22e51d1670edab57ce`
+- **Solution PR:** https://github.com/angr/angr/pull/7878
+
+### [sixtyops/manager] fix(ui): say enabled in the Config help text
+- **Base Commit:** `c4baa4fe6b8ac7fb9cdfbebf348473c8beb8bd53`
+- **Solution PR:** https://github.com/sixtyops/manager/pull/942
+
+### [XTM-One-Platform/xtm-one] fix(tests): bound web chat stream waits by a hang guard, not a 5 s clock (#3380)
+- **Base Commit:** `70979b80cc474b10871e00fb1dd1b92de0064291`
+- **Solution PR:** https://github.com/XTM-One-Platform/xtm-one/pull/3381
