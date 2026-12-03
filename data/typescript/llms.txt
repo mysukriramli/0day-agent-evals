@@ -1,42 +1,26 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-11-30.
+> Uncontaminated bugs merged after 2026-12-02.
 
-### [gleanwork/mcp-server-tester] fix(evals): resolve unnamed AT-SPI actions by index
-- **Base Commit:** `c1cda78e8d1b07a9d7ed731eddc88186176cde6f`
-- **Solution PR:** https://github.com/gleanwork/mcp-server-tester/pull/640
+### [sahilsheikh-dev/WealthWise] fix(P45-C-R1-R2): promote linked Goal save fix
+- **Base Commit:** `0ccfbabd188982a375d1d2cea873889ec0b423e8`
+- **Solution PR:** https://github.com/sahilsheikh-dev/WealthWise/pull/723
 
-### [Altitutor/altitutor-monorepo] fix(admin): handle malformed attachment uploads (DEV-441)
-- **Base Commit:** `dc9efb13a109bf8e4a608a0ce3bc17ba251550eb`
-- **Solution PR:** https://github.com/Altitutor/altitutor-monorepo/pull/459
+### [yeomyeonggeori/internkim] fix: open a leave change with the reason the request was made with
+- **Base Commit:** `3568074f01fe1f4ec29cdc4e1d9caa817653d39a`
+- **Solution PR:** https://github.com/yeomyeonggeori/internkim/pull/3385
 
-### [theholocron/holocron] fix(cli): 🐛 the released-packages test does not sign its temporary commits
-- **Base Commit:** `8b57ba4b8d42b3071a8ee2f8f10c2433094e1995`
-- **Solution PR:** https://github.com/theholocron/holocron/pull/2811
+### [sahilsheikh-dev/WealthWise] fix(P45-C-R1-R2): save Goals with linked assets
+- **Base Commit:** `6eb16035c26b95b13d3f29294e17fa8e7a47a166`
+- **Solution PR:** https://github.com/sahilsheikh-dev/WealthWise/pull/722
 
-### [oruga-ui/theme-tailwind] fix(notification): modified default variant & correct close icon position
-- **Base Commit:** `8019538fe21bf6ed7b17e422a9829c36bdeeb897`
-- **Solution PR:** https://github.com/oruga-ui/theme-tailwind/pull/32
+### [live-here-6/live-here] #54 fix: 로컬 OAuth 프록시 Host 유지
+- **Base Commit:** `2368fbc91442c33ad52308a2045162e9966f523a`
+- **Solution PR:** https://github.com/live-here-6/live-here/pull/55
 
-### [Tysonbb9/GroupB] Ask before logging out
-- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
-- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/231
+### [docteur-turboss/trading-model] :bug:(k8s): vérifier les prérequis de deploy-k8s.sh après la lecture de -n
+- **Base Commit:** `a7fc0e03e8c2cf91b0173e27fe49b43deb0b2de8`
+- **Solution PR:** https://github.com/docteur-turboss/trading-model/pull/3324
 
-### [Tysonbb9/GroupB] Stop promising that saved hours already estimate for other students
-- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
-- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/230
-
-### [Tysonbb9/GroupB] Accept hours written without a leading zero, like .5
-- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
-- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/228
-
-### [Tysonbb9/GroupB] Call assignment hours 'Estimated hours' and say what to count
-- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
-- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/227
-
-### [Tysonbb9/GroupB] Keep the Add estimate box outside the area that opens an assignment's details
-- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
-- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/224
-
-### [Tysonbb9/GroupB] Say which field is missing when saving a new course without a code or name
-- **Base Commit:** `4c649ab3a4452e350d4f8c5aab8721852335bbc7`
-- **Solution PR:** https://github.com/Tysonbb9/GroupB/pull/223
+### [CodeWithCJ/SparkyFitness] fix(reports): include supplement nutrients in mini nutrition trends
+- **Base Commit:** `09d4539c108494565e16958ab264552af887ec70`
+- **Solution PR:** https://github.com/CodeWithCJ/SparkyFitness/pull/3953

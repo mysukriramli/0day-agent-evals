@@ -1,34 +1,34 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-11-30.
+> Uncontaminated bugs merged after 2026-12-02.
 
-### [safebucket/safebucket] fix: deployment env file
-- **Base Commit:** `8eac1f7c140c3fb97baec7901c5457260659134a`
-- **Solution PR:** https://github.com/safebucket/safebucket/pull/1535
+### [zakiego/palui] fix(chat): compact before a turn whose prompt cache has expired
+- **Base Commit:** `376767950abcab8d6386ffe1758fb887adcf529d`
+- **Solution PR:** https://github.com/zakiego/palui/pull/95
 
-### [safebucket/safebucket] fix: click outside doesn't close the dialog
-- **Base Commit:** `6562d714a20d3c9aea42af84c93dfab9bb195008`
-- **Solution PR:** https://github.com/safebucket/safebucket/pull/1534
+### [hakulab/wakatime-cli] fix(ai): parse Antigravity CLI file tool calls
+- **Base Commit:** `e8be0cb7ea487c9195bb23d81f6a5e61a00aef0c`
+- **Solution PR:** https://github.com/hakulab/wakatime-cli/pull/50
 
-### [TrueTickets/api-aggregator] 🐛 Preserve 204 status for gzip-accepting clients
-- **Base Commit:** `b4d5476ad3ebc02829a5db3a56f0cdda0d1a1068`
-- **Solution PR:** https://github.com/TrueTickets/api-aggregator/pull/14
+### [zakiego/palui] chore(release): v0.20.1
+- **Base Commit:** `6c89b200c43d8f789946eb9919df6381f1585142`
+- **Solution PR:** https://github.com/zakiego/palui/pull/94
 
-### [Chemaclass/agnostic-ai] fix(ci): pin the unaffected tar 7 release
-- **Base Commit:** `c52bc77eecc928442b0e613b03e56dfcb2154878`
-- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4325
+### [windsorcli/cli] fix(secrets): Read 1Password CLI fields as JSON
+- **Base Commit:** `3c0b081916590598c71327d00e214f7b3202ccb3`
+- **Solution PR:** https://github.com/windsorcli/cli/pull/3965
 
-### [nwverse/persona] fix(node): avoid hijacking external runtime launchers into herdr agy panes (#20010)
-- **Base Commit:** `ba203350756dd5f5465e13ccf04d8359cfd9d53e`
-- **Solution PR:** https://github.com/nwverse/persona/pull/20012
+### [petauron/vastora] fix(release): include catalog trust in application build stages
+- **Base Commit:** `22c89ecca88dfa22688ca0349daa45fe1d7b50d5`
+- **Solution PR:** https://github.com/petauron/vastora/pull/1593
 
-### [team-loco/loco] fix(charts): keep loco.platform.service.name off workload telemetry
-- **Base Commit:** `37b5c63d2e50ee3ff5a4a2cc5b7d415c839def08`
-- **Solution PR:** https://github.com/team-loco/loco/pull/3971
+### [opensro-dev/opensro] fix(build): a lane record from before the reach keys is a plain miss (#5266)
+- **Base Commit:** `6a83c0652aa259df19d15dc6045c9569f3344e33`
+- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5267
 
-### [Netcracker/qubership-authz-agent] fix(deps): update module golang.org/x/oauth2 to v0.38.0
-- **Base Commit:** `319cce42e6e079cc105e4ea43fa2a9dccd335533`
-- **Solution PR:** https://github.com/Netcracker/qubership-authz-agent/pull/418
+### [gql-go/graphql] fix: report a nil pointer variable as null in ArgumentState
+- **Base Commit:** `849542fd36e9926b9057820464d3ddbbeb923236`
+- **Solution PR:** https://github.com/gql-go/graphql/pull/201
 
-### [JRpersonal/streborn] fix(phone): the volume on the phone remote follows a level set elsewhere, so + and - step from the speaker's real level
-- **Base Commit:** `fca73176b31d09332233009bc09a8785eaf86c82`
-- **Solution PR:** https://github.com/JRpersonal/streborn/pull/2216
+### [SlashNephy/kotatsu] fix: サーバーが購読を終えたときもつなぎ直し、エラーの画面をサーバーが戻ったら読み直す
+- **Base Commit:** `6e9cf11ce420ce55512481a3074936825aaec989`
+- **Solution PR:** https://github.com/SlashNephy/kotatsu/pull/2491

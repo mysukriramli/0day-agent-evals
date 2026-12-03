@@ -1,34 +1,30 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-11-30.
+> Uncontaminated bugs merged after 2026-12-02.
 
-### [aeon-toolkit/aeon] [MNT] add regression tests for barycentre averaging with derivative distances
-- **Base Commit:** `776b887e2c0a602c773043ef613548c02ef73c60`
-- **Solution PR:** https://github.com/aeon-toolkit/aeon/pull/3937
+### [dupuy/reliabot] fix: set the expected coverage directory
+- **Base Commit:** `558f70cd1952575046610cd0d78512e59ac95f19`
+- **Solution PR:** https://github.com/dupuy/reliabot/pull/570
 
-### [generative-computing/mellea] fix: propagate backend_name to ModelOutputThunk generation hooks
-- **Base Commit:** `7cb4fa17cc31b02494cd30b0e79037c03228409a`
-- **Solution PR:** https://github.com/generative-computing/mellea/pull/1868
+### [google/mobly] Handle empty YAML sections and validate config structure in config_parser
+- **Base Commit:** `67c17f090c5407e24ea3bce6bac98930e7131d1a`
+- **Solution PR:** https://github.com/google/mobly/pull/1086
 
-### [sepandhaghighi/nafas] Fix convert_time formatting for hour-plus and rounded durations
-- **Base Commit:** `a2880e0ce5e83688f36d74e8bccdbd2359c2ce01`
-- **Solution PR:** https://github.com/sepandhaghighi/nafas/pull/222
+### [A21-devs/clipwright] Render a run's clips to temp names so a stopped run keeps the old ones
+- **Base Commit:** `c658ffec74f82043e2c80e64bb5d9cb228449a0c`
+- **Solution PR:** https://github.com/A21-devs/clipwright/pull/162
 
-### [pydantic/pydantic-ai] Return `-32002` (`Resource not found`) for unknown ACP sessions
-- **Base Commit:** `19d670a765b3182bd26ddba222a44c5531e2bc95`
-- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/15738
+### [vectora-company/vectora-new] fix(background): preservar metadados da conversa mãe
+- **Base Commit:** `b7a661d0a15a1f71673cc07ec35c9e4de30f4e14`
+- **Solution PR:** https://github.com/vectora-company/vectora-new/pull/133
 
-### [ansible/ansible] get_url module: add support for ca_path
-- **Base Commit:** `cd313f0a8650ded36707a24e2bad61375f1214ce`
-- **Solution PR:** https://github.com/ansible/ansible/pull/87976
+### [jmineau/runtraj] fix(particles)!: read age and particle back as the int32 they are stored as
+- **Base Commit:** `61eb2deff701b0f871d613c066ae3e346b024042`
+- **Solution PR:** https://github.com/jmineau/runtraj/pull/298
 
-### [angr/angr] Phoenix: Do not absorb the region head into an incomplete switch-case node.
-- **Base Commit:** `d8acea8808d46e76e6946e22e51d1670edab57ce`
-- **Solution PR:** https://github.com/angr/angr/pull/7878
+### [dupuy/reliabot] fix: download coverage after checkout
+- **Base Commit:** `55ea1107fb3515764e09bfc8d1f54d5d54f1d801`
+- **Solution PR:** https://github.com/dupuy/reliabot/pull/569
 
-### [sixtyops/manager] fix(ui): say enabled in the Config help text
-- **Base Commit:** `c4baa4fe6b8ac7fb9cdfbebf348473c8beb8bd53`
-- **Solution PR:** https://github.com/sixtyops/manager/pull/942
-
-### [XTM-One-Platform/xtm-one] fix(tests): bound web chat stream waits by a hang guard, not a 5 s clock (#3380)
-- **Base Commit:** `70979b80cc474b10871e00fb1dd1b92de0064291`
-- **Solution PR:** https://github.com/XTM-One-Platform/xtm-one/pull/3381
+### [wuwentao/midea-lan] fix(dc): parse dry temperature from its protocol byte
+- **Base Commit:** `9eded975ba80501787c663687561fe79c372973d`
+- **Solution PR:** https://github.com/wuwentao/midea-lan/pull/348
