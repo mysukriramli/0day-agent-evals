@@ -1,30 +1,26 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-02.
+> Uncontaminated bugs merged after 2026-12-03.
 
-### [dupuy/reliabot] fix: set the expected coverage directory
-- **Base Commit:** `558f70cd1952575046610cd0d78512e59ac95f19`
-- **Solution PR:** https://github.com/dupuy/reliabot/pull/570
+### [awslabs/visual-asset-management-system] Make the Audit Log Search e2e cases pass or skip for any role (#2217)
+- **Base Commit:** `bd3ff339b3557426c00a07458573752fe366aab1`
+- **Solution PR:** https://github.com/awslabs/visual-asset-management-system/pull/2305
 
-### [google/mobly] Handle empty YAML sections and validate config structure in config_parser
-- **Base Commit:** `67c17f090c5407e24ea3bce6bac98930e7131d1a`
-- **Solution PR:** https://github.com/google/mobly/pull/1086
+### [FaserF/ha-aldi] fix(nord): match product names with special chars and 2x multi-packs
+- **Base Commit:** `51a7c86d7b4428519d8209aa1669f550c899538a`
+- **Solution PR:** https://github.com/FaserF/ha-aldi/pull/20
 
-### [A21-devs/clipwright] Render a run's clips to temp names so a stopped run keeps the old ones
-- **Base Commit:** `c658ffec74f82043e2c80e64bb5d9cb228449a0c`
-- **Solution PR:** https://github.com/A21-devs/clipwright/pull/162
+### [FaserF/ha-db_infoscreen] fix(card): wait for ha-panel-lovelace before deriving LitElement
+- **Base Commit:** `0d7284c3c3bd7e6f1cd834b8a91c553a51968180`
+- **Solution PR:** https://github.com/FaserF/ha-db_infoscreen/pull/269
 
-### [vectora-company/vectora-new] fix(background): preservar metadados da conversa mãe
-- **Base Commit:** `b7a661d0a15a1f71673cc07ec35c9e4de30f4e14`
-- **Solution PR:** https://github.com/vectora-company/vectora-new/pull/133
+### [linuxarena/control-tower] fix(cli): keep ct's JSON stdout clean so the conversion check passes serially
+- **Base Commit:** `ca6de7a0e9bb0d5167bdbc5cfe8ca62a49ac593c`
+- **Solution PR:** https://github.com/linuxarena/control-tower/pull/3084
 
-### [jmineau/runtraj] fix(particles)!: read age and particle back as the int32 they are stored as
-- **Base Commit:** `61eb2deff701b0f871d613c066ae3e346b024042`
-- **Solution PR:** https://github.com/jmineau/runtraj/pull/298
+### [vllm-project/vllm] [Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP verify in GDP
+- **Base Commit:** `d7964f956acf9e871cd763fcac22d269647f820f`
+- **Solution PR:** https://github.com/vllm-project/vllm/pull/71316
 
-### [dupuy/reliabot] fix: download coverage after checkout
-- **Base Commit:** `55ea1107fb3515764e09bfc8d1f54d5d54f1d801`
-- **Solution PR:** https://github.com/dupuy/reliabot/pull/569
-
-### [wuwentao/midea-lan] fix(dc): parse dry temperature from its protocol byte
-- **Base Commit:** `9eded975ba80501787c663687561fe79c372973d`
-- **Solution PR:** https://github.com/wuwentao/midea-lan/pull/348
+### [eh-homelab/ScadBuddy] fix(prints): "As printed" keeps a translucent slot's alpha and says when the output is unread
+- **Base Commit:** `55110707090f81bf84ae76e4fc06074d7177a9d8`
+- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/9785

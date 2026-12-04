@@ -1,26 +1,46 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-02.
+> Uncontaminated bugs merged after 2026-12-03.
 
-### [sahilsheikh-dev/WealthWise] fix(P45-C-R1-R2): promote linked Goal save fix
-- **Base Commit:** `0ccfbabd188982a375d1d2cea873889ec0b423e8`
-- **Solution PR:** https://github.com/sahilsheikh-dev/WealthWise/pull/723
+### [memrynote/memry] fix(desktop): mirror task date picker month chevrons in RTL
+- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
+- **Solution PR:** https://github.com/memrynote/memry/pull/6836
 
-### [yeomyeonggeori/internkim] fix: open a leave change with the reason the request was made with
-- **Base Commit:** `3568074f01fe1f4ec29cdc4e1d9caa817653d39a`
-- **Solution PR:** https://github.com/yeomyeonggeori/internkim/pull/3385
+### [memrynote/memry] fix(desktop): arrow keys and roving tabindex for the right sidebar Day/Agent tabs
+- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
+- **Solution PR:** https://github.com/memrynote/memry/pull/6839
 
-### [sahilsheikh-dev/WealthWise] fix(P45-C-R1-R2): save Goals with linked assets
-- **Base Commit:** `6eb16035c26b95b13d3f29294e17fa8e7a47a166`
-- **Solution PR:** https://github.com/sahilsheikh-dev/WealthWise/pull/722
+### [memrynote/memry] fix(desktop): mirror journal day navigation and breadcrumb chevrons in RTL
+- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
+- **Solution PR:** https://github.com/memrynote/memry/pull/6838
 
-### [live-here-6/live-here] #54 fix: 로컬 OAuth 프록시 Host 유지
-- **Base Commit:** `2368fbc91442c33ad52308a2045162e9966f523a`
-- **Solution PR:** https://github.com/live-here-6/live-here/pull/55
+### [memrynote/memry] fix(desktop): mirror task surface chevrons in RTL
+- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
+- **Solution PR:** https://github.com/memrynote/memry/pull/6835
 
-### [docteur-turboss/trading-model] :bug:(k8s): vérifier les prérequis de deploy-k8s.sh après la lecture de -n
-- **Base Commit:** `a7fc0e03e8c2cf91b0173e27fe49b43deb0b2de8`
-- **Solution PR:** https://github.com/docteur-turboss/trading-model/pull/3324
+### [farming-labs/farm.js] fix(jobs): clean up a trigger that fails partway
+- **Base Commit:** `2de3d98ddba0c98a03688283352c20d7220696d8`
+- **Solution PR:** https://github.com/farming-labs/farm.js/pull/3339
 
-### [CodeWithCJ/SparkyFitness] fix(reports): include supplement nutrients in mini nutrition trends
-- **Base Commit:** `09d4539c108494565e16958ab264552af887ec70`
-- **Solution PR:** https://github.com/CodeWithCJ/SparkyFitness/pull/3953
+### [lina-system/lina-app] fix(talk): read the history again after a reconnect; count only new messages on 맨 아래로
+- **Base Commit:** `51049fdfb22765da5003c827f1a1d954dcfd1a74`
+- **Solution PR:** https://github.com/lina-system/lina-app/pull/456
+
+### [memrynote/memry] fix(desktop): drop a day timeline resize on pointercancel or unmount
+- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
+- **Solution PR:** https://github.com/memrynote/memry/pull/6834
+
+### [farming-labs/farm.js] fix(cache): never join a fill that started before a revalidation
+- **Base Commit:** `151ca61dd63a038694959069dd8eecf2fe371718`
+- **Solution PR:** https://github.com/farming-labs/farm.js/pull/3340
+
+### [memrynote/memry] fix(desktop): mirror rating editor arrow keys in RTL
+- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
+- **Solution PR:** https://github.com/memrynote/memry/pull/6833
+
+### [memrynote/memry] test(desktop): new file's project property links its note in the create write
+- **Base Commit:** `888ed29bcd710c4ad54dae1f50999615b1cbeb11`
+- **Solution PR:** https://github.com/memrynote/memry/pull/6819
+
+### [memrynote/memry] fix(desktop): mirror cover picker grid arrow keys in RTL
+- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
+- **Solution PR:** https://github.com/memrynote/memry/pull/6830

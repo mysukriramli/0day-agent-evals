@@ -1,34 +1,26 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-02.
+> Uncontaminated bugs merged after 2026-12-03.
 
-### [zakiego/palui] fix(chat): compact before a turn whose prompt cache has expired
-- **Base Commit:** `376767950abcab8d6386ffe1758fb887adcf529d`
-- **Solution PR:** https://github.com/zakiego/palui/pull/95
+### [digital-go-jp/abr-geocoder] ABR と字体が違う町字名を同じ町字として照合する
+- **Base Commit:** `49393d9a9b33ecc63768268774d2b555a38b9dfe`
+- **Solution PR:** https://github.com/digital-go-jp/abr-geocoder/pull/497
 
-### [hakulab/wakatime-cli] fix(ai): parse Antigravity CLI file tool calls
-- **Base Commit:** `e8be0cb7ea487c9195bb23d81f6a5e61a00aef0c`
-- **Solution PR:** https://github.com/hakulab/wakatime-cli/pull/50
+### [Netcracker/qubership-logging-operator] fix(deps): update github.com/netcracker/qubership-logging-operator/api digest to 73fea51
+- **Base Commit:** `73fea518a6cafd5a22e48ed2d2ad26e46d20edea`
+- **Solution PR:** https://github.com/Netcracker/qubership-logging-operator/pull/815
 
-### [zakiego/palui] chore(release): v0.20.1
-- **Base Commit:** `6c89b200c43d8f789946eb9919df6381f1585142`
-- **Solution PR:** https://github.com/zakiego/palui/pull/94
+### [opensro-dev/opensro] fix(client): the macro hunt skips the Envy Dimension pillars too
+- **Base Commit:** `8a43ede468ae35d1c23eabc2f443607abc6b0833`
+- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5478
 
-### [windsorcli/cli] fix(secrets): Read 1Password CLI fields as JSON
-- **Base Commit:** `3c0b081916590598c71327d00e214f7b3202ccb3`
-- **Solution PR:** https://github.com/windsorcli/cli/pull/3965
+### [Chemaclass/agnostic-ai] fix: keep Gemini path checks for multiline edits
+- **Base Commit:** `14afcc031273432ddaff73f1076f59740716c8a3`
+- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4521
 
-### [petauron/vastora] fix(release): include catalog trust in application build stages
-- **Base Commit:** `22c89ecca88dfa22688ca0349daa45fe1d7b50d5`
-- **Solution PR:** https://github.com/petauron/vastora/pull/1593
+### [opensro-dev/opensro] fix(server): fortress auras serve the structure's own guild, so a union gets no flag buff and a camp heals its builder (#5327)
+- **Base Commit:** `25a6ac3fe45211e567b8356f1d781366666fa041`
+- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5463
 
-### [opensro-dev/opensro] fix(build): a lane record from before the reach keys is a plain miss (#5266)
-- **Base Commit:** `6a83c0652aa259df19d15dc6045c9569f3344e33`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5267
-
-### [gql-go/graphql] fix: report a nil pointer variable as null in ArgumentState
-- **Base Commit:** `849542fd36e9926b9057820464d3ddbbeb923236`
-- **Solution PR:** https://github.com/gql-go/graphql/pull/201
-
-### [SlashNephy/kotatsu] fix: サーバーが購読を終えたときもつなぎ直し、エラーの画面をサーバーが戻ったら読み直す
-- **Base Commit:** `6e9cf11ce420ce55512481a3074936825aaec989`
-- **Solution PR:** https://github.com/SlashNephy/kotatsu/pull/2491
+### [windsorcli/cli] fix(blueprint): Load the template's OCI sources when no user blueprint exists
+- **Base Commit:** `d3417c54ededcbe44ff8ed3d538cc81ad9316854`
+- **Solution PR:** https://github.com/windsorcli/cli/pull/3977
