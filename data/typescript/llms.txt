@@ -1,46 +1,46 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-03.
+> Uncontaminated bugs merged after 2026-12-04.
 
-### [memrynote/memry] fix(desktop): mirror task date picker month chevrons in RTL
-- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
-- **Solution PR:** https://github.com/memrynote/memry/pull/6836
+### [ciaranpflanagan/interactive-ww2-map] Fix remaining e2e flakes (reduced-motion, Commons, declutter)
+- **Base Commit:** `f1fd7b7170d55cb5ab831bdb1403fb65f8b8e9e5`
+- **Solution PR:** https://github.com/ciaranpflanagan/interactive-ww2-map/pull/242
 
-### [memrynote/memry] fix(desktop): arrow keys and roving tabindex for the right sidebar Day/Agent tabs
-- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
-- **Solution PR:** https://github.com/memrynote/memry/pull/6839
+### [MerciHanrim/loop-studio] e2e: print the Vite client's info lines with a failed console check (#789)
+- **Base Commit:** `f602657a812e6986fcc346d024c97130f1f10b5c`
+- **Solution PR:** https://github.com/MerciHanrim/loop-studio/pull/812
 
-### [memrynote/memry] fix(desktop): mirror journal day navigation and breadcrumb chevrons in RTL
-- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
-- **Solution PR:** https://github.com/memrynote/memry/pull/6838
+### [memrynote/memry] test(desktop): e2e promotes an imported Google event to a Memry event
+- **Base Commit:** `ac791294208efff4fa114942a14895788daa751f`
+- **Solution PR:** https://github.com/memrynote/memry/pull/7103
 
-### [memrynote/memry] fix(desktop): mirror task surface chevrons in RTL
-- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
-- **Solution PR:** https://github.com/memrynote/memry/pull/6835
+### [memrynote/memry] fix(desktop): stringifyUnknown returns empty text for an invalid Date
+- **Base Commit:** `5b3b79139092236b283625231468158d52a0e988`
+- **Solution PR:** https://github.com/memrynote/memry/pull/7048
 
-### [farming-labs/farm.js] fix(jobs): clean up a trigger that fails partway
-- **Base Commit:** `2de3d98ddba0c98a03688283352c20d7220696d8`
-- **Solution PR:** https://github.com/farming-labs/farm.js/pull/3339
+### [memrynote/memry] test(desktop): cover readTabDragData payload parsing
+- **Base Commit:** `5b3b79139092236b283625231468158d52a0e988`
+- **Solution PR:** https://github.com/memrynote/memry/pull/7047
 
-### [lina-system/lina-app] fix(talk): read the history again after a reconnect; count only new messages on 맨 아래로
-- **Base Commit:** `51049fdfb22765da5003c827f1a1d954dcfd1a74`
-- **Solution PR:** https://github.com/lina-system/lina-app/pull/456
+### [memrynote/memry] test(desktop): e2e overlapping Memry and external events keep separate lanes
+- **Base Commit:** `86ebaa281af06ba735585aa9ed2a98ac17548741`
+- **Solution PR:** https://github.com/memrynote/memry/pull/7102
 
-### [memrynote/memry] fix(desktop): drop a day timeline resize on pointercancel or unmount
-- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
-- **Solution PR:** https://github.com/memrynote/memry/pull/6834
+### [kaycabral/oilio] fix(agenda): let retroactive units move and edit past appointments
+- **Base Commit:** `35239c4ab19741c3925651e5d8944e0eba93bbdb`
+- **Solution PR:** https://github.com/kaycabral/oilio/pull/198
 
-### [farming-labs/farm.js] fix(cache): never join a fill that started before a revalidation
-- **Base Commit:** `151ca61dd63a038694959069dd8eecf2fe371718`
-- **Solution PR:** https://github.com/farming-labs/farm.js/pull/3340
+### [memrynote/memry] fix(desktop): announce tags-changed when a board move rolls a tagged repeating task
+- **Base Commit:** `ac791294208efff4fa114942a14895788daa751f`
+- **Solution PR:** https://github.com/memrynote/memry/pull/7099
 
-### [memrynote/memry] fix(desktop): mirror rating editor arrow keys in RTL
-- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
-- **Solution PR:** https://github.com/memrynote/memry/pull/6833
+### [kazuiidaaa/Github] 部品の注意: 開発用の glob・minimatch を修正版へ
+- **Base Commit:** `876cc77c93301a08521e59e0efd1be8aeee4ef30`
+- **Solution PR:** https://github.com/kazuiidaaa/Github/pull/533
 
-### [memrynote/memry] test(desktop): new file's project property links its note in the create write
-- **Base Commit:** `888ed29bcd710c4ad54dae1f50999615b1cbeb11`
-- **Solution PR:** https://github.com/memrynote/memry/pull/6819
+### [hadziqmtqn/devella] Fix flaky checklist-box click test in Firefox
+- **Base Commit:** `85959ccf8b406d4865ffc9f37be0deeb072dc10b`
+- **Solution PR:** https://github.com/hadziqmtqn/devella/pull/105
 
-### [memrynote/memry] fix(desktop): mirror cover picker grid arrow keys in RTL
-- **Base Commit:** `1378a08ab20d73bbe11a3fc2adb285c584202066`
-- **Solution PR:** https://github.com/memrynote/memry/pull/6830
+### [memrynote/memry] fix(desktop): cap the image read for file text OCR at the attachment size limit
+- **Base Commit:** `ac791294208efff4fa114942a14895788daa751f`
+- **Solution PR:** https://github.com/memrynote/memry/pull/7097

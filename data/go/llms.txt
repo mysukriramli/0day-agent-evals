@@ -1,26 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-03.
+> Uncontaminated bugs merged after 2026-12-04.
 
-### [digital-go-jp/abr-geocoder] ABR と字体が違う町字名を同じ町字として照合する
-- **Base Commit:** `49393d9a9b33ecc63768268774d2b555a38b9dfe`
-- **Solution PR:** https://github.com/digital-go-jp/abr-geocoder/pull/497
+### [MorpheusAIs/Morpheus-Lumerin-Node] fix(proxy-router): treat closing an already-closed session as done, not a 500
+- **Base Commit:** `e9e054093eba378a0b4681b9c4b9471d95a9d015`
+- **Solution PR:** https://github.com/MorpheusAIs/Morpheus-Lumerin-Node/pull/1106
 
-### [Netcracker/qubership-logging-operator] fix(deps): update github.com/netcracker/qubership-logging-operator/api digest to 73fea51
-- **Base Commit:** `73fea518a6cafd5a22e48ed2d2ad26e46d20edea`
-- **Solution PR:** https://github.com/Netcracker/qubership-logging-operator/pull/815
+### [opensro-dev/opensro] fix(server): stall text caps count read units; an empty stall opens (#5747)
+- **Base Commit:** `88f11b72e1dd64d277bdad28c5c2c349a1ba8ff4`
+- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5788
 
-### [opensro-dev/opensro] fix(client): the macro hunt skips the Envy Dimension pillars too
-- **Base Commit:** `8a43ede468ae35d1c23eabc2f443607abc6b0833`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5478
+### [opensro-dev/opensro] fix(server): drop for only one gathering mission of a quest per kill (#5745)
+- **Base Commit:** `fceef6d8be38e23659fcd1a49b4e50df68646972`
+- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5787
 
-### [Chemaclass/agnostic-ai] fix: keep Gemini path checks for multiline edits
-- **Base Commit:** `14afcc031273432ddaff73f1076f59740716c8a3`
-- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4521
+### [nwverse/persona] fix(extmgr): compile the Lark document link patterns on first use with lazyre
+- **Base Commit:** `11c3659322285d5149c9e5fbfaee214a85cf044f`
+- **Solution PR:** https://github.com/nwverse/persona/pull/23481
 
-### [opensro-dev/opensro] fix(server): fortress auras serve the structure's own guild, so a union gets no flag buff and a camp heals its builder (#5327)
-- **Base Commit:** `25a6ac3fe45211e567b8356f1d781366666fa041`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5463
+### [nwverse/persona] fix(hub): leave settings catalog filtering to the manager, so persona-hub stops linking settingscatalog
+- **Base Commit:** `d6b937bb854a2a11050444f3c4fedeb9cd0af3c1`
+- **Solution PR:** https://github.com/nwverse/persona/pull/23472
 
-### [windsorcli/cli] fix(blueprint): Load the template's OCI sources when no user blueprint exists
-- **Base Commit:** `d3417c54ededcbe44ff8ed3d538cc81ad9316854`
-- **Solution PR:** https://github.com/windsorcli/cli/pull/3977
+### [nwverse/persona] fix(assistant): settings catalog titles and labels from the locale files
+- **Base Commit:** `3ee350c19d2eb9030065c546a4b684831d920568`
+- **Solution PR:** https://github.com/nwverse/persona/pull/23463
+
+### [Chemaclass/agnostic-ai] fix(sync): spell a missing inline import as its line does on Windows
+- **Base Commit:** `85b8b5eb66cdf0804fa9e8cadc9347d1911e440e`
+- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4592

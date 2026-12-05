@@ -1,26 +1,42 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-03.
+> Uncontaminated bugs merged after 2026-12-04.
 
-### [awslabs/visual-asset-management-system] Make the Audit Log Search e2e cases pass or skip for any role (#2217)
-- **Base Commit:** `bd3ff339b3557426c00a07458573752fe366aab1`
-- **Solution PR:** https://github.com/awslabs/visual-asset-management-system/pull/2305
+### [mmiura-2351/mc-server-dashboard-v2] Name a lost lifecycle lock as an interrupted operation
+- **Base Commit:** `f03674a87199abb7c2ef42b320201f44747d9365`
+- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4535
 
-### [FaserF/ha-aldi] fix(nord): match product names with special chars and 2x multi-packs
-- **Base Commit:** `51a7c86d7b4428519d8209aa1669f550c899538a`
-- **Solution PR:** https://github.com/FaserF/ha-aldi/pull/20
+### [rafatahmed/Flahax] fix: build the sulfuric acid molar mass from the sulfur it credits
+- **Base Commit:** `31be3843b24a923449c471f122ebd64995b4a0a2`
+- **Solution PR:** https://github.com/rafatahmed/Flahax/pull/513
 
-### [FaserF/ha-db_infoscreen] fix(card): wait for ha-panel-lovelace before deriving LitElement
-- **Base Commit:** `0d7284c3c3bd7e6f1cd834b8a91c553a51968180`
-- **Solution PR:** https://github.com/FaserF/ha-db_infoscreen/pull/269
+### [mmiura-2351/mc-server-dashboard-v2] Translate 422 field errors by validator type
+- **Base Commit:** `f43e1c586b6334d5858767dc33ab9b861469f970`
+- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4532
 
-### [linuxarena/control-tower] fix(cli): keep ct's JSON stdout clean so the conversion check passes serially
-- **Base Commit:** `ca6de7a0e9bb0d5167bdbc5cfe8ca62a49ac593c`
-- **Solution PR:** https://github.com/linuxarena/control-tower/pull/3084
+### [tunotuki/ai-ready-lakehouse] fix: guardrails を許可リスト方式にしてすり抜けを塞ぐ (#5)
+- **Base Commit:** `8254c355c281ce28a787bb81a2ecced1af54ba7d`
+- **Solution PR:** https://github.com/tunotuki/ai-ready-lakehouse/pull/7
 
-### [vllm-project/vllm] [Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP verify in GDP
-- **Base Commit:** `d7964f956acf9e871cd763fcac22d269647f820f`
-- **Solution PR:** https://github.com/vllm-project/vllm/pull/71316
+### [O-X-L/ansible-opnsense] fix(nat_destination): accept ip_protocol '' (any)
+- **Base Commit:** `7b06551c93302b4842d445e7052f095d7bb2926f`
+- **Solution PR:** https://github.com/O-X-L/ansible-opnsense/pull/503
 
-### [eh-homelab/ScadBuddy] fix(prints): "As printed" keeps a translucent slot's alpha and says when the output is unread
-- **Base Commit:** `55110707090f81bf84ae76e4fc06074d7177a9d8`
-- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/9785
+### [mmiura-2351/mc-server-dashboard-v2] Check server:update before a PATCH takes the lifecycle lock
+- **Base Commit:** `72075913fa5c74db829820e4e248b5d320eb6e04`
+- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4529
+
+### [mathspace/feafea] Fix flag compilation and evaluation edge cases
+- **Base Commit:** `f78e75b06625eb2c053fbeef4110bcf88b095857`
+- **Solution PR:** https://github.com/mathspace/feafea/pull/18
+
+### [mmiura-2351/mc-server-dashboard-v2] Answer 404 when a schedule's server vanishes before its insert
+- **Base Commit:** `9a05c00d717e1dd94a7083dfa69e43b18e28059a`
+- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4528
+
+### [basefoundry/base] Restore workspace-test blocked count compatibility
+- **Base Commit:** `1695eff20efa1bae2ebf2f4de2db999abfc4bc0b`
+- **Solution PR:** https://github.com/basefoundry/base/pull/2767
+
+### [mmiura-2351/mc-server-dashboard-v2] Treat a jar manifest the parser cannot hold as unreadable
+- **Base Commit:** `844e58da979eb39b50d8ae80903502e3f5dafac5`
+- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4527
