@@ -1,42 +1,46 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-04.
+> Uncontaminated bugs merged after 2026-12-05.
 
-### [mmiura-2351/mc-server-dashboard-v2] Name a lost lifecycle lock as an interrupted operation
-- **Base Commit:** `f03674a87199abb7c2ef42b320201f44747d9365`
-- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4535
+### [charludo/hass-closest-intent] matching: fix regressions from #49
+- **Base Commit:** `3a4d721204c79e643e9ca7e706d89211d5df3c0f`
+- **Solution PR:** https://github.com/charludo/hass-closest-intent/pull/50
 
-### [rafatahmed/Flahax] fix: build the sulfuric acid molar mass from the sulfur it credits
-- **Base Commit:** `31be3843b24a923449c471f122ebd64995b4a0a2`
-- **Solution PR:** https://github.com/rafatahmed/Flahax/pull/513
+### [gimp-mcp/gimp-mcp] Revert #199: run the Issue Labeler on pull_request again
+- **Base Commit:** `2b8baddef52b387bf2c3f83dfe209290b4af7c06`
+- **Solution PR:** https://github.com/gimp-mcp/gimp-mcp/pull/200
 
-### [mmiura-2351/mc-server-dashboard-v2] Translate 422 field errors by validator type
-- **Base Commit:** `f43e1c586b6334d5858767dc33ab9b861469f970`
-- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4532
+### [NVIDIA/auto-ontology] Read a table description with commas whole, and keep columns across newlines
+- **Base Commit:** `d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755`
+- **Solution PR:** https://github.com/NVIDIA/auto-ontology/pull/897
 
-### [tunotuki/ai-ready-lakehouse] fix: guardrails を許可リスト方式にしてすり抜けを塞ぐ (#5)
-- **Base Commit:** `8254c355c281ce28a787bb81a2ecced1af54ba7d`
-- **Solution PR:** https://github.com/tunotuki/ai-ready-lakehouse/pull/7
+### [buuuki/termia-plugins] fix(sftp): clear stale listings on reconnect
+- **Base Commit:** `7783c119eb9ccd947f2fc49af36979162e952c99`
+- **Solution PR:** https://github.com/buuuki/termia-plugins/pull/4
 
-### [O-X-L/ansible-opnsense] fix(nat_destination): accept ip_protocol '' (any)
-- **Base Commit:** `7b06551c93302b4842d445e7052f095d7bb2926f`
-- **Solution PR:** https://github.com/O-X-L/ansible-opnsense/pull/503
+### [dmuiX/k3s-on-omv-infra] fix(victoria-metrics): drop retired stack namespace selector and keep 10s cAdvisor scrape
+- **Base Commit:** `9d0e707f1885ba31d6951aa51f81070bdc278fde`
+- **Solution PR:** https://github.com/dmuiX/k3s-on-omv-infra/pull/327
 
-### [mmiura-2351/mc-server-dashboard-v2] Check server:update before a PATCH takes the lifecycle lock
-- **Base Commit:** `72075913fa5c74db829820e4e248b5d320eb6e04`
-- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4529
+### [pvlib/pvlib-python] Fix clearsky.haurwitz for integer and NaN zenith
+- **Base Commit:** `35f601ff86eb0ccb102e06e38600c5e6c6a8678d`
+- **Solution PR:** https://github.com/pvlib/pvlib-python/pull/2978
 
-### [mathspace/feafea] Fix flag compilation and evaluation edge cases
-- **Base Commit:** `f78e75b06625eb2c053fbeef4110bcf88b095857`
-- **Solution PR:** https://github.com/mathspace/feafea/pull/18
+### [NowanIlfideme/pydantic-yaml] Harden version detection for editable installs
+- **Base Commit:** `4160e4126ee9bd75145fca39992261351b8dacfa`
+- **Solution PR:** https://github.com/NowanIlfideme/pydantic-yaml/pull/352
 
-### [mmiura-2351/mc-server-dashboard-v2] Answer 404 when a schedule's server vanishes before its insert
-- **Base Commit:** `9a05c00d717e1dd94a7083dfa69e43b18e28059a`
-- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4528
+### [pvlib/pvlib-python] Return NaN from masking_angle_passias for NaN surface_tilt
+- **Base Commit:** `35f601ff86eb0ccb102e06e38600c5e6c6a8678d`
+- **Solution PR:** https://github.com/pvlib/pvlib-python/pull/2977
 
-### [basefoundry/base] Restore workspace-test blocked count compatibility
-- **Base Commit:** `1695eff20efa1bae2ebf2f4de2db999abfc4bc0b`
-- **Solution PR:** https://github.com/basefoundry/base/pull/2767
+### [modm-io/modm-data] [nrfx] Mark the nRF52 code RAM as an alias of the data RAM
+- **Base Commit:** `9f2c82b71c6de6332df6f047f24e4762410d54ab`
+- **Solution PR:** https://github.com/modm-io/modm-data/pull/52
 
-### [mmiura-2351/mc-server-dashboard-v2] Treat a jar manifest the parser cannot hold as unreadable
-- **Base Commit:** `844e58da979eb39b50d8ae80903502e3f5dafac5`
-- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/4527
+### [dmuiX/k3s-on-omv-infra] fix(openbao): allow the vmagent metrics peer over HBONE
+- **Base Commit:** `265ed4e6b8945fd4874f15b72839424fb6503ad0`
+- **Solution PR:** https://github.com/dmuiX/k3s-on-omv-infra/pull/329
+
+### [QyongGin/DocuMind] fix(ai): 재순위가 소개 글을 쓰면 업로드 때 표 소개 글 만들기
+- **Base Commit:** `ac7b26d89e21cce4c5a06d598ce8957f9f1a2570`
+- **Solution PR:** https://github.com/QyongGin/DocuMind/pull/384

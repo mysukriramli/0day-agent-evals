@@ -1,46 +1,34 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-04.
+> Uncontaminated bugs merged after 2026-12-05.
 
-### [ciaranpflanagan/interactive-ww2-map] Fix remaining e2e flakes (reduced-motion, Commons, declutter)
-- **Base Commit:** `f1fd7b7170d55cb5ab831bdb1403fb65f8b8e9e5`
-- **Solution PR:** https://github.com/ciaranpflanagan/interactive-ww2-map/pull/242
+### [alrayyes/forge-dashboard] fix(forgejo): hold a reply cut off while it is read like a reset connection
+- **Base Commit:** `a36fa78db38b908d7042e6b5122210628466cee8`
+- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/6055
 
-### [MerciHanrim/loop-studio] e2e: print the Vite client's info lines with a failed console check (#789)
-- **Base Commit:** `f602657a812e6986fcc346d024c97130f1f10b5c`
-- **Solution PR:** https://github.com/MerciHanrim/loop-studio/pull/812
+### [krovomi/WorkPilot-AI] fix(estimation): draw the « without AI » range in orange, not amber
+- **Base Commit:** `c9e62d8a4c7d8d2d5474f4233c689a194a63a141`
+- **Solution PR:** https://github.com/krovomi/WorkPilot-AI/pull/1689
 
-### [memrynote/memry] test(desktop): e2e promotes an imported Google event to a Memry event
-- **Base Commit:** `ac791294208efff4fa114942a14895788daa751f`
-- **Solution PR:** https://github.com/memrynote/memry/pull/7103
+### [kysely-org/kysely] fix: allow ControlledTransaction<any> to satisfy Transaction<DB>
+- **Base Commit:** `698078cd191656bfbbf6c9a828b06f986641afab`
+- **Solution PR:** https://github.com/kysely-org/kysely/pull/2431
 
-### [memrynote/memry] fix(desktop): stringifyUnknown returns empty text for an invalid Date
-- **Base Commit:** `5b3b79139092236b283625231468158d52a0e988`
-- **Solution PR:** https://github.com/memrynote/memry/pull/7048
+### [krovomi/WorkPilot-AI] fix(task-detail): icon-only IDE button in the Changes diff header
+- **Base Commit:** `1397ee2dca5c9a402e608050312390da522fe074`
+- **Solution PR:** https://github.com/krovomi/WorkPilot-AI/pull/1688
 
-### [memrynote/memry] test(desktop): cover readTabDragData payload parsing
-- **Base Commit:** `5b3b79139092236b283625231468158d52a0e988`
-- **Solution PR:** https://github.com/memrynote/memry/pull/7047
+### [m-bonanno/job-radar] fix: the ral back on the card, after the take-home estimate (#161)
+- **Base Commit:** `36ab3a7f43096f1daa4770fee34020ef6b6810df`
+- **Solution PR:** https://github.com/m-bonanno/job-radar/pull/214
 
-### [memrynote/memry] test(desktop): e2e overlapping Memry and external events keep separate lanes
-- **Base Commit:** `86ebaa281af06ba735585aa9ed2a98ac17548741`
-- **Solution PR:** https://github.com/memrynote/memry/pull/7102
+### [m-bonanno/job-radar] fix(eval): score with the ai, not the small comparing model that the server lists first
+- **Base Commit:** `36ab3a7f43096f1daa4770fee34020ef6b6810df`
+- **Solution PR:** https://github.com/m-bonanno/job-radar/pull/215
 
-### [kaycabral/oilio] fix(agenda): let retroactive units move and edit past appointments
-- **Base Commit:** `35239c4ab19741c3925651e5d8944e0eba93bbdb`
-- **Solution PR:** https://github.com/kaycabral/oilio/pull/198
+### [INTAFACED/intafaced] test(copy-bots): J-copy-bots-otc-22 #6 sells its second signal at a TEST 18% house commission, so the two sales' commission is the step's 1 (#13452)
+- **Base Commit:** `13f3ef7a535c5bc46f42ac0580195ad352d8105f`
+- **Solution PR:** https://github.com/INTAFACED/intafaced/pull/14182
 
-### [memrynote/memry] fix(desktop): announce tags-changed when a board move rolls a tagged repeating task
-- **Base Commit:** `ac791294208efff4fa114942a14895788daa751f`
-- **Solution PR:** https://github.com/memrynote/memry/pull/7099
-
-### [kazuiidaaa/Github] 部品の注意: 開発用の glob・minimatch を修正版へ
-- **Base Commit:** `876cc77c93301a08521e59e0efd1be8aeee4ef30`
-- **Solution PR:** https://github.com/kazuiidaaa/Github/pull/533
-
-### [hadziqmtqn/devella] Fix flaky checklist-box click test in Firefox
-- **Base Commit:** `85959ccf8b406d4865ffc9f37be0deeb072dc10b`
-- **Solution PR:** https://github.com/hadziqmtqn/devella/pull/105
-
-### [memrynote/memry] fix(desktop): cap the image read for file text OCR at the attachment size limit
-- **Base Commit:** `ac791294208efff4fa114942a14895788daa751f`
-- **Solution PR:** https://github.com/memrynote/memry/pull/7097
+### [fujidana/vscode-spec-data] fix: event handler of webview not disposed properly
+- **Base Commit:** `4e20ae0b73c54bb0643a536b4af8fb4bf1941de4`
+- **Solution PR:** https://github.com/fujidana/vscode-spec-data/pull/70

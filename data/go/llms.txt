@@ -1,30 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-04.
+> Uncontaminated bugs merged after 2026-12-05.
 
-### [MorpheusAIs/Morpheus-Lumerin-Node] fix(proxy-router): treat closing an already-closed session as done, not a 500
-- **Base Commit:** `e9e054093eba378a0b4681b9c4b9471d95a9d015`
-- **Solution PR:** https://github.com/MorpheusAIs/Morpheus-Lumerin-Node/pull/1106
+### [Netcracker/qubership-logging-operator] fix(deps): update github.com/netcracker/qubership-logging-operator/api digest to ed65bab
+- **Base Commit:** `ed65bab09115f3922159e3cea447088a214a17c9`
+- **Solution PR:** https://github.com/Netcracker/qubership-logging-operator/pull/828
 
-### [opensro-dev/opensro] fix(server): stall text caps count read units; an empty stall opens (#5747)
-- **Base Commit:** `88f11b72e1dd64d277bdad28c5c2c349a1ba8ff4`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5788
+### [ben-ranford/lopper] fix(safeioreadcheck): resolve limits across build variants
+- **Base Commit:** `f78cc83fc5384a6a1c4b7d1c311f5e381f6877da`
+- **Solution PR:** https://github.com/ben-ranford/lopper/pull/2037
 
-### [opensro-dev/opensro] fix(server): drop for only one gathering mission of a quest per kill (#5745)
-- **Base Commit:** `fceef6d8be38e23659fcd1a49b4e50df68646972`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5787
+### [opensro-dev/opensro] fix(client): a readback rejected by a lost device recovers the device, not ends the session (5894)
+- **Base Commit:** `68b1b4d6e872e41c0f3eaff0922543314245f730`
+- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5895
 
-### [nwverse/persona] fix(extmgr): compile the Lark document link patterns on first use with lazyre
-- **Base Commit:** `11c3659322285d5149c9e5fbfaee214a85cf044f`
-- **Solution PR:** https://github.com/nwverse/persona/pull/23481
+### [opensro-dev/opensro] fix(client): the Contributor title on the name line is yellow again (#5892)
+- **Base Commit:** `68b1b4d6e872e41c0f3eaff0922543314245f730`
+- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5893
 
-### [nwverse/persona] fix(hub): leave settings catalog filtering to the manager, so persona-hub stops linking settingscatalog
-- **Base Commit:** `d6b937bb854a2a11050444f3c4fedeb9cd0af3c1`
-- **Solution PR:** https://github.com/nwverse/persona/pull/23472
+### [imtemp-dev/claude-bts] fix(feature): a checkout matches a feature created before its repository had an origin
+- **Base Commit:** `21a2f26035b25b1c90c256501a451cbcfa092368`
+- **Solution PR:** https://github.com/imtemp-dev/claude-bts/pull/76
 
-### [nwverse/persona] fix(assistant): settings catalog titles and labels from the locale files
-- **Base Commit:** `3ee350c19d2eb9030065c546a4b684831d920568`
-- **Solution PR:** https://github.com/nwverse/persona/pull/23463
+### [ben-ranford/lopper] fix(advisory): require one complete YAML document
+- **Base Commit:** `ed77087e2149c200fe2e87a02df69a337d978a0f`
+- **Solution PR:** https://github.com/ben-ranford/lopper/pull/2020
 
-### [Chemaclass/agnostic-ai] fix(sync): spell a missing inline import as its line does on Windows
-- **Base Commit:** `85b8b5eb66cdf0804fa9e8cadc9347d1911e440e`
-- **Solution PR:** https://github.com/Chemaclass/agnostic-ai/pull/4592
+### [apache/incubator-seata-go] bugfix: regenerate DBType stringer to include DBTypeMARIADB
+- **Base Commit:** `fccafc54519c2e1a30f3dc5560b41e0d57626271`
+- **Solution PR:** https://github.com/apache/incubator-seata-go/pull/1252
