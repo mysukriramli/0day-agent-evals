@@ -1,46 +1,46 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-05.
+> Uncontaminated bugs merged after 2026-12-06.
 
-### [charludo/hass-closest-intent] matching: fix regressions from #49
-- **Base Commit:** `3a4d721204c79e643e9ca7e706d89211d5df3c0f`
-- **Solution PR:** https://github.com/charludo/hass-closest-intent/pull/50
+### [ACE-Collective/ace3] Load DefaultObservable on first use in the observable registry serializer
+- **Base Commit:** `5b2fc0ae3cb64239c9a0488fcafe18793e24169c`
+- **Solution PR:** https://github.com/ACE-Collective/ace3/pull/1425
 
-### [gimp-mcp/gimp-mcp] Revert #199: run the Issue Labeler on pull_request again
-- **Base Commit:** `2b8baddef52b387bf2c3f83dfe209290b4af7c06`
-- **Solution PR:** https://github.com/gimp-mcp/gimp-mcp/pull/200
+### [roboflow/supervision] fix(annotators): keep the scene around non-square icons without alpha
+- **Base Commit:** `70603f7a89672112785c88392c2bd7249de3d701`
+- **Solution PR:** https://github.com/roboflow/supervision/pull/3168
 
-### [NVIDIA/auto-ontology] Read a table description with commas whole, and keep columns across newlines
-- **Base Commit:** `d1bc33e456f7fbfee792e6e7d2d7c681fc8a6755`
-- **Solution PR:** https://github.com/NVIDIA/auto-ontology/pull/897
+### [Gex-Development/athena-backend] fix(regras): send trust and fraud doubts to the fraud queue
+- **Base Commit:** `9a3f431d2a1b03a8a7da179f6845dc81011689d7`
+- **Solution PR:** https://github.com/Gex-Development/athena-backend/pull/486
 
-### [buuuki/termia-plugins] fix(sftp): clear stale listings on reconnect
-- **Base Commit:** `7783c119eb9ccd947f2fc49af36979162e952c99`
-- **Solution PR:** https://github.com/buuuki/termia-plugins/pull/4
+### [modoboa/modoboa] fix(auth): refuse LDAP login gracefully when email attribute is missing
+- **Base Commit:** `c207c23b9e27cb91e6013046f66bc716c780efff`
+- **Solution PR:** https://github.com/modoboa/modoboa/pull/4451
 
-### [dmuiX/k3s-on-omv-infra] fix(victoria-metrics): drop retired stack namespace selector and keep 10s cAdvisor scrape
-- **Base Commit:** `9d0e707f1885ba31d6951aa51f81070bdc278fde`
-- **Solution PR:** https://github.com/dmuiX/k3s-on-omv-infra/pull/327
+### [mrveiss/AutoBot-AI] fix(ci): guard-subjects summary prints unknown, not 0.0 / 0.0, when durations are absent (#22743)
+- **Base Commit:** `1a2026de080a397e8e7098f308b7c5e23b67683f`
+- **Solution PR:** https://github.com/mrveiss/AutoBot-AI/pull/22838
 
-### [pvlib/pvlib-python] Fix clearsky.haurwitz for integer and NaN zenith
-- **Base Commit:** `35f601ff86eb0ccb102e06e38600c5e6c6a8678d`
-- **Solution PR:** https://github.com/pvlib/pvlib-python/pull/2978
+### [aseguragonzalez/python-seedwork] ci: run PR Title Lint on pull_request
+- **Base Commit:** `0256a006b04241ae74c6224f68780c251104d7c1`
+- **Solution PR:** https://github.com/aseguragonzalez/python-seedwork/pull/131
 
-### [NowanIlfideme/pydantic-yaml] Harden version detection for editable installs
-- **Base Commit:** `4160e4126ee9bd75145fca39992261351b8dacfa`
-- **Solution PR:** https://github.com/NowanIlfideme/pydantic-yaml/pull/352
+### [roboflow/supervision] fix(detection): keep exact whole dimensions in `resize_masks`
+- **Base Commit:** `52d1fb4d4bbd4894218f94c23b2817632cded19a`
+- **Solution PR:** https://github.com/roboflow/supervision/pull/3167
 
-### [pvlib/pvlib-python] Return NaN from masking_angle_passias for NaN surface_tilt
-- **Base Commit:** `35f601ff86eb0ccb102e06e38600c5e6c6a8678d`
-- **Solution PR:** https://github.com/pvlib/pvlib-python/pull/2977
+### [blacklanternsecurity/bbot] fix(interactsh): 2048-bit client key; keep the session secret out of logs
+- **Base Commit:** `6b695d2aba45c1237bfea85f86851ebf094fcbd3`
+- **Solution PR:** https://github.com/blacklanternsecurity/bbot/pull/3706
 
-### [modm-io/modm-data] [nrfx] Mark the nRF52 code RAM as an alias of the data RAM
-- **Base Commit:** `9f2c82b71c6de6332df6f047f24e4762410d54ab`
-- **Solution PR:** https://github.com/modm-io/modm-data/pull/52
+### [roboflow/supervision] fix(video): protect source when output points to the same file
+- **Base Commit:** `5c04c991472eef4d0cdc13602cc1ba454e2cf10a`
+- **Solution PR:** https://github.com/roboflow/supervision/pull/3165
 
-### [dmuiX/k3s-on-omv-infra] fix(openbao): allow the vmagent metrics peer over HBONE
-- **Base Commit:** `265ed4e6b8945fd4874f15b72839424fb6503ad0`
-- **Solution PR:** https://github.com/dmuiX/k3s-on-omv-infra/pull/329
+### [roboflow/supervision] fix(video): raise when a frame does not match the VideoSink size
+- **Base Commit:** `52d1fb4d4bbd4894218f94c23b2817632cded19a`
+- **Solution PR:** https://github.com/roboflow/supervision/pull/3161
 
-### [QyongGin/DocuMind] fix(ai): 재순위가 소개 글을 쓰면 업로드 때 표 소개 글 만들기
-- **Base Commit:** `ac7b26d89e21cce4c5a06d598ce8957f9f1a2570`
-- **Solution PR:** https://github.com/QyongGin/DocuMind/pull/384
+### [roswellien/CoreCriticalProject] Fix runtime: release PilotScreen during engine cleanup
+- **Base Commit:** `6b24bed84f9dd6838189bff32126c18f020e7de3`
+- **Solution PR:** https://github.com/roswellien/CoreCriticalProject/pull/303

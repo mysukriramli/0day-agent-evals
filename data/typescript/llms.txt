@@ -1,34 +1,22 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-05.
+> Uncontaminated bugs merged after 2026-12-06.
 
-### [alrayyes/forge-dashboard] fix(forgejo): hold a reply cut off while it is read like a reset connection
-- **Base Commit:** `a36fa78db38b908d7042e6b5122210628466cee8`
-- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/6055
+### [sayuvi/sayuvi.dev] fix: install missing dep
+- **Base Commit:** `1070c8faff2aa611ed37bbb59a470a62d29eddcf`
+- **Solution PR:** https://github.com/sayuvi/sayuvi.dev/pull/18
 
-### [krovomi/WorkPilot-AI] fix(estimation): draw the « without AI » range in orange, not amber
-- **Base Commit:** `c9e62d8a4c7d8d2d5474f4233c689a194a63a141`
-- **Solution PR:** https://github.com/krovomi/WorkPilot-AI/pull/1689
+### [Owusu1946/mates] fix(web): keep mobile role selection close to the preview
+- **Base Commit:** `9ccc645b6764ddf29f1091ec071b011988b08637`
+- **Solution PR:** https://github.com/Owusu1946/mates/pull/251
 
-### [kysely-org/kysely] fix: allow ControlledTransaction<any> to satisfy Transaction<DB>
-- **Base Commit:** `698078cd191656bfbbf6c9a828b06f986641afab`
-- **Solution PR:** https://github.com/kysely-org/kysely/pull/2431
+### [c2corg/c2c_ui] fix(menu): the logo shows the feed again on the home page
+- **Base Commit:** `b92cd68e68e883e5e38cb40030a2b380d75f4e85`
+- **Solution PR:** https://github.com/c2corg/c2c_ui/pull/5510
 
-### [krovomi/WorkPilot-AI] fix(task-detail): icon-only IDE button in the Changes diff header
-- **Base Commit:** `1397ee2dca5c9a402e608050312390da522fe074`
-- **Solution PR:** https://github.com/krovomi/WorkPilot-AI/pull/1688
+### [c2corg/c2c_ui] fix(diff): dark theme colors for the version differences
+- **Base Commit:** `b92cd68e68e883e5e38cb40030a2b380d75f4e85`
+- **Solution PR:** https://github.com/c2corg/c2c_ui/pull/5509
 
-### [m-bonanno/job-radar] fix: the ral back on the card, after the take-home estimate (#161)
-- **Base Commit:** `36ab3a7f43096f1daa4770fee34020ef6b6810df`
-- **Solution PR:** https://github.com/m-bonanno/job-radar/pull/214
-
-### [m-bonanno/job-radar] fix(eval): score with the ai, not the small comparing model that the server lists first
-- **Base Commit:** `36ab3a7f43096f1daa4770fee34020ef6b6810df`
-- **Solution PR:** https://github.com/m-bonanno/job-radar/pull/215
-
-### [INTAFACED/intafaced] test(copy-bots): J-copy-bots-otc-22 #6 sells its second signal at a TEST 18% house commission, so the two sales' commission is the step's 1 (#13452)
-- **Base Commit:** `13f3ef7a535c5bc46f42ac0580195ad352d8105f`
-- **Solution PR:** https://github.com/INTAFACED/intafaced/pull/14182
-
-### [fujidana/vscode-spec-data] fix: event handler of webview not disposed properly
-- **Base Commit:** `4e20ae0b73c54bb0643a536b4af8fb4bf1941de4`
-- **Solution PR:** https://github.com/fujidana/vscode-spec-data/pull/70
+### [Owusu1946/mates] fix(desktop): real app logos are back, and reminders get a bell
+- **Base Commit:** `9ccc645b6764ddf29f1091ec071b011988b08637`
+- **Solution PR:** https://github.com/Owusu1946/mates/pull/249

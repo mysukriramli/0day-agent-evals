@@ -1,30 +1,26 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-05.
+> Uncontaminated bugs merged after 2026-12-06.
 
-### [Netcracker/qubership-logging-operator] fix(deps): update github.com/netcracker/qubership-logging-operator/api digest to ed65bab
-- **Base Commit:** `ed65bab09115f3922159e3cea447088a214a17c9`
-- **Solution PR:** https://github.com/Netcracker/qubership-logging-operator/pull/828
+### [nsgo-dev/nsgo] fix(core): mark root dirty on overlay room toggle and fix CI test regressions
+- **Base Commit:** `6de5cfb6cd7d0e149b8779003899f012860b0878`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/3388
 
-### [ben-ranford/lopper] fix(safeioreadcheck): resolve limits across build variants
-- **Base Commit:** `f78cc83fc5384a6a1c4b7d1c311f5e381f6877da`
-- **Solution PR:** https://github.com/ben-ranford/lopper/pull/2037
+### [drzero42/nexorious] fix(db): add a check constraint for user_games.play_status
+- **Base Commit:** `6ccfece8664d799fed2af726801fb7a1a0bd5501`
+- **Solution PR:** https://github.com/drzero42/nexorious/pull/1699
 
-### [opensro-dev/opensro] fix(client): a readback rejected by a lost device recovers the device, not ends the session (5894)
-- **Base Commit:** `68b1b4d6e872e41c0f3eaff0922543314245f730`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5895
+### [JorisJonkers-dev/omnigent-fleet] fix(hosts): resolve PATH's system entries to store paths at every host start
+- **Base Commit:** `d4eaf64d24f7d36328274931e43e9ebb4b5e22bd`
+- **Solution PR:** https://github.com/JorisJonkers-dev/omnigent-fleet/pull/54
 
-### [opensro-dev/opensro] fix(client): the Contributor title on the name line is yellow again (#5892)
-- **Base Commit:** `68b1b4d6e872e41c0f3eaff0922543314245f730`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/5893
+### [Netcracker/qubership-core-facade-operator] fix(ci): fix for link-checker workflow
+- **Base Commit:** `c90f76cdcb0b28f9a361b52c7e2e6b30a817e83a`
+- **Solution PR:** https://github.com/Netcracker/qubership-core-facade-operator/pull/338
 
-### [imtemp-dev/claude-bts] fix(feature): a checkout matches a feature created before its repository had an origin
-- **Base Commit:** `21a2f26035b25b1c90c256501a451cbcfa092368`
-- **Solution PR:** https://github.com/imtemp-dev/claude-bts/pull/76
+### [Netcracker/qubership-zookeeper] fix: unify PVC resize timeout error and correct OpenSpec story reference
+- **Base Commit:** `781f6d97576c50b29368da4c79f2acec8d12c061`
+- **Solution PR:** https://github.com/Netcracker/qubership-zookeeper/pull/226
 
-### [ben-ranford/lopper] fix(advisory): require one complete YAML document
-- **Base Commit:** `ed77087e2149c200fe2e87a02df69a337d978a0f`
-- **Solution PR:** https://github.com/ben-ranford/lopper/pull/2020
-
-### [apache/incubator-seata-go] bugfix: regenerate DBType stringer to include DBTypeMARIADB
-- **Base Commit:** `fccafc54519c2e1a30f3dc5560b41e0d57626271`
-- **Solution PR:** https://github.com/apache/incubator-seata-go/pull/1252
+### [Netcracker/qubership-core-dbaas-agent] fix(ci): fix for link-checker workflow
+- **Base Commit:** `7fdb3b361d60a1aabf48e21a47f6307ce91d82b0`
+- **Solution PR:** https://github.com/Netcracker/qubership-core-dbaas-agent/pull/270
