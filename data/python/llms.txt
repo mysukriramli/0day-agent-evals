@@ -1,46 +1,54 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-06.
+> Uncontaminated bugs merged after 2026-12-07.
 
-### [ACE-Collective/ace3] Load DefaultObservable on first use in the observable registry serializer
-- **Base Commit:** `5b2fc0ae3cb64239c9a0488fcafe18793e24169c`
-- **Solution PR:** https://github.com/ACE-Collective/ace3/pull/1425
+### [docling-project/docling] fix: sniff the format of a stream from its start
+- **Base Commit:** `40e490c8d93ef51e4f270feb02c3bb14851f0405`
+- **Solution PR:** https://github.com/docling-project/docling/pull/5665
 
-### [roboflow/supervision] fix(annotators): keep the scene around non-square icons without alpha
-- **Base Commit:** `70603f7a89672112785c88392c2bd7249de3d701`
-- **Solution PR:** https://github.com/roboflow/supervision/pull/3168
+### [docling-project/docling] fix(office): emit math-mode LaTeX for OMML symbols
+- **Base Commit:** `40e490c8d93ef51e4f270feb02c3bb14851f0405`
+- **Solution PR:** https://github.com/docling-project/docling/pull/5667
 
-### [Gex-Development/athena-backend] fix(regras): send trust and fraud doubts to the fraud queue
-- **Base Commit:** `9a3f431d2a1b03a8a7da179f6845dc81011689d7`
-- **Solution PR:** https://github.com/Gex-Development/athena-backend/pull/486
+### [docling-project/docling] fix(utils): raise on HTTP error responses in download_url_with_progress
+- **Base Commit:** `40e490c8d93ef51e4f270feb02c3bb14851f0405`
+- **Solution PR:** https://github.com/docling-project/docling/pull/5661
 
-### [modoboa/modoboa] fix(auth): refuse LDAP login gracefully when email attribute is missing
-- **Base Commit:** `c207c23b9e27cb91e6013046f66bc716c780efff`
-- **Solution PR:** https://github.com/modoboa/modoboa/pull/4451
+### [OpenAstronomy/minimum_dependencies] Fix obvious README typos
+- **Base Commit:** `212e6fc565adedfdf57b7be49e6a229d575cc66d`
+- **Solution PR:** https://github.com/OpenAstronomy/minimum_dependencies/pull/35
 
-### [mrveiss/AutoBot-AI] fix(ci): guard-subjects summary prints unknown, not 0.0 / 0.0, when durations are absent (#22743)
-- **Base Commit:** `1a2026de080a397e8e7098f308b7c5e23b67683f`
-- **Solution PR:** https://github.com/mrveiss/AutoBot-AI/pull/22838
+### [modoboa/modoboa] fix(core): don't let other users read the instance secrets
+- **Base Commit:** `22ee504b7ed6ec5d1a2321dadf956b6e699ddab1`
+- **Solution PR:** https://github.com/modoboa/modoboa/pull/4458
 
-### [aseguragonzalez/python-seedwork] ci: run PR Title Lint on pull_request
-- **Base Commit:** `0256a006b04241ae74c6224f68780c251104d7c1`
-- **Solution PR:** https://github.com/aseguragonzalez/python-seedwork/pull/131
+### [blakeblackshear/frigate-hass-integration] Don't log the query string of proxied requests with no Frigate client (#1166)
+- **Base Commit:** `a48de4de3924a8a8cea2ad917ae0832697e3ac2f`
+- **Solution PR:** https://github.com/blakeblackshear/frigate-hass-integration/pull/1192
 
-### [roboflow/supervision] fix(detection): keep exact whole dimensions in `resize_masks`
-- **Base Commit:** `52d1fb4d4bbd4894218f94c23b2817632cded19a`
-- **Solution PR:** https://github.com/roboflow/supervision/pull/3167
+### [pydantic/pydantic-ai] Reject unknown `scope` values in `ConversationSearch` and `ConversationSearchToolset`
+- **Base Commit:** `4efea40853a0c38d466cf2a4b5faab7fbf4c9812`
+- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/16672
 
-### [blacklanternsecurity/bbot] fix(interactsh): 2048-bit client key; keep the session secret out of logs
-- **Base Commit:** `6b695d2aba45c1237bfea85f86851ebf094fcbd3`
-- **Solution PR:** https://github.com/blacklanternsecurity/bbot/pull/3706
+### [docling-project/docling] fix(ods): forward image_loader when converting ODS table cells
+- **Base Commit:** `40e490c8d93ef51e4f270feb02c3bb14851f0405`
+- **Solution PR:** https://github.com/docling-project/docling/pull/5659
 
-### [roboflow/supervision] fix(video): protect source when output points to the same file
-- **Base Commit:** `5c04c991472eef4d0cdc13602cc1ba454e2cf10a`
-- **Solution PR:** https://github.com/roboflow/supervision/pull/3165
+### [jupyter-ai-contrib/jupyter-ai-acp-client] Exclude `PersonaNotAuthenticated` from `acp_server_init` failure
+- **Base Commit:** `f7ab947f08ec6666fa17b6a314612cbffe7ff13e`
+- **Solution PR:** https://github.com/jupyter-ai-contrib/jupyter-ai-acp-client/pull/220
 
-### [roboflow/supervision] fix(video): raise when a frame does not match the VideoSink size
-- **Base Commit:** `52d1fb4d4bbd4894218f94c23b2817632cded19a`
-- **Solution PR:** https://github.com/roboflow/supervision/pull/3161
+### [jupyter-ai-contrib/jupyter-ai-acp-client] Require agent-client-protocol 0.12.1 to keep session updates ordered
+- **Base Commit:** `f7ab947f08ec6666fa17b6a314612cbffe7ff13e`
+- **Solution PR:** https://github.com/jupyter-ai-contrib/jupyter-ai-acp-client/pull/222
 
-### [roswellien/CoreCriticalProject] Fix runtime: release PilotScreen during engine cleanup
-- **Base Commit:** `6b24bed84f9dd6838189bff32126c18f020e7de3`
-- **Solution PR:** https://github.com/roswellien/CoreCriticalProject/pull/303
+### [jupyter-ai-contrib/jupyter-ai-acp-client] Keep slash commands at the start of the prompt
+- **Base Commit:** `f7ab947f08ec6666fa17b6a314612cbffe7ff13e`
+- **Solution PR:** https://github.com/jupyter-ai-contrib/jupyter-ai-acp-client/pull/221
+
+### [paperless-ngx/paperless-ngx] Fix: place confirm button popover on body
+- **Base Commit:** `8a41326f42d7d2b44924c27e9ad99dd0aa324cac`
+- **Solution PR:** https://github.com/paperless-ngx/paperless-ngx/pull/14987
+
+### [mkhellat/codebud] fix(loop): write the revised answer as plain text, decide in JSON
+- **Base Commit:** `24be5338c754239551b4001abb86769ba11d7f1a`
+- **Solution PR:** https://github.com/mkhellat/codebud/pull/71

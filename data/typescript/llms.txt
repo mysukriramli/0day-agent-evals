@@ -1,22 +1,38 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-06.
+> Uncontaminated bugs merged after 2026-12-07.
 
-### [sayuvi/sayuvi.dev] fix: install missing dep
-- **Base Commit:** `1070c8faff2aa611ed37bbb59a470a62d29eddcf`
-- **Solution PR:** https://github.com/sayuvi/sayuvi.dev/pull/18
+### [strands-agents/harness-sdk] fix(python): sliding window keeps pinning until the history holds pin_first messages
+- **Base Commit:** `659e47360b53323c51990a062c08163a68fecda0`
+- **Solution PR:** https://github.com/strands-agents/harness-sdk/pull/6461
 
-### [Owusu1946/mates] fix(web): keep mobile role selection close to the preview
-- **Base Commit:** `9ccc645b6764ddf29f1091ec071b011988b08637`
-- **Solution PR:** https://github.com/Owusu1946/mates/pull/251
+### [won-payday/frontend] fix: 공통 버튼 및 금액 입력 조작 개선 (#7)
+- **Base Commit:** `60b2d8cacae97bfccf52f83cb980b130cbdeaf50`
+- **Solution PR:** https://github.com/won-payday/frontend/pull/197
 
-### [c2corg/c2c_ui] fix(menu): the logo shows the feed again on the home page
-- **Base Commit:** `b92cd68e68e883e5e38cb40030a2b380d75f4e85`
-- **Solution PR:** https://github.com/c2corg/c2c_ui/pull/5510
+### [OpenCRQ-Platform/opencrq] fix(supporting-assets): align the xtm one row of the sources card with the connector rows (#679)
+- **Base Commit:** `36899e4b58b142865deddac5393a58e944ff1f40`
+- **Solution PR:** https://github.com/OpenCRQ-Platform/opencrq/pull/680
 
-### [c2corg/c2c_ui] fix(diff): dark theme colors for the version differences
-- **Base Commit:** `b92cd68e68e883e5e38cb40030a2b380d75f4e85`
-- **Solution PR:** https://github.com/c2corg/c2c_ui/pull/5509
+### [won-payday/frontend] fix: 배분안 생활비 하한 검증 (#45)
+- **Base Commit:** `ea77b7ab64db31f5934f32412ec78a1fd3d98623`
+- **Solution PR:** https://github.com/won-payday/frontend/pull/194
 
-### [Owusu1946/mates] fix(desktop): real app logos are back, and reminders get a bell
-- **Base Commit:** `9ccc645b6764ddf29f1091ec071b011988b08637`
-- **Solution PR:** https://github.com/Owusu1946/mates/pull/249
+### [fluxvita/saveslot] ci: give the PostgreSQL service containers 1 GB of shared memory
+- **Base Commit:** `7bbd817dcf266d6802a04052d82b63d4a4e2c2e0`
+- **Solution PR:** https://github.com/fluxvita/saveslot/pull/640
+
+### [marcelusfernandes/lohra-ts] fix(terminal): resolva o shell POSIX relativo no cwd do filho
+- **Base Commit:** `77c0b63f1047ece1caf68471cde2e3e72291a0c1`
+- **Solution PR:** https://github.com/marcelusfernandes/lohra-ts/pull/1135
+
+### [kiwi-init/channels] Seats: compare process start time in reachOf and heldElsewhere
+- **Base Commit:** `f8c7fb2475d10acad428cbde2fc246d72f7fcb59`
+- **Solution PR:** https://github.com/kiwi-init/channels/pull/2837
+
+### [seantunley/tradeapp] fix(licence-disc): read washed-out discs with the budget left over (#610)
+- **Base Commit:** `fefd564a40dbc8769afc156892d0ef12606e489f`
+- **Solution PR:** https://github.com/seantunley/tradeapp/pull/613
+
+### [NaaVRE/NaaVRE-workflow-jupyterlab] CellShareDialog.tsx sends the latest shared_with_scopes on apply
+- **Base Commit:** `844cf080708d933d93ff4c84cf66b915ad876ed6`
+- **Solution PR:** https://github.com/NaaVRE/NaaVRE-workflow-jupyterlab/pull/249

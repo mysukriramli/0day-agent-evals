@@ -1,26 +1,26 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-06.
+> Uncontaminated bugs merged after 2026-12-07.
 
-### [nsgo-dev/nsgo] fix(core): mark root dirty on overlay room toggle and fix CI test regressions
-- **Base Commit:** `6de5cfb6cd7d0e149b8779003899f012860b0878`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/3388
+### [alrayyes/forge-dashboard] fix: report a whole GitHub REST reply with truncated JSON as unknown
+- **Base Commit:** `f05803e63308fc379b28e42f0caf669e63e51337`
+- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/6314
 
-### [drzero42/nexorious] fix(db): add a check constraint for user_games.play_status
-- **Base Commit:** `6ccfece8664d799fed2af726801fb7a1a0bd5501`
-- **Solution PR:** https://github.com/drzero42/nexorious/pull/1699
+### [woodpecker-ci/woodpecker] Check the agent lookup error before use in UnregisterAgent
+- **Base Commit:** `826e79a5c355d010797da5ba9b7aa6e07a5dc055`
+- **Solution PR:** https://github.com/woodpecker-ci/woodpecker/pull/7702
 
-### [JorisJonkers-dev/omnigent-fleet] fix(hosts): resolve PATH's system entries to store paths at every host start
-- **Base Commit:** `d4eaf64d24f7d36328274931e43e9ebb4b5e22bd`
-- **Solution PR:** https://github.com/JorisJonkers-dev/omnigent-fleet/pull/54
+### [evcc-io/evcc] Enphase: fix pv voltages and currents without production meter
+- **Base Commit:** `19074210df2700935b5f10dfda786e2ea400ae99`
+- **Solution PR:** https://github.com/evcc-io/evcc/pull/36983
 
-### [Netcracker/qubership-core-facade-operator] fix(ci): fix for link-checker workflow
-- **Base Commit:** `c90f76cdcb0b28f9a361b52c7e2e6b30a817e83a`
-- **Solution PR:** https://github.com/Netcracker/qubership-core-facade-operator/pull/338
+### [go-ldap/ldap] fix: read the newcookie value from Data in NewControlSyncInfo
+- **Base Commit:** `a41b2a26f37f9bda6d29f97904389dd733dfea84`
+- **Solution PR:** https://github.com/go-ldap/ldap/pull/655
 
-### [Netcracker/qubership-zookeeper] fix: unify PVC resize timeout error and correct OpenSpec story reference
-- **Base Commit:** `781f6d97576c50b29368da4c79f2acec8d12c061`
-- **Solution PR:** https://github.com/Netcracker/qubership-zookeeper/pull/226
+### [alrayyes/forge-dashboard] fix(web): keep the header inside tablet widths
+- **Base Commit:** `4afd5992697cf0988a9dba48789235a1516f0cc3`
+- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/6329
 
-### [Netcracker/qubership-core-dbaas-agent] fix(ci): fix for link-checker workflow
-- **Base Commit:** `7fdb3b361d60a1aabf48e21a47f6307ce91d82b0`
-- **Solution PR:** https://github.com/Netcracker/qubership-core-dbaas-agent/pull/270
+### [alrayyes/forge-dashboard] fix(web): keep same-named repositories on two forges apart on Insights
+- **Base Commit:** `86567277a6476bb02ac9fbbddb143a359bf68add`
+- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/6300
