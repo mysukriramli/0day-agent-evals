@@ -1,54 +1,34 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-07.
+> Uncontaminated bugs merged after 2026-12-08.
 
-### [docling-project/docling] fix: sniff the format of a stream from its start
-- **Base Commit:** `40e490c8d93ef51e4f270feb02c3bb14851f0405`
-- **Solution PR:** https://github.com/docling-project/docling/pull/5665
+### [nipreps/nipost] fix: Write the package version to _version.py at build
+- **Base Commit:** `6ccb87e842d1127359bd4b803068d752460e7143`
+- **Solution PR:** https://github.com/nipreps/nipost/pull/12
 
-### [docling-project/docling] fix(office): emit math-mode LaTeX for OMML symbols
-- **Base Commit:** `40e490c8d93ef51e4f270feb02c3bb14851f0405`
-- **Solution PR:** https://github.com/docling-project/docling/pull/5667
+### [petl-developers/petl] Keep non-integral numbers unchanged in numparser()
+- **Base Commit:** `0a1f0a1a950829cbcd62ead28850feacd911bd1f`
+- **Solution PR:** https://github.com/petl-developers/petl/pull/910
 
-### [docling-project/docling] fix(utils): raise on HTTP error responses in download_url_with_progress
-- **Base Commit:** `40e490c8d93ef51e4f270feb02c3bb14851f0405`
-- **Solution PR:** https://github.com/docling-project/docling/pull/5661
+### [samcorky/menagerist] fix: let a band or group meet its Wikidata record, and pair artists with people
+- **Base Commit:** `be3652da6da8ad29b4156756f50e538e36207842`
+- **Solution PR:** https://github.com/samcorky/menagerist/pull/1307
 
-### [OpenAstronomy/minimum_dependencies] Fix obvious README typos
-- **Base Commit:** `212e6fc565adedfdf57b7be49e6a229d575cc66d`
-- **Solution PR:** https://github.com/OpenAstronomy/minimum_dependencies/pull/35
+### [marcusbandit/diablo] fix(nvim): the Diablo panel drops line numbers and wraps hidden output at its own width
+- **Base Commit:** `6d3b2bf7f96e82c7562eaa084355e87cc50f668b`
+- **Solution PR:** https://github.com/marcusbandit/diablo/pull/346
 
-### [modoboa/modoboa] fix(core): don't let other users read the instance secrets
-- **Base Commit:** `22ee504b7ed6ec5d1a2321dadf956b6e699ddab1`
-- **Solution PR:** https://github.com/modoboa/modoboa/pull/4458
+### [Fast-64/fast64] [OoT] Fix rotation issues when importing scenes
+- **Base Commit:** `bcf1d8b3ca702b1c5e65fa380d87eb1430032746`
+- **Solution PR:** https://github.com/Fast-64/fast64/pull/766
 
-### [blakeblackshear/frigate-hass-integration] Don't log the query string of proxied requests with no Frigate client (#1166)
-- **Base Commit:** `a48de4de3924a8a8cea2ad917ae0832697e3ac2f`
-- **Solution PR:** https://github.com/blakeblackshear/frigate-hass-integration/pull/1192
+### [datagouv/hydra] fix: change load_catalog logic order
+- **Base Commit:** `7bf24271069950fc1dfe2af0ab2f21d739da0be3`
+- **Solution PR:** https://github.com/datagouv/hydra/pull/527
 
-### [pydantic/pydantic-ai] Reject unknown `scope` values in `ConversationSearch` and `ConversationSearchToolset`
-- **Base Commit:** `4efea40853a0c38d466cf2a4b5faab7fbf4c9812`
-- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/16672
+### [isaac-sim/IsaacLab] Remove stand normals workaround from differential IK tutorial
+- **Base Commit:** `ce382a4d65279ed795e27df323b00423bbb8cfaf`
+- **Solution PR:** https://github.com/isaac-sim/IsaacLab/pull/9398
 
-### [docling-project/docling] fix(ods): forward image_loader when converting ODS table cells
-- **Base Commit:** `40e490c8d93ef51e4f270feb02c3bb14851f0405`
-- **Solution PR:** https://github.com/docling-project/docling/pull/5659
-
-### [jupyter-ai-contrib/jupyter-ai-acp-client] Exclude `PersonaNotAuthenticated` from `acp_server_init` failure
-- **Base Commit:** `f7ab947f08ec6666fa17b6a314612cbffe7ff13e`
-- **Solution PR:** https://github.com/jupyter-ai-contrib/jupyter-ai-acp-client/pull/220
-
-### [jupyter-ai-contrib/jupyter-ai-acp-client] Require agent-client-protocol 0.12.1 to keep session updates ordered
-- **Base Commit:** `f7ab947f08ec6666fa17b6a314612cbffe7ff13e`
-- **Solution PR:** https://github.com/jupyter-ai-contrib/jupyter-ai-acp-client/pull/222
-
-### [jupyter-ai-contrib/jupyter-ai-acp-client] Keep slash commands at the start of the prompt
-- **Base Commit:** `f7ab947f08ec6666fa17b6a314612cbffe7ff13e`
-- **Solution PR:** https://github.com/jupyter-ai-contrib/jupyter-ai-acp-client/pull/221
-
-### [paperless-ngx/paperless-ngx] Fix: place confirm button popover on body
-- **Base Commit:** `8a41326f42d7d2b44924c27e9ad99dd0aa324cac`
-- **Solution PR:** https://github.com/paperless-ngx/paperless-ngx/pull/14987
-
-### [mkhellat/codebud] fix(loop): write the revised answer as plain text, decide in JSON
-- **Base Commit:** `24be5338c754239551b4001abb86769ba11d7f1a`
-- **Solution PR:** https://github.com/mkhellat/codebud/pull/71
+### [vllm-project/vllm] [Model] Gemma 4: clear error for checkpoints without a vision tower
+- **Base Commit:** `34eee532af296712fad7028a83d6f6c69aeb94ff`
+- **Solution PR:** https://github.com/vllm-project/vllm/pull/65835

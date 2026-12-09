@@ -1,38 +1,34 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-07.
+> Uncontaminated bugs merged after 2026-12-08.
 
-### [strands-agents/harness-sdk] fix(python): sliding window keeps pinning until the history holds pin_first messages
-- **Base Commit:** `659e47360b53323c51990a062c08163a68fecda0`
-- **Solution PR:** https://github.com/strands-agents/harness-sdk/pull/6461
+### [openai/codex-security] fix(action): show deferred review counts in the job summary and log
+- **Base Commit:** `8469e3119da60ebf64952c9ec7f8644674415d15`
+- **Solution PR:** https://github.com/openai/codex-security/pull/3197
 
-### [won-payday/frontend] fix: 공통 버튼 및 금액 입력 조작 개선 (#7)
-- **Base Commit:** `60b2d8cacae97bfccf52f83cb980b130cbdeaf50`
-- **Solution PR:** https://github.com/won-payday/frontend/pull/197
+### [ajnacloud-ksj/ui] fix(members): the not-member state says plainly to press Accept if invited
+- **Base Commit:** `08d9247effa3b6435dd2b6e8a31260baeffc5370`
+- **Solution PR:** https://github.com/ajnacloud-ksj/ui/pull/70
 
-### [OpenCRQ-Platform/opencrq] fix(supporting-assets): align the xtm one row of the sources card with the connector rows (#679)
-- **Base Commit:** `36899e4b58b142865deddac5393a58e944ff1f40`
-- **Solution PR:** https://github.com/OpenCRQ-Platform/opencrq/pull/680
+### [strands-agents/harness-sdk] fix(google): keep maxTokens stop reason when a tool call was emitted (TS)
+- **Base Commit:** `009fed08892ada274d1ebcaaafc944d40b669862`
+- **Solution PR:** https://github.com/strands-agents/harness-sdk/pull/6875
 
-### [won-payday/frontend] fix: 배분안 생활비 하한 검증 (#45)
-- **Base Commit:** `ea77b7ab64db31f5934f32412ec78a1fd3d98623`
-- **Solution PR:** https://github.com/won-payday/frontend/pull/194
+### [sauravGit/cairntrail] fix(site): diagram edge label contrast in dark theme
+- **Base Commit:** `bf267222853fb47e173e536398d768e2defe06d5`
+- **Solution PR:** https://github.com/sauravGit/cairntrail/pull/8
 
-### [fluxvita/saveslot] ci: give the PostgreSQL service containers 1 GB of shared memory
-- **Base Commit:** `7bbd817dcf266d6802a04052d82b63d4a4e2c2e0`
-- **Solution PR:** https://github.com/fluxvita/saveslot/pull/640
+### [johanrd/ember-maplibre-gl] Keep a source that a same-id component took over
+- **Base Commit:** `3bf5a5cfd1b2c45f56bd3085a16814fa2bcec340`
+- **Solution PR:** https://github.com/johanrd/ember-maplibre-gl/pull/75
 
-### [marcelusfernandes/lohra-ts] fix(terminal): resolva o shell POSIX relativo no cwd do filho
-- **Base Commit:** `77c0b63f1047ece1caf68471cde2e3e72291a0c1`
-- **Solution PR:** https://github.com/marcelusfernandes/lohra-ts/pull/1135
+### [strands-agents/harness-sdk] fix(writer): create the client per request so repeated sync calls work
+- **Base Commit:** `ad8ee64c992c779cea64a6550ad008730c6db2fc`
+- **Solution PR:** https://github.com/strands-agents/harness-sdk/pull/6177
 
-### [kiwi-init/channels] Seats: compare process start time in reachOf and heldElsewhere
-- **Base Commit:** `f8c7fb2475d10acad428cbde2fc246d72f7fcb59`
-- **Solution PR:** https://github.com/kiwi-init/channels/pull/2837
+### [NullVoxPopuli/nvp.ui] Fix the bent divider line in Toolbar
+- **Base Commit:** `f0512fe36c7d462f9c6a2f84b91e650c18b1e054`
+- **Solution PR:** https://github.com/NullVoxPopuli/nvp.ui/pull/186
 
-### [seantunley/tradeapp] fix(licence-disc): read washed-out discs with the budget left over (#610)
-- **Base Commit:** `fefd564a40dbc8769afc156892d0ef12606e489f`
-- **Solution PR:** https://github.com/seantunley/tradeapp/pull/613
-
-### [NaaVRE/NaaVRE-workflow-jupyterlab] CellShareDialog.tsx sends the latest shared_with_scopes on apply
-- **Base Commit:** `844cf080708d933d93ff4c84cf66b915ad876ed6`
-- **Solution PR:** https://github.com/NaaVRE/NaaVRE-workflow-jupyterlab/pull/249
+### [deegalabs/konclave] fix(ui): say in Portuguese not to use a vault the coordinator holds differently
+- **Base Commit:** `b402b6d4adb50f2d35f6324218c0112a9fa60ed8`
+- **Solution PR:** https://github.com/deegalabs/konclave/pull/1261
