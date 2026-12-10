@@ -1,34 +1,22 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-08.
+> Uncontaminated bugs merged after 2026-12-09.
 
-### [openai/codex-security] fix(action): show deferred review counts in the job summary and log
-- **Base Commit:** `8469e3119da60ebf64952c9ec7f8644674415d15`
-- **Solution PR:** https://github.com/openai/codex-security/pull/3197
+### [theholocron/holocron] fix(ci): Codecov ignores CircleCI, so a shadow run never blocks a merge
+- **Base Commit:** `2eba0162c687d5c9b1dc1468350141cf76ba1962`
+- **Solution PR:** https://github.com/theholocron/holocron/pull/3190
 
-### [ajnacloud-ksj/ui] fix(members): the not-member state says plainly to press Accept if invited
-- **Base Commit:** `08d9247effa3b6435dd2b6e8a31260baeffc5370`
-- **Solution PR:** https://github.com/ajnacloud-ksj/ui/pull/70
+### [ownmcp/ownmcp] fix(desktop): Let GNOME tile the window side by side
+- **Base Commit:** `3857b0c3a6c89bdb737371c64d2b45460d406d65`
+- **Solution PR:** https://github.com/ownmcp/ownmcp/pull/191
 
-### [strands-agents/harness-sdk] fix(google): keep maxTokens stop reason when a tool call was emitted (TS)
-- **Base Commit:** `009fed08892ada274d1ebcaaafc944d40b669862`
-- **Solution PR:** https://github.com/strands-agents/harness-sdk/pull/6875
+### [guillemgonzalo/pocket-endurance] fix: the cargo shows as a plane on the globe while it flies
+- **Base Commit:** `33f6451075f0c1cf87c327e2ea2b9ee92fdcfae9`
+- **Solution PR:** https://github.com/guillemgonzalo/pocket-endurance/pull/167
 
-### [sauravGit/cairntrail] fix(site): diagram edge label contrast in dark theme
-- **Base Commit:** `bf267222853fb47e173e536398d768e2defe06d5`
-- **Solution PR:** https://github.com/sauravGit/cairntrail/pull/8
+### [radio-aktywne/peony] Fixed OpenAPI specification
+- **Base Commit:** `1f211897b0dffaf1509604e69c84c05c03a83eb3`
+- **Solution PR:** https://github.com/radio-aktywne/peony/pull/25
 
-### [johanrd/ember-maplibre-gl] Keep a source that a same-id component took over
-- **Base Commit:** `3bf5a5cfd1b2c45f56bd3085a16814fa2bcec340`
-- **Solution PR:** https://github.com/johanrd/ember-maplibre-gl/pull/75
-
-### [strands-agents/harness-sdk] fix(writer): create the client per request so repeated sync calls work
-- **Base Commit:** `ad8ee64c992c779cea64a6550ad008730c6db2fc`
-- **Solution PR:** https://github.com/strands-agents/harness-sdk/pull/6177
-
-### [NullVoxPopuli/nvp.ui] Fix the bent divider line in Toolbar
-- **Base Commit:** `f0512fe36c7d462f9c6a2f84b91e650c18b1e054`
-- **Solution PR:** https://github.com/NullVoxPopuli/nvp.ui/pull/186
-
-### [deegalabs/konclave] fix(ui): say in Portuguese not to use a vault the coordinator holds differently
-- **Base Commit:** `b402b6d4adb50f2d35f6324218c0112a9fa60ed8`
-- **Solution PR:** https://github.com/deegalabs/konclave/pull/1261
+### [Malcom-IO/oregon-uhp-explainer] Land a link to a section at its heading
+- **Base Commit:** `f7e6c5fcba15cb2a722299d1247b9d3b9177dcba`
+- **Solution PR:** https://github.com/Malcom-IO/oregon-uhp-explainer/pull/90

@@ -1,42 +1,22 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-08.
+> Uncontaminated bugs merged after 2026-12-09.
 
-### [alrayyes/forge-dashboard] fix(web): keep auto-merge usable after a busy 409
-- **Base Commit:** `2c6bf78ce88a8701bca5d435f2948754f66a3811`
-- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/6583
+### [alrayyes/forge-dashboard] test(storybook-shots): wait on the third browser's close, not a fixed 80 ms
+- **Base Commit:** `b023ee6cb4184248669454ab834f73c2f5bf8026`
+- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/6775
 
-### [roadrunner-server/status] test(status): expect 503 readiness when worker is busy
-- **Base Commit:** `f85110b243ff600b5e0e3234379d38bea6f1cede`
-- **Solution PR:** https://github.com/roadrunner-server/status/pull/178
+### [theory/jsonpath] Reject inversion of non-boolean functions
+- **Base Commit:** `94747b7d2c6b608b553fb39c6fefb3c387a82f94`
+- **Solution PR:** https://github.com/theory/jsonpath/pull/53
 
-### [jmrplens/gitlab-mcp-server] fix(orbit_fixtures): say the security nodes take Security Manager, so the fixture group needs Developer
-- **Base Commit:** `a5600ed7cff4a4c5e174d3ba360f6056cad7533a`
-- **Solution PR:** https://github.com/jmrplens/gitlab-mcp-server/pull/2042
+### [opensro-dev/opensro] fix(caravanai): balance the AI agents' packs and gear
+- **Base Commit:** `27cf02de903c7be04f8cf0793a26c2454dcbf3dc`
+- **Solution PR:** https://github.com/opensro-dev/opensro/pull/6200
 
-### [castai/cast-grafana-ds] Fix release workflow Node version
-- **Base Commit:** `2176f353eda22872c18dfdea187b3ae97f3d9302`
-- **Solution PR:** https://github.com/castai/cast-grafana-ds/pull/26
+### [subyard/subyard] Allow manual core CI runs and document CI triggers
+- **Base Commit:** `124df60711092eafbcc8a837fdd7461dbb94773a`
+- **Solution PR:** https://github.com/subyard/subyard/pull/494
 
-### [arduino/arduino-flasher-cli] fix: generate rawprogram0.nouser.xml if not present
-- **Base Commit:** `0aec601faeb4e7d7ac38734384579e580c425008`
-- **Solution PR:** https://github.com/arduino/arduino-flasher-cli/pull/122
-
-### [roadrunner-server/centrifuge] revert(status): require ready worker in Ready check
-- **Base Commit:** `00d9261c1277ae49ab00afdedccd1048780e6ef2`
-- **Solution PR:** https://github.com/roadrunner-server/centrifuge/pull/260
-
-### [roadrunner-server/jobs] revert(status): require ready worker in Ready check
-- **Base Commit:** `433a93175804d8ba4eee6ccd5b5b771c82c8d1a0`
-- **Solution PR:** https://github.com/roadrunner-server/jobs/pull/174
-
-### [roadrunner-server/grpc] revert(status): require ready worker in Ready check
-- **Base Commit:** `982316068fd414621450dc7d54d266f3779cc21b`
-- **Solution PR:** https://github.com/roadrunner-server/grpc/pull/164
-
-### [roadrunner-server/http] revert(status): require ready worker in Ready check
-- **Base Commit:** `dabe3f06d8ccb5626a3b5b2707635793e64b5b66`
-- **Solution PR:** https://github.com/roadrunner-server/http/pull/329
-
-### [alrayyes/forge-dashboard] fix(web): a read answering after the session ended leaves no nav counts hint
-- **Base Commit:** `9cbd85fccf44b9b2f4cf073053579cd5d560da2c`
-- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/6572
+### [inkwall-dev/inkwall] test(grpcwire): let a message past the depth give its text in the fuzz target
+- **Base Commit:** `b5ed48feae484c5a7aa480b68583ce062873806d`
+- **Solution PR:** https://github.com/inkwall-dev/inkwall/pull/914
