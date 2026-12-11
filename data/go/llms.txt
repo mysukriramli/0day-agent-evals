@@ -1,22 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-09.
+> Uncontaminated bugs merged after 2026-12-10.
 
-### [alrayyes/forge-dashboard] test(storybook-shots): wait on the third browser's close, not a fixed 80 ms
-- **Base Commit:** `b023ee6cb4184248669454ab834f73c2f5bf8026`
-- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/6775
+### [c65llc/gantry] fix(lint): accept assertions, the ruling's own key, in rulings.required
+- **Base Commit:** `5eee87256e30075fe6947135c8c0cb91ce0d4fa1`
+- **Solution PR:** https://github.com/c65llc/gantry/pull/99
 
-### [theory/jsonpath] Reject inversion of non-boolean functions
-- **Base Commit:** `94747b7d2c6b608b553fb39c6fefb3c387a82f94`
-- **Solution PR:** https://github.com/theory/jsonpath/pull/53
+### [c65llc/gantry] fix(symbols): read tests in .mjs, .cjs, .mts, .cts and .jsx files
+- **Base Commit:** `5eee87256e30075fe6947135c8c0cb91ce0d4fa1`
+- **Solution PR:** https://github.com/c65llc/gantry/pull/98
 
-### [opensro-dev/opensro] fix(caravanai): balance the AI agents' packs and gear
-- **Base Commit:** `27cf02de903c7be04f8cf0793a26c2454dcbf3dc`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/6200
+### [rustatian/krakozhia] fix(web): expand tutorial layout to full width and render inline code in headings
+- **Base Commit:** `1a2ef2f57f7520c67878725d7950d7c367262b40`
+- **Solution PR:** https://github.com/rustatian/krakozhia/pull/71
 
-### [subyard/subyard] Allow manual core CI runs and document CI triggers
-- **Base Commit:** `124df60711092eafbcc8a837fdd7461dbb94773a`
-- **Solution PR:** https://github.com/subyard/subyard/pull/494
+### [zcolter/portcullis] Fix CLI bugs: flags after paths, --format check, empty scan warning
+- **Base Commit:** `780cc3639e08748f3a29b4e68989840659f07344`
+- **Solution PR:** https://github.com/zcolter/portcullis/pull/19
 
-### [inkwall-dev/inkwall] test(grpcwire): let a message past the depth give its text in the fuzz target
-- **Base Commit:** `b5ed48feae484c5a7aa480b68583ce062873806d`
-- **Solution PR:** https://github.com/inkwall-dev/inkwall/pull/914
+### [lufox-digital/ldap-manager] fix(web): answer oversized requests with the app's 413 page
+- **Base Commit:** `752182a8d9f1163b394d846912bf7be3cca3dd6c`
+- **Solution PR:** https://github.com/lufox-digital/ldap-manager/pull/787
+
+### [cubbit/dittofs] fix(node): name the keytab when the start refuses its reference
+- **Base Commit:** `399515cf4ead9839a002ece85fe86b53b5b741a7`
+- **Solution PR:** https://github.com/cubbit/dittofs/pull/7953
+
+### [c65llc/airframe] fix(lint): hold min-dimension to its listed densities
+- **Base Commit:** `3b227769022779c7619fe7c8cd1516f9142dd27a`
+- **Solution PR:** https://github.com/c65llc/airframe/pull/139

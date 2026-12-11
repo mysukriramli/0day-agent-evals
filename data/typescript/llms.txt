@@ -1,22 +1,34 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-09.
+> Uncontaminated bugs merged after 2026-12-10.
 
-### [theholocron/holocron] fix(ci): Codecov ignores CircleCI, so a shadow run never blocks a merge
-- **Base Commit:** `2eba0162c687d5c9b1dc1468350141cf76ba1962`
-- **Solution PR:** https://github.com/theholocron/holocron/pull/3190
+### [getkimchi/kimchi] fix(bridge): target a single client in setup and remove
+- **Base Commit:** `37f05ecd2dac4b6f79282403cd51b4d04263d98e`
+- **Solution PR:** https://github.com/getkimchi/kimchi/pull/2076
 
-### [ownmcp/ownmcp] fix(desktop): Let GNOME tile the window side by side
-- **Base Commit:** `3857b0c3a6c89bdb737371c64d2b45460d406d65`
-- **Solution PR:** https://github.com/ownmcp/ownmcp/pull/191
+### [NotAFlightRisk/hearsay] fix: tell visitors when the relay's out of budget
+- **Base Commit:** `977ffe0c0304761eeb40f42cb3fab0e96edb5008`
+- **Solution PR:** https://github.com/NotAFlightRisk/hearsay/pull/29
 
-### [guillemgonzalo/pocket-endurance] fix: the cargo shows as a plane on the globe while it flies
-- **Base Commit:** `33f6451075f0c1cf87c327e2ea2b9ee92fdcfae9`
-- **Solution PR:** https://github.com/guillemgonzalo/pocket-endurance/pull/167
+### [NullVoxPopuli/nvp.ui] FileTree: keep the focus ring inside rows and actions
+- **Base Commit:** `312423d75aa90afb987b99bebff3285a19166c79`
+- **Solution PR:** https://github.com/NullVoxPopuli/nvp.ui/pull/215
 
-### [radio-aktywne/peony] Fixed OpenAPI specification
-- **Base Commit:** `1f211897b0dffaf1509604e69c84c05c03a83eb3`
-- **Solution PR:** https://github.com/radio-aktywne/peony/pull/25
+### [L0nelyG0d/collab-editor] Lock the hashicorp/archive provider for the prod alerts
+- **Base Commit:** `8c7693561c9a48b0ea3a9b58f5db4ae077f825ae`
+- **Solution PR:** https://github.com/L0nelyG0d/collab-editor/pull/113
 
-### [Malcom-IO/oregon-uhp-explainer] Land a link to a section at its heading
-- **Base Commit:** `f7e6c5fcba15cb2a722299d1247b9d3b9177dcba`
-- **Solution PR:** https://github.com/Malcom-IO/oregon-uhp-explainer/pull/90
+### [wojciechjablonski96/twitch-adswap] fix: never give a player another player's last live segment
+- **Base Commit:** `6da2a73dfcbf8a8a7fa5a52242d9ceff6285154f`
+- **Solution PR:** https://github.com/wojciechjablonski96/twitch-adswap/pull/56
+
+### [Elonsoft/esfront] fix(react,Gallery): remove duplicated Escape keyup handler
+- **Base Commit:** `776ef2a2df701f71c55da136dd48985cbf911696`
+- **Solution PR:** https://github.com/Elonsoft/esfront/pull/540
+
+### [docteur-turboss/trading-model] :bug:(risk-execution): keep exit and operator fills out of the promoted model tracking
+- **Base Commit:** `34a7bf0ee57e465a150512c2e2d2ffb306ff0105`
+- **Solution PR:** https://github.com/docteur-turboss/trading-model/pull/4017
+
+### [tomast1337/PdfLapas] fix(puppeteer): print documents that use viewport units without the print zoom
+- **Base Commit:** `31ee3ba0ac83bf8a4f0cdda7d331edaacf547797`
+- **Solution PR:** https://github.com/tomast1337/PdfLapas/pull/924

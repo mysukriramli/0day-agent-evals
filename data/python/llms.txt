@@ -1,38 +1,54 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-09.
+> Uncontaminated bugs merged after 2026-12-10.
 
-### [strands-agents/evals] fix(optimization): make the batching warning rarer and cap its max_workers suggestion
-- **Base Commit:** `7cb57e02e266159891d1d9a92b594fb42bf1160f`
-- **Solution PR:** https://github.com/strands-agents/evals/pull/617
+### [langflow-ai/langflow] fix(upgrade-check): allow the event loop's local socket pair on Windows
+- **Base Commit:** `4adeedd47c45212513b47b07b901b8f8342e0aab`
+- **Solution PR:** https://github.com/langflow-ai/langflow/pull/17009
 
-### [ansible/ansible] ansible-doc fix typo and show correct collection
-- **Base Commit:** `d4acd429ead59d20baad84b6fd315672c1054c6a`
-- **Solution PR:** https://github.com/ansible/ansible/pull/88027
+### [petl-developers/petl] Add fetch-depth option to checkout action in CI workflows that publishes to PyPI and Test PyPI
+- **Base Commit:** `c6c8eb01ce76fb805fc2b4b398c527f26c8160c0`
+- **Solution PR:** https://github.com/petl-developers/petl/pull/923
 
-### [pytorch/tensordict] [BugFix] td[index] = value broadcasts a TensorDict of batch size [] instead of raising
-- **Base Commit:** `329b29ae9499b7eaba0fa487acd8b3692c1dc1f1`
-- **Solution PR:** https://github.com/pytorch/tensordict/pull/3826
+### [hydra-db/selfgraph] Validate statement_timeout in PgHydraDBStore
+- **Base Commit:** `3c9775b7f26c2f66edfa5e0a0b9561572230368c`
+- **Solution PR:** https://github.com/hydra-db/selfgraph/pull/1174
 
-### [marcusbandit/diablo] Presence preview draws panel scenes again
-- **Base Commit:** `2398ecf96563181b458b25b4bddff109a7448ec1`
-- **Solution PR:** https://github.com/marcusbandit/diablo/pull/398
+### [SandObserver/Posteryard] Fix: no resolved alert when problem alerts are off
+- **Base Commit:** `39b174fc6bad54ba216d7f4c7183c64badb46cfd`
+- **Solution PR:** https://github.com/SandObserver/Posteryard/pull/385
 
-### [tox-dev/filelock] 🐛 fix(sqlite): warn about long timeouts with multiple threads
-- **Base Commit:** `d2af05da220a37477badc719d8bdabb84b267204`
-- **Solution PR:** https://github.com/tox-dev/filelock/pull/1193
+### [ansys/pyworkbench] avoid secondary exception during shutdown
+- **Base Commit:** `0f0fdf901aa51e2384d3de65f69d3a7d4b37e59e`
+- **Solution PR:** https://github.com/ansys/pyworkbench/pull/496
 
-### [XTM-One-Platform/xtm-one] fix(ctem): time the large software resolve tests on process cpu time, not wall clock (#4737)
-- **Base Commit:** `f5a58d87b3cf5b4df9deb8bc2ef453d121756cd6`
-- **Solution PR:** https://github.com/XTM-One-Platform/xtm-one/pull/4738
+### [DataLab-Platform/DataLab] fix(gui): show HTML special characters in object list tooltips
+- **Base Commit:** `6129c1aafd8e6f5ec5aa61ad29950c00e7514243`
+- **Solution PR:** https://github.com/DataLab-Platform/DataLab/pull/628
 
-### [milescoviello/steelmc] ci: add the Ubuntu archive when a runner comes without it
-- **Base Commit:** `aff3748bf5a8fb7c9a43cafea19aa4184ddcff79`
-- **Solution PR:** https://github.com/milescoviello/steelmc/pull/35
+### [NVIDIA-NeMo/Megatron-Bridge] fix(quant): accept ModelOpt's fp8_upcast NVFP4 KV layout in export
+- **Base Commit:** `364fbbf66a73a8b530825ab43113da71f0cff4fb`
+- **Solution PR:** https://github.com/NVIDIA-NeMo/Megatron-Bridge/pull/7329
 
-### [pydantic/pydantic-ai] Finish stopping the kernel once `IPythonKernel.shutdown()` gets the lock late in its wait
-- **Base Commit:** `41d4d4382de494fdfe02e31b9997020c14e26286`
-- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/17024
+### [tariqshihadah/linref] Weight overlay-based mean and mode by overlap length
+- **Base Commit:** `6716418a590ee2a3c7562dc854c7de8d422498eb`
+- **Solution PR:** https://github.com/tariqshihadah/linref/pull/55
 
-### [pydantic/pydantic-ai] Re-adopt a wrapper's `id` when `for_agent` returns a container holding the wrapped capability
-- **Base Commit:** `b9630325558689cdb4efa60f2f8f5ccc4f15963e`
-- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/16997
+### [reflex-dev/reflex] fix(cond): make all rx.cond overloads visible to mypy
+- **Base Commit:** `bb4b478698006bdb0a540ed47e3a1e617ab69cd2`
+- **Solution PR:** https://github.com/reflex-dev/reflex/pull/8259
+
+### [ViacheslavDanilov/layerwise-bokeh] Set the Pipeline paragraphs in the one text column
+- **Base Commit:** `bc3b89dfc7ec28ebd836811507e4530bb83dba0e`
+- **Solution PR:** https://github.com/ViacheslavDanilov/layerwise-bokeh/pull/229
+
+### [EPF-MDE/practice-workspace] Declare the Evidence Project the roster names when the address is left empty
+- **Base Commit:** `a9a84da305509dd08dd107b2ffe1ab7fc4e0fc73`
+- **Solution PR:** https://github.com/EPF-MDE/practice-workspace/pull/191
+
+### [slackapi/python-slack-sdk] fix(socket_mode): keep a reference to running async message listener tasks
+- **Base Commit:** `416c9e45feb1dd098cd2c17e384e48945ad36a50`
+- **Solution PR:** https://github.com/slackapi/python-slack-sdk/pull/2173
+
+### [240103175-rgb/zannote] CI: pull Docker Hub images through mirror.gcr.io (Docker Hub auth timeouts break image builds)
+- **Base Commit:** `2b8e06ab71dd5295451b7d005c6f556f502c1603`
+- **Solution PR:** https://github.com/240103175-rgb/zannote/pull/61
