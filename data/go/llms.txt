@@ -1,30 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-10.
+> Uncontaminated bugs merged after 2026-12-11.
 
-### [c65llc/gantry] fix(lint): accept assertions, the ruling's own key, in rulings.required
-- **Base Commit:** `5eee87256e30075fe6947135c8c0cb91ce0d4fa1`
-- **Solution PR:** https://github.com/c65llc/gantry/pull/99
+### [swade1987/whatsapp-mcp] ci(lychee): skip release compare links that point at an unreleased tag
+- **Base Commit:** `173ce65dbead06e529cb81e496a47b1d8b84e767`
+- **Solution PR:** https://github.com/swade1987/whatsapp-mcp/pull/146
 
-### [c65llc/gantry] fix(symbols): read tests in .mjs, .cjs, .mts, .cts and .jsx files
-- **Base Commit:** `5eee87256e30075fe6947135c8c0cb91ce0d4fa1`
-- **Solution PR:** https://github.com/c65llc/gantry/pull/98
+### [alrayyes/hush-hush] fix(web): size the Secrets and Consumers table buttons for touch
+- **Base Commit:** `042970174e835b85c0b31fc586a86bc8ffd6a3d2`
+- **Solution PR:** https://github.com/alrayyes/hush-hush/pull/1306
 
-### [rustatian/krakozhia] fix(web): expand tutorial layout to full width and render inline code in headings
-- **Base Commit:** `1a2ef2f57f7520c67878725d7950d7c367262b40`
-- **Solution PR:** https://github.com/rustatian/krakozhia/pull/71
+### [nsgo-dev/nsgo] fix(ios): report an edit's text before the selection UIKit moves with it
+- **Base Commit:** `e0267b36bc2cc36ca1c0faae26627f5351309c38`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4348
 
-### [zcolter/portcullis] Fix CLI bugs: flags after paths, --format check, empty scan warning
-- **Base Commit:** `780cc3639e08748f3a29b4e68989840659f07344`
-- **Solution PR:** https://github.com/zcolter/portcullis/pull/19
+### [nsgo-dev/nsgo] fix(mcp): wait out a busy app when a client lists app tools or resources
+- **Base Commit:** `6ba14eec97247c682964e4113efb480b0fc592f4`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4350
 
-### [lufox-digital/ldap-manager] fix(web): answer oversized requests with the app's 413 page
-- **Base Commit:** `752182a8d9f1163b394d846912bf7be3cca3dd6c`
-- **Solution PR:** https://github.com/lufox-digital/ldap-manager/pull/787
+### [nsgo-dev/nsgo] fix(linux): publish no window maximum before the remapped window is laid out
+- **Base Commit:** `6ba14eec97247c682964e4113efb480b0fc592f4`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4307
 
-### [cubbit/dittofs] fix(node): name the keytab when the start refuses its reference
-- **Base Commit:** `399515cf4ead9839a002ece85fe86b53b5b741a7`
-- **Solution PR:** https://github.com/cubbit/dittofs/pull/7953
+### [nsgo-dev/nsgo] fix(macos): enter a view again on a test's hover after a pick left it
+- **Base Commit:** `6ba14eec97247c682964e4113efb480b0fc592f4`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4195
 
-### [c65llc/airframe] fix(lint): hold min-dimension to its listed densities
-- **Base Commit:** `3b227769022779c7619fe7c8cd1516f9142dd27a`
-- **Solution PR:** https://github.com/c65llc/airframe/pull/139
+### [nsgo-dev/nsgo] fix(windows): lay out windowless text without a window
+- **Base Commit:** `88c0bbc2b6f4c1d4006821882d9d48e96100cbd0`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4316

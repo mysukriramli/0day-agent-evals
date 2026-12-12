@@ -1,54 +1,42 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-10.
+> Uncontaminated bugs merged after 2026-12-11.
 
-### [langflow-ai/langflow] fix(upgrade-check): allow the event loop's local socket pair on Windows
-- **Base Commit:** `4adeedd47c45212513b47b07b901b8f8342e0aab`
-- **Solution PR:** https://github.com/langflow-ai/langflow/pull/17009
+### [music-assistant/end-to-end-test-lab] Keep Autoplay off in lab runs
+- **Base Commit:** `b34476a483070ec0ebaa5ec583d10c61e6979be4`
+- **Solution PR:** https://github.com/music-assistant/end-to-end-test-lab/pull/62
 
-### [petl-developers/petl] Add fetch-depth option to checkout action in CI workflows that publishes to PyPI and Test PyPI
-- **Base Commit:** `c6c8eb01ce76fb805fc2b4b398c527f26c8160c0`
-- **Solution PR:** https://github.com/petl-developers/petl/pull/923
+### [mesa/mesa] RunConfiguration accepts NumPy integers and floats
+- **Base Commit:** `efdc2a855cfcbcfcda852f6c8103d7f5ba2a2376`
+- **Solution PR:** https://github.com/mesa/mesa/pull/4404
 
-### [hydra-db/selfgraph] Validate statement_timeout in PgHydraDBStore
-- **Base Commit:** `3c9775b7f26c2f66edfa5e0a0b9561572230368c`
-- **Solution PR:** https://github.com/hydra-db/selfgraph/pull/1174
+### [tox-dev/tox]  fix(plugin): search existing paths before toxfile helpers
+- **Base Commit:** `3084d78e7bf66acfe71c7dd1f931486a05cfeed9`
+- **Solution PR:** https://github.com/tox-dev/tox/pull/4687
 
-### [SandObserver/Posteryard] Fix: no resolved alert when problem alerts are off
-- **Base Commit:** `39b174fc6bad54ba216d7f4c7183c64badb46cfd`
-- **Solution PR:** https://github.com/SandObserver/Posteryard/pull/385
+### [SlavaKlkv/marketplace-autolisting] fix(ui): scale workflow step chips with Mantine shell
+- **Base Commit:** `20d94f7a160cb5ac1c05773ee30c4ecad2f0be32`
+- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/80
 
-### [ansys/pyworkbench] avoid secondary exception during shutdown
-- **Base Commit:** `0f0fdf901aa51e2384d3de65f69d3a7d4b37e59e`
-- **Solution PR:** https://github.com/ansys/pyworkbench/pull/496
+### [pandas-dev/pandas] BUG/DOC: preserve UTC in RSS publication dates
+- **Base Commit:** `ab75e0ff1c43cd30040971d6f7eed496a527f837`
+- **Solution PR:** https://github.com/pandas-dev/pandas/pull/72920
 
-### [DataLab-Platform/DataLab] fix(gui): show HTML special characters in object list tooltips
-- **Base Commit:** `6129c1aafd8e6f5ec5aa61ad29950c00e7514243`
-- **Solution PR:** https://github.com/DataLab-Platform/DataLab/pull/628
+### [neuml/txtai] Create expression indexes on the documents table when a JSON field is wrapped in a function
+- **Base Commit:** `0d6b391214c2e4f34beb17ddcb36587e13785a21`
+- **Solution PR:** https://github.com/neuml/txtai/pull/1852
 
-### [NVIDIA-NeMo/Megatron-Bridge] fix(quant): accept ModelOpt's fp8_upcast NVFP4 KV layout in export
-- **Base Commit:** `364fbbf66a73a8b530825ab43113da71f0cff4fb`
-- **Solution PR:** https://github.com/NVIDIA-NeMo/Megatron-Bridge/pull/7329
+### [pydantic/pydantic-ai] Split Google request contents at every boundary between `function_response` parts and other parts
+- **Base Commit:** `59aacf86c534c86e7b11979978acd668c672761f`
+- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/17625
 
-### [tariqshihadah/linref] Weight overlay-based mean and mode by overlap length
-- **Base Commit:** `6716418a590ee2a3c7562dc854c7de8d422498eb`
-- **Solution PR:** https://github.com/tariqshihadah/linref/pull/55
+### [neuml/txtai] Support fractional chunk sizes in Transcription with join=False, Fixes #1850
+- **Base Commit:** `0d6b391214c2e4f34beb17ddcb36587e13785a21`
+- **Solution PR:** https://github.com/neuml/txtai/pull/1851
 
-### [reflex-dev/reflex] fix(cond): make all rx.cond overloads visible to mypy
-- **Base Commit:** `bb4b478698006bdb0a540ed47e3a1e617ab69cd2`
-- **Solution PR:** https://github.com/reflex-dev/reflex/pull/8259
+### [spatiumnorth/spatiumddi] fix(opnsense): read an empty VLAN list from OPNsense 26.7 as no VLANs (#5575)
+- **Base Commit:** `706e4d7a572061df7fdbf65953c496b7ffc5ecf6`
+- **Solution PR:** https://github.com/spatiumnorth/spatiumddi/pull/5576
 
-### [ViacheslavDanilov/layerwise-bokeh] Set the Pipeline paragraphs in the one text column
-- **Base Commit:** `bc3b89dfc7ec28ebd836811507e4530bb83dba0e`
-- **Solution PR:** https://github.com/ViacheslavDanilov/layerwise-bokeh/pull/229
-
-### [EPF-MDE/practice-workspace] Declare the Evidence Project the roster names when the address is left empty
-- **Base Commit:** `a9a84da305509dd08dd107b2ffe1ab7fc4e0fc73`
-- **Solution PR:** https://github.com/EPF-MDE/practice-workspace/pull/191
-
-### [slackapi/python-slack-sdk] fix(socket_mode): keep a reference to running async message listener tasks
-- **Base Commit:** `416c9e45feb1dd098cd2c17e384e48945ad36a50`
-- **Solution PR:** https://github.com/slackapi/python-slack-sdk/pull/2173
-
-### [240103175-rgb/zannote] CI: pull Docker Hub images through mirror.gcr.io (Docker Hub auth timeouts break image builds)
-- **Base Commit:** `2b8e06ab71dd5295451b7d005c6f556f502c1603`
-- **Solution PR:** https://github.com/240103175-rgb/zannote/pull/61
+### [SlavaKlkv/marketplace-autolisting] fix(s3): encode non-ASCII user metadata for object puts
+- **Base Commit:** `f61f2f78f835f0e49f8c06d474758d93cbac0a37`
+- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/78

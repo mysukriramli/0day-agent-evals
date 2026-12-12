@@ -1,34 +1,26 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-10.
+> Uncontaminated bugs merged after 2026-12-11.
 
-### [getkimchi/kimchi] fix(bridge): target a single client in setup and remove
-- **Base Commit:** `37f05ecd2dac4b6f79282403cd51b4d04263d98e`
-- **Solution PR:** https://github.com/getkimchi/kimchi/pull/2076
+### [markup-carve/carve-components] Fix components for published Carve 0.2.1
+- **Base Commit:** `c558503aede13c6eca2580a664080bdab3dc8daa`
+- **Solution PR:** https://github.com/markup-carve/carve-components/pull/59
 
-### [NotAFlightRisk/hearsay] fix: tell visitors when the relay's out of budget
-- **Base Commit:** `977ffe0c0304761eeb40f42cb3fab0e96edb5008`
-- **Solution PR:** https://github.com/NotAFlightRisk/hearsay/pull/29
+### [gi-org-pl/mypolitics-app] fix(results): draw an icon on the orientation's colour in the result ring (#846)
+- **Base Commit:** `bd034c2093b2e3997a2c14e8a7847d77310b9f60`
+- **Solution PR:** https://github.com/gi-org-pl/mypolitics-app/pull/847
 
-### [NullVoxPopuli/nvp.ui] FileTree: keep the focus ring inside rows and actions
-- **Base Commit:** `312423d75aa90afb987b99bebff3285a19166c79`
-- **Solution PR:** https://github.com/NullVoxPopuli/nvp.ui/pull/215
+### [SprecherEast/sprecher-east-neighborhood-website] fix: skip pull requests in the Planner Board job
+- **Base Commit:** `b8d69d6370e839bb8431f4a03edcd8d88ef1fd3e`
+- **Solution PR:** https://github.com/SprecherEast/sprecher-east-neighborhood-website/pull/1960
 
-### [L0nelyG0d/collab-editor] Lock the hashicorp/archive provider for the prod alerts
-- **Base Commit:** `8c7693561c9a48b0ea3a9b58f5db4ae077f825ae`
-- **Solution PR:** https://github.com/L0nelyG0d/collab-editor/pull/113
+### [storybookjs/storybook] Preact: Pre-bundle preact so hooks share the renderer's instance
+- **Base Commit:** `c2f5739fdc8f61c9769eaf6fb7adfad336f1c588`
+- **Solution PR:** https://github.com/storybookjs/storybook/pull/37179
 
-### [wojciechjablonski96/twitch-adswap] fix: never give a player another player's last live segment
-- **Base Commit:** `6da2a73dfcbf8a8a7fa5a52242d9ceff6285154f`
-- **Solution PR:** https://github.com/wojciechjablonski96/twitch-adswap/pull/56
+### [noctcore/harness] fix(harness): treat verdict reviewer names as case-insensitive
+- **Base Commit:** `affb5853676f0ca9c9d3ae998bdc05537ca7f98f`
+- **Solution PR:** https://github.com/noctcore/harness/pull/72
 
-### [Elonsoft/esfront] fix(react,Gallery): remove duplicated Escape keyup handler
-- **Base Commit:** `776ef2a2df701f71c55da136dd48985cbf911696`
-- **Solution PR:** https://github.com/Elonsoft/esfront/pull/540
-
-### [docteur-turboss/trading-model] :bug:(risk-execution): keep exit and operator fills out of the promoted model tracking
-- **Base Commit:** `34a7bf0ee57e465a150512c2e2d2ffb306ff0105`
-- **Solution PR:** https://github.com/docteur-turboss/trading-model/pull/4017
-
-### [tomast1337/PdfLapas] fix(puppeteer): print documents that use viewport units without the print zoom
-- **Base Commit:** `31ee3ba0ac83bf8a4f0cdda7d331edaacf547797`
-- **Solution PR:** https://github.com/tomast1337/PdfLapas/pull/924
+### [s0up4200/qui-extension] fix(rig): stop reporting a missing button while the popup loads
+- **Base Commit:** `926382537799bb73dd7137bee0c17233b2cb6621`
+- **Solution PR:** https://github.com/s0up4200/qui-extension/pull/73
