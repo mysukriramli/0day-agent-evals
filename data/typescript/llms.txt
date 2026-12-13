@@ -1,26 +1,34 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-11.
+> Uncontaminated bugs merged after 2026-12-12.
 
-### [markup-carve/carve-components] Fix components for published Carve 0.2.1
-- **Base Commit:** `c558503aede13c6eca2580a664080bdab3dc8daa`
-- **Solution PR:** https://github.com/markup-carve/carve-components/pull/59
+### [memrynote/memry] fix(desktop): On this day list reads a day written during its first read
+- **Base Commit:** `f829e6c1356ee150da07bc7b06798bc0b8640100`
+- **Solution PR:** https://github.com/memrynote/memry/pull/7593
 
-### [gi-org-pl/mypolitics-app] fix(results): draw an icon on the orientation's colour in the result ring (#846)
-- **Base Commit:** `bd034c2093b2e3997a2c14e8a7847d77310b9f60`
-- **Solution PR:** https://github.com/gi-org-pl/mypolitics-app/pull/847
+### [ttran1410/metsanilo-platform] Hide ratings until the first review is published
+- **Base Commit:** `984f1ec56d935aae1d6d9d50313d1d028e179051`
+- **Solution PR:** https://github.com/ttran1410/metsanilo-platform/pull/318
 
-### [SprecherEast/sprecher-east-neighborhood-website] fix: skip pull requests in the Planner Board job
-- **Base Commit:** `b8d69d6370e839bb8431f4a03edcd8d88ef1fd3e`
-- **Solution PR:** https://github.com/SprecherEast/sprecher-east-neighborhood-website/pull/1960
+### [PaulKinlan/ring-world] fix(web): include obs breadcrumbs and resource-errors in boot-shell chunk
+- **Base Commit:** `78b6c3e513d8a17d2972a9a4e86adc36207f415a`
+- **Solution PR:** https://github.com/PaulKinlan/ring-world/pull/5787
 
-### [storybookjs/storybook] Preact: Pre-bundle preact so hooks share the renderer's instance
-- **Base Commit:** `c2f5739fdc8f61c9769eaf6fb7adfad336f1c588`
-- **Solution PR:** https://github.com/storybookjs/storybook/pull/37179
+### [ErsatzHitman/rakazo-gii] Keep the page title clear of actions in narrow windows
+- **Base Commit:** `9e19e83f8df2f3b5bb92347bd2366a68967dcfdf`
+- **Solution PR:** https://github.com/ErsatzHitman/rakazo-gii/pull/155
 
-### [noctcore/harness] fix(harness): treat verdict reviewer names as case-insensitive
-- **Base Commit:** `affb5853676f0ca9c9d3ae998bdc05537ca7f98f`
-- **Solution PR:** https://github.com/noctcore/harness/pull/72
+### [ttran1410/metsanilo-platform] Show published review totals without implying buyer verification
+- **Base Commit:** `ea4eef275fde9fcfa85790e2fe79c042ea7220f2`
+- **Solution PR:** https://github.com/ttran1410/metsanilo-platform/pull/317
 
-### [s0up4200/qui-extension] fix(rig): stop reporting a missing button while the popup loads
-- **Base Commit:** `926382537799bb73dd7137bee0c17233b2cb6621`
-- **Solution PR:** https://github.com/s0up4200/qui-extension/pull/73
+### [iiloni/throw] test(e2e): wait for Settings to commit before returning to the board (THR-273)
+- **Base Commit:** `57ca15a16d9d57cec12c994512afe433eb34d2ae`
+- **Solution PR:** https://github.com/iiloni/throw/pull/255
+
+### [Dimanya-Perera/Nexux_KindBite] Volunteer Step 3: fix AM/PM selector alignment and use line-art vehicle icons (#98)
+- **Base Commit:** `472e961f885ac8993f440f8fa7622752dfbe7cb5`
+- **Solution PR:** https://github.com/Dimanya-Perera/Nexux_KindBite/pull/99
+
+### [syv-ai/holi] chore: verify cross-vault notification routing
+- **Base Commit:** `ce0ad311ec5971718a9da36799ed2263b6e3b0a7`
+- **Solution PR:** https://github.com/syv-ai/holi/pull/1146

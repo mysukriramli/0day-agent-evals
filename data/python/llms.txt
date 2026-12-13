@@ -1,42 +1,30 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-11.
+> Uncontaminated bugs merged after 2026-12-12.
 
-### [music-assistant/end-to-end-test-lab] Keep Autoplay off in lab runs
-- **Base Commit:** `b34476a483070ec0ebaa5ec583d10c61e6979be4`
-- **Solution PR:** https://github.com/music-assistant/end-to-end-test-lab/pull/62
+### [NadevSJ/agrivibes] fix: FieldOracle cites a passage that says where the amount comes from
+- **Base Commit:** `f9c522fbe97b609509490b58f4b4e01b22c10af4`
+- **Solution PR:** https://github.com/NadevSJ/agrivibes/pull/20
 
-### [mesa/mesa] RunConfiguration accepts NumPy integers and floats
-- **Base Commit:** `efdc2a855cfcbcfcda852f6c8103d7f5ba2a2376`
-- **Solution PR:** https://github.com/mesa/mesa/pull/4404
+### [hydra-db/selfgraph] Skip a UTF-8 byte order mark at the start of ignore files
+- **Base Commit:** `ab2c77bb3744c2db81813c357bb742f8fa9738db`
+- **Solution PR:** https://github.com/hydra-db/selfgraph/pull/1399
 
-### [tox-dev/tox]  fix(plugin): search existing paths before toxfile helpers
-- **Base Commit:** `3084d78e7bf66acfe71c7dd1f931486a05cfeed9`
-- **Solution PR:** https://github.com/tox-dev/tox/pull/4687
+### [hydra-db/selfgraph] Skip a missing git when reading the user config
+- **Base Commit:** `ab2c77bb3744c2db81813c357bb742f8fa9738db`
+- **Solution PR:** https://github.com/hydra-db/selfgraph/pull/1398
 
-### [SlavaKlkv/marketplace-autolisting] fix(ui): scale workflow step chips with Mantine shell
-- **Base Commit:** `20d94f7a160cb5ac1c05773ee30c4ecad2f0be32`
-- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/80
+### [morabih1/Addition-CI] Show the correct website status in the README
+- **Base Commit:** `92d169dc294ac6d7b1101d51e77ce8429ccf2be6`
+- **Solution PR:** https://github.com/morabih1/Addition-CI/pull/64
 
-### [pandas-dev/pandas] BUG/DOC: preserve UTC in RSS publication dates
-- **Base Commit:** `ab75e0ff1c43cd30040971d6f7eed496a527f837`
-- **Solution PR:** https://github.com/pandas-dev/pandas/pull/72920
+### [electricsheephq/lcm-x] Ingest: store the message that Hermes joins behind its closed task list
+- **Base Commit:** `f73964fd11610066c9294632053944822cc3aee8`
+- **Solution PR:** https://github.com/electricsheephq/lcm-x/pull/3557
 
-### [neuml/txtai] Create expression indexes on the documents table when a JSON field is wrapped in a function
-- **Base Commit:** `0d6b391214c2e4f34beb17ddcb36587e13785a21`
-- **Solution PR:** https://github.com/neuml/txtai/pull/1852
+### [Maria-Cacau/Maria-Cacau-App] [KTK-238] Fix - App: certificado novo sem dados da Meta apaga os antigos
+- **Base Commit:** `8dd1cb4c3da496b7ba03a9e53b5d8b6ed4fc3cd8`
+- **Solution PR:** https://github.com/Maria-Cacau/Maria-Cacau-App/pull/174
 
-### [pydantic/pydantic-ai] Split Google request contents at every boundary between `function_response` parts and other parts
-- **Base Commit:** `59aacf86c534c86e7b11979978acd668c672761f`
-- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/17625
-
-### [neuml/txtai] Support fractional chunk sizes in Transcription with join=False, Fixes #1850
-- **Base Commit:** `0d6b391214c2e4f34beb17ddcb36587e13785a21`
-- **Solution PR:** https://github.com/neuml/txtai/pull/1851
-
-### [spatiumnorth/spatiumddi] fix(opnsense): read an empty VLAN list from OPNsense 26.7 as no VLANs (#5575)
-- **Base Commit:** `706e4d7a572061df7fdbf65953c496b7ffc5ecf6`
-- **Solution PR:** https://github.com/spatiumnorth/spatiumddi/pull/5576
-
-### [SlavaKlkv/marketplace-autolisting] fix(s3): encode non-ASCII user metadata for object puts
-- **Base Commit:** `f61f2f78f835f0e49f8c06d474758d93cbac0a37`
-- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/78
+### [KMX415/meshpoint-plugins] adsb: use adsbdb.com for the flight detail lookups
+- **Base Commit:** `3d475c678067823285e69640145301502eabced2`
+- **Solution PR:** https://github.com/KMX415/meshpoint-plugins/pull/6

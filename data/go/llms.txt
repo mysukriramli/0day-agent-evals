@@ -1,30 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-11.
+> Uncontaminated bugs merged after 2026-12-12.
 
-### [swade1987/whatsapp-mcp] ci(lychee): skip release compare links that point at an unreleased tag
-- **Base Commit:** `173ce65dbead06e529cb81e496a47b1d8b84e767`
-- **Solution PR:** https://github.com/swade1987/whatsapp-mcp/pull/146
+### [lantervale/ember] fix(ui): a top-level selector list with & in one part no longer crashes
+- **Base Commit:** `d08a8b466b59ed5bbc3645d588ddcfa7d05f7456`
+- **Solution PR:** https://github.com/lantervale/ember/pull/640
 
-### [alrayyes/hush-hush] fix(web): size the Secrets and Consumers table buttons for touch
-- **Base Commit:** `042970174e835b85c0b31fc586a86bc8ffd6a3d2`
-- **Solution PR:** https://github.com/alrayyes/hush-hush/pull/1306
+### [cl8dep/gciwog] docs: README gallery, wiki overhaul, virtual scroll fix
+- **Base Commit:** `132a890f2107cb40dfd75d3b18229487c54ea4d1ec0f3ae5b2851a00caee82a5`
+- **Solution PR:** https://github.com/cl8dep/gciwog/pull/44
 
-### [nsgo-dev/nsgo] fix(ios): report an edit's text before the selection UIKit moves with it
-- **Base Commit:** `e0267b36bc2cc36ca1c0faae26627f5351309c38`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4348
+### [superfly/sprites-go] Keep exec shutdown from racing with a pending WebSocket write
+- **Base Commit:** `d36746ae2c8d204f878e3d8781fe02fa5af78f04`
+- **Solution PR:** https://github.com/superfly/sprites-go/pull/81
 
-### [nsgo-dev/nsgo] fix(mcp): wait out a busy app when a client lists app tools or resources
-- **Base Commit:** `6ba14eec97247c682964e4113efb480b0fc592f4`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4350
+### [versatile-sh/vxc] fix(test): print the vet failure of the external test package too
+- **Base Commit:** `f1c359a23eb2130fc5b936e86f0db362d1f521e8`
+- **Solution PR:** https://github.com/versatile-sh/vxc/pull/536
 
-### [nsgo-dev/nsgo] fix(linux): publish no window maximum before the remapped window is laid out
-- **Base Commit:** `6ba14eec97247c682964e4113efb480b0fc592f4`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4307
+### [JRpersonal/streborn] fix(library): a file played on its own continues where it was when its media server cannot follow a jump
+- **Base Commit:** `49214f976c167102daf910124e5ec441bf4a5e0d`
+- **Solution PR:** https://github.com/JRpersonal/streborn/pull/2518
 
-### [nsgo-dev/nsgo] fix(macos): enter a view again on a test's hover after a pick left it
-- **Base Commit:** `6ba14eec97247c682964e4113efb480b0fc592f4`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4195
+### [chenrui333/terraformer] fix(plan): reject retired board and alert rows before replay
+- **Base Commit:** `3dc9513521fda0209443dae2946742be242717d5`
+- **Solution PR:** https://github.com/chenrui333/terraformer/pull/958
 
-### [nsgo-dev/nsgo] fix(windows): lay out windowless text without a window
-- **Base Commit:** `88c0bbc2b6f4c1d4006821882d9d48e96100cbd0`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4316
+### [superfly/flyctl] Avoid a broken pipe when the agent replies to a tunnel request
+- **Base Commit:** `43e2bb166e5e379a1b63ba5ccfd84306dce7007d`
+- **Solution PR:** https://github.com/superfly/flyctl/pull/6079
