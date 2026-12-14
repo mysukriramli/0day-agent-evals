@@ -1,34 +1,18 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-12.
+> Uncontaminated bugs merged after 2026-12-13.
 
-### [memrynote/memry] fix(desktop): On this day list reads a day written during its first read
-- **Base Commit:** `f829e6c1356ee150da07bc7b06798bc0b8640100`
-- **Solution PR:** https://github.com/memrynote/memry/pull/7593
+### [iray-tno/hozo] fix(next,a2ui): type-check in a new create-next-app project on TypeScript 5
+- **Base Commit:** `02d58507ff5c5eb436a54f9b21d43d97a20dbaff`
+- **Solution PR:** https://github.com/iray-tno/hozo/pull/2776
 
-### [ttran1410/metsanilo-platform] Hide ratings until the first review is published
-- **Base Commit:** `984f1ec56d935aae1d6d9d50313d1d028e179051`
-- **Solution PR:** https://github.com/ttran1410/metsanilo-platform/pull/318
+### [iray-tno/hozo] fix(vite): restyle installed source packages when the theme changes in dev
+- **Base Commit:** `02d58507ff5c5eb436a54f9b21d43d97a20dbaff`
+- **Solution PR:** https://github.com/iray-tno/hozo/pull/2775
 
-### [PaulKinlan/ring-world] fix(web): include obs breadcrumbs and resource-errors in boot-shell chunk
-- **Base Commit:** `78b6c3e513d8a17d2972a9a4e86adc36207f415a`
-- **Solution PR:** https://github.com/PaulKinlan/ring-world/pull/5787
+### [platers/obsidian-linter] fix: update stale Obsidian import replacement in worker build
+- **Base Commit:** `b517d2b88b6a73ef1cb68f006e2800e4b4ac5c73`
+- **Solution PR:** https://github.com/platers/obsidian-linter/pull/1699
 
-### [ErsatzHitman/rakazo-gii] Keep the page title clear of actions in narrow windows
-- **Base Commit:** `9e19e83f8df2f3b5bb92347bd2366a68967dcfdf`
-- **Solution PR:** https://github.com/ErsatzHitman/rakazo-gii/pull/155
-
-### [ttran1410/metsanilo-platform] Show published review totals without implying buyer verification
-- **Base Commit:** `ea4eef275fde9fcfa85790e2fe79c042ea7220f2`
-- **Solution PR:** https://github.com/ttran1410/metsanilo-platform/pull/317
-
-### [iiloni/throw] test(e2e): wait for Settings to commit before returning to the board (THR-273)
-- **Base Commit:** `57ca15a16d9d57cec12c994512afe433eb34d2ae`
-- **Solution PR:** https://github.com/iiloni/throw/pull/255
-
-### [Dimanya-Perera/Nexux_KindBite] Volunteer Step 3: fix AM/PM selector alignment and use line-art vehicle icons (#98)
-- **Base Commit:** `472e961f885ac8993f440f8fa7622752dfbe7cb5`
-- **Solution PR:** https://github.com/Dimanya-Perera/Nexux_KindBite/pull/99
-
-### [syv-ai/holi] chore: verify cross-vault notification routing
-- **Base Commit:** `ce0ad311ec5971718a9da36799ed2263b6e3b0a7`
-- **Solution PR:** https://github.com/syv-ai/holi/pull/1146
+### [danhquach/poebuildtracker] Clear the high tar audit finding with an npm override
+- **Base Commit:** `fc49f2059d5a3d2740d3652e82a9352d29f17c8d`
+- **Solution PR:** https://github.com/danhquach/poebuildtracker/pull/10

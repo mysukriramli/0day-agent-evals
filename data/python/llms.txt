@@ -1,30 +1,42 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-12.
+> Uncontaminated bugs merged after 2026-12-13.
 
-### [NadevSJ/agrivibes] fix: FieldOracle cites a passage that says where the amount comes from
-- **Base Commit:** `f9c522fbe97b609509490b58f4b4e01b22c10af4`
-- **Solution PR:** https://github.com/NadevSJ/agrivibes/pull/20
+### [langflow-ai/langflow] fix(models): keep a server OpenAI key off user-chosen discovery endpoints
+- **Base Commit:** `9afcff80756abe7e510fb7f5d99093abf48c6dda`
+- **Solution PR:** https://github.com/langflow-ai/langflow/pull/17048
 
-### [hydra-db/selfgraph] Skip a UTF-8 byte order mark at the start of ignore files
-- **Base Commit:** `ab2c77bb3744c2db81813c357bb742f8fa9738db`
-- **Solution PR:** https://github.com/hydra-db/selfgraph/pull/1399
+### [SlavaKlkv/marketplace-autolisting] fix: keep translating fields disabled during full-card locale translation
+- **Base Commit:** `7b420cf8e7e9e658853c9089465f5011efc33b63`
+- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/199
 
-### [hydra-db/selfgraph] Skip a missing git when reading the user config
-- **Base Commit:** `ab2c77bb3744c2db81813c357bb742f8fa9738db`
-- **Solution PR:** https://github.com/hydra-db/selfgraph/pull/1398
+### [PrefectHQ/fastmcp] server: read multi-round-trip fields by wire name
+- **Base Commit:** `4d3d9608a08f21a5cb8aee87182710205da9bfc6`
+- **Solution PR:** https://github.com/PrefectHQ/fastmcp/pull/7369
 
-### [morabih1/Addition-CI] Show the correct website status in the README
-- **Base Commit:** `92d169dc294ac6d7b1101d51e77ce8429ccf2be6`
-- **Solution PR:** https://github.com/morabih1/Addition-CI/pull/64
+### [Swiss-Budo-Event-Organisation/SwissRef] fix(backend): space the buttons on the admin sign-in pages
+- **Base Commit:** `407993558e64d2d5780ed9794a3d1a3762d06827`
+- **Solution PR:** https://github.com/Swiss-Budo-Event-Organisation/SwissRef/pull/183
 
-### [electricsheephq/lcm-x] Ingest: store the message that Hermes joins behind its closed task list
-- **Base Commit:** `f73964fd11610066c9294632053944822cc3aee8`
-- **Solution PR:** https://github.com/electricsheephq/lcm-x/pull/3557
+### [langflow-ai/langflow] fix(tracing): restore Opik component spans on 1.14.1
+- **Base Commit:** `2ae8d6bade858bbb94502d5a3a4815382691daf9`
+- **Solution PR:** https://github.com/langflow-ai/langflow/pull/17045
 
-### [Maria-Cacau/Maria-Cacau-App] [KTK-238] Fix - App: certificado novo sem dados da Meta apaga os antigos
-- **Base Commit:** `8dd1cb4c3da496b7ba03a9e53b5d8b6ed4fc3cd8`
-- **Solution PR:** https://github.com/Maria-Cacau/Maria-Cacau-App/pull/174
+### [SlavaKlkv/marketplace-autolisting] fix(frontend): per-class version numbering, blur on toggle, and scrollable history
+- **Base Commit:** `dfa6dae2906885617d1de9dfd83bd9e68955c9a1`
+- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/197
 
-### [KMX415/meshpoint-plugins] adsb: use adsbdb.com for the flight detail lookups
-- **Base Commit:** `3d475c678067823285e69640145301502eabced2`
-- **Solution PR:** https://github.com/KMX415/meshpoint-plugins/pull/6
+### [SlavaKlkv/marketplace-autolisting] fix(frontend): position floating status banner at top of viewport
+- **Base Commit:** `dfa6dae2906885617d1de9dfd83bd9e68955c9a1`
+- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/198
+
+### [langflow-ai/langflow] fix(mcp): skip startup server registration when the owner cannot hold an API key
+- **Base Commit:** `5422855093e8bb9fc755b0a5d90c5829341077d6`
+- **Solution PR:** https://github.com/langflow-ai/langflow/pull/16929
+
+### [PrefectHQ/fastmcp] ts: open OAuth URLs on Windows through the URL handler
+- **Base Commit:** `4d3d9608a08f21a5cb8aee87182710205da9bfc6`
+- **Solution PR:** https://github.com/PrefectHQ/fastmcp/pull/7367
+
+### [PrefectHQ/fastmcp] ts: staticTokenVerifier accepts only the tokens in its map
+- **Base Commit:** `4d3d9608a08f21a5cb8aee87182710205da9bfc6`
+- **Solution PR:** https://github.com/PrefectHQ/fastmcp/pull/7365

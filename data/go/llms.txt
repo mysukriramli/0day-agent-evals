@@ -1,30 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-12.
+> Uncontaminated bugs merged after 2026-12-13.
 
-### [lantervale/ember] fix(ui): a top-level selector list with & in one part no longer crashes
-- **Base Commit:** `d08a8b466b59ed5bbc3645d588ddcfa7d05f7456`
-- **Solution PR:** https://github.com/lantervale/ember/pull/640
+### [versatile-sh/vxc] ci: split the lint/typed/native oracle tests in parts, weigh the package, record measured walls
+- **Base Commit:** `2b7313d53d8857e0708be868bdff29364d302eb8`
+- **Solution PR:** https://github.com/versatile-sh/vxc/pull/639
 
-### [cl8dep/gciwog] docs: README gallery, wiki overhaul, virtual scroll fix
-- **Base Commit:** `132a890f2107cb40dfd75d3b18229487c54ea4d1ec0f3ae5b2851a00caee82a5`
-- **Solution PR:** https://github.com/cl8dep/gciwog/pull/44
+### [kjanat/wacogo] Propagate shell failures in workflow checks
+- **Base Commit:** `0d3056b44311724f2c6740fd9f3679d41b075393`
+- **Solution PR:** https://github.com/kjanat/wacogo/pull/70
 
-### [superfly/sprites-go] Keep exec shutdown from racing with a pending WebSocket write
-- **Base Commit:** `d36746ae2c8d204f878e3d8781fe02fa5af78f04`
-- **Solution PR:** https://github.com/superfly/sprites-go/pull/81
+### [kjanat/wacogo] Keep greeting allocations and drops correct
+- **Base Commit:** `8ba2c1ac8d0fbcf063c30bd84abc4964c0f9917d`
+- **Solution PR:** https://github.com/kjanat/wacogo/pull/67
 
-### [versatile-sh/vxc] fix(test): print the vet failure of the external test package too
-- **Base Commit:** `f1c359a23eb2130fc5b936e86f0db362d1f521e8`
-- **Solution PR:** https://github.com/versatile-sh/vxc/pull/536
+### [chinmay-sawant/ownframe] fix(ci): retry go mod download and disable fail-fast in cross
+- **Base Commit:** `90bdd5892ccff0ed14c3d38c253362291a426e6e`
+- **Solution PR:** https://github.com/chinmay-sawant/ownframe/pull/162
 
-### [JRpersonal/streborn] fix(library): a file played on its own continues where it was when its media server cannot follow a jump
-- **Base Commit:** `49214f976c167102daf910124e5ec441bf4a5e0d`
-- **Solution PR:** https://github.com/JRpersonal/streborn/pull/2518
+### [mevlutkural/moduleos] fix(control-plane): keep deleting state during reconcile diagnostics
+- **Base Commit:** `a019d0523fec7ced1327ee63ed6e7ad1e00408e9`
+- **Solution PR:** https://github.com/mevlutkural/moduleos/pull/72
 
-### [chenrui333/terraformer] fix(plan): reject retired board and alert rows before replay
-- **Base Commit:** `3dc9513521fda0209443dae2946742be242717d5`
-- **Solution PR:** https://github.com/chenrui333/terraformer/pull/958
+### [kjanat/wacogo] Validate the changelog comparison base
+- **Base Commit:** `85ed7dba9f94d919041c1f359d196baa49f63703`
+- **Solution PR:** https://github.com/kjanat/wacogo/pull/64
 
-### [superfly/flyctl] Avoid a broken pipe when the agent replies to a tunnel request
-- **Base Commit:** `43e2bb166e5e379a1b63ba5ccfd84306dce7007d`
-- **Solution PR:** https://github.com/superfly/flyctl/pull/6079
+### [kjanat/wacogo] Protect existing files during WIT generation
+- **Base Commit:** `85ed7dba9f94d919041c1f359d196baa49f63703`
+- **Solution PR:** https://github.com/kjanat/wacogo/pull/63
