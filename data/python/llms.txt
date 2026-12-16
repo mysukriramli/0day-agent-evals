@@ -1,42 +1,30 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-13.
+> Uncontaminated bugs merged after 2026-12-15.
 
-### [langflow-ai/langflow] fix(models): keep a server OpenAI key off user-chosen discovery endpoints
-- **Base Commit:** `9afcff80756abe7e510fb7f5d99093abf48c6dda`
-- **Solution PR:** https://github.com/langflow-ai/langflow/pull/17048
+### [zauberzeug/nicegui] Fix ValueError when changing a color after its class was removed
+- **Base Commit:** `80071b00b69a0ec4d2038d1201de786ae5556c44`
+- **Solution PR:** https://github.com/zauberzeug/nicegui/pull/6617
 
-### [SlavaKlkv/marketplace-autolisting] fix: keep translating fields disabled during full-card locale translation
-- **Base Commit:** `7b420cf8e7e9e658853c9089465f5011efc33b63`
-- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/199
+### [trevorayunga/Eventhub-backend] feat: add GET /events/mine
+- **Base Commit:** `0c102524e71c0eda920a9fe7a1a8db2f13cb044c`
+- **Solution PR:** https://github.com/trevorayunga/Eventhub-backend/pull/25
 
-### [PrefectHQ/fastmcp] server: read multi-round-trip fields by wire name
-- **Base Commit:** `4d3d9608a08f21a5cb8aee87182710205da9bfc6`
-- **Solution PR:** https://github.com/PrefectHQ/fastmcp/pull/7369
+### [SlavaKlkv/marketplace-autolisting] fix: include attempt, network cause and part in S3 upload errors
+- **Base Commit:** `c18f7c3ef202b190e15e16e96d8b3673d03a6631`
+- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/304
 
-### [Swiss-Budo-Event-Organisation/SwissRef] fix(backend): space the buttons on the admin sign-in pages
-- **Base Commit:** `407993558e64d2d5780ed9794a3d1a3762d06827`
-- **Solution PR:** https://github.com/Swiss-Budo-Event-Organisation/SwissRef/pull/183
+### [Rishiatweb/AU-VigilGraph] Redact relative URLs in replay headers and transport errors
+- **Base Commit:** `969e4d044736f6bd1ebbbae32ec9411d197714b3dde6f517797cc7c06fed7e9f`
+- **Solution PR:** https://github.com/Rishiatweb/AU-VigilGraph/pull/92
 
-### [langflow-ai/langflow] fix(tracing): restore Opik component spans on 1.14.1
-- **Base Commit:** `2ae8d6bade858bbb94502d5a3a4815382691daf9`
-- **Solution PR:** https://github.com/langflow-ai/langflow/pull/17045
+### [brunolnetto/sagaz] fix(integrations): add late to the choreography.compensated control schema
+- **Base Commit:** `651aee5f641721d15dee42f87d1757006f6e9e9f`
+- **Solution PR:** https://github.com/brunolnetto/sagaz/pull/948
 
-### [SlavaKlkv/marketplace-autolisting] fix(frontend): per-class version numbering, blur on toggle, and scrollable history
-- **Base Commit:** `dfa6dae2906885617d1de9dfd83bd9e68955c9a1`
-- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/197
+### [marcusbandit/diablo] fix: a mail folder that ends on a full page is read to its end
+- **Base Commit:** `d4de27f7df5620c31c7a28ca6ba98b3c62a7b629`
+- **Solution PR:** https://github.com/marcusbandit/diablo/pull/792
 
-### [SlavaKlkv/marketplace-autolisting] fix(frontend): position floating status banner at top of viewport
-- **Base Commit:** `dfa6dae2906885617d1de9dfd83bd9e68955c9a1`
-- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/198
-
-### [langflow-ai/langflow] fix(mcp): skip startup server registration when the owner cannot hold an API key
-- **Base Commit:** `5422855093e8bb9fc755b0a5d90c5829341077d6`
-- **Solution PR:** https://github.com/langflow-ai/langflow/pull/16929
-
-### [PrefectHQ/fastmcp] ts: open OAuth URLs on Windows through the URL handler
-- **Base Commit:** `4d3d9608a08f21a5cb8aee87182710205da9bfc6`
-- **Solution PR:** https://github.com/PrefectHQ/fastmcp/pull/7367
-
-### [PrefectHQ/fastmcp] ts: staticTokenVerifier accepts only the tokens in its map
-- **Base Commit:** `4d3d9608a08f21a5cb8aee87182710205da9bfc6`
-- **Solution PR:** https://github.com/PrefectHQ/fastmcp/pull/7365
+### [angr/angr] unicorn_engine: fix copy/merge state preservation and make cooldown/throughput thresholds tunable
+- **Base Commit:** `0e1c73e8ef6d0f9f65294315feabbe525cefaeef`
+- **Solution PR:** https://github.com/angr/angr/pull/7897

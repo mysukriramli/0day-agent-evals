@@ -1,30 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-13.
+> Uncontaminated bugs merged after 2026-12-15.
 
-### [versatile-sh/vxc] ci: split the lint/typed/native oracle tests in parts, weigh the package, record measured walls
-- **Base Commit:** `2b7313d53d8857e0708be868bdff29364d302eb8`
-- **Solution PR:** https://github.com/versatile-sh/vxc/pull/639
+### [telekom/controlplane] fix(approval): ignore self-caused ApprovalExpiration events
+- **Base Commit:** `0978c690333d7f28f5f821b22c5b8cd4ddd8a505`
+- **Solution PR:** https://github.com/telekom/controlplane/pull/947
 
-### [kjanat/wacogo] Propagate shell failures in workflow checks
-- **Base Commit:** `0d3056b44311724f2c6740fd9f3679d41b075393`
-- **Solution PR:** https://github.com/kjanat/wacogo/pull/70
+### [evcc-io/evcc] EEBus: send MGCP total feed-in energy negative
+- **Base Commit:** `0fdcd02023eb5a184e92cf579984697538422b14`
+- **Solution PR:** https://github.com/evcc-io/evcc/pull/37207
 
-### [kjanat/wacogo] Keep greeting allocations and drops correct
-- **Base Commit:** `8ba2c1ac8d0fbcf063c30bd84abc4964c0f9917d`
-- **Solution PR:** https://github.com/kjanat/wacogo/pull/67
+### [SlashNephy/kotatsu] fix(web): kyusu が入れ替わっても、ライブ視聴の映像が止まったままにならないようにする
+- **Base Commit:** `d0c2fdac4d92f730a940a68ffaf944cf0fa06ae7`
+- **Solution PR:** https://github.com/SlashNephy/kotatsu/pull/2853
 
-### [chinmay-sawant/ownframe] fix(ci): retry go mod download and disable fail-fast in cross
-- **Base Commit:** `90bdd5892ccff0ed14c3d38c253362291a426e6e`
-- **Solution PR:** https://github.com/chinmay-sawant/ownframe/pull/162
+### [jmylchreest/lobslaw] fix(skills): refuse skills that shadow a builtin tool
+- **Base Commit:** `87d4f58e82f3a2836cc720fae2874c016bb9734c`
+- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/741
 
-### [mevlutkural/moduleos] fix(control-plane): keep deleting state during reconcile diagnostics
-- **Base Commit:** `a019d0523fec7ced1327ee63ed6e7ad1e00408e9`
-- **Solution PR:** https://github.com/mevlutkural/moduleos/pull/72
+### [jmylchreest/lobslaw] fix(egress): block shared and embedded private address ranges
+- **Base Commit:** `87d4f58e82f3a2836cc720fae2874c016bb9734c`
+- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/742
 
-### [kjanat/wacogo] Validate the changelog comparison base
-- **Base Commit:** `85ed7dba9f94d919041c1f359d196baa49f63703`
-- **Solution PR:** https://github.com/kjanat/wacogo/pull/64
+### [SpecterOps/BloodHound] fix: keep Explore result details readable on hover BED-11032
+- **Base Commit:** `98a0990562d171670aebd2f8272ed8dea159cd6c`
+- **Solution PR:** https://github.com/SpecterOps/BloodHound/pull/3860
 
-### [kjanat/wacogo] Protect existing files during WIT generation
-- **Base Commit:** `85ed7dba9f94d919041c1f359d196baa49f63703`
-- **Solution PR:** https://github.com/kjanat/wacogo/pull/63
+### [jmylchreest/lobslaw] fix(console): show each member only their own plan
+- **Base Commit:** `3424bc21775a4eec46bffaddc28df30173491f29`
+- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/738
