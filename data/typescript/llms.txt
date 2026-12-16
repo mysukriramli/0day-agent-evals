@@ -1,18 +1,6 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-13.
+> Uncontaminated bugs merged after 2026-12-15.
 
-### [iray-tno/hozo] fix(next,a2ui): type-check in a new create-next-app project on TypeScript 5
-- **Base Commit:** `02d58507ff5c5eb436a54f9b21d43d97a20dbaff`
-- **Solution PR:** https://github.com/iray-tno/hozo/pull/2776
-
-### [iray-tno/hozo] fix(vite): restyle installed source packages when the theme changes in dev
-- **Base Commit:** `02d58507ff5c5eb436a54f9b21d43d97a20dbaff`
-- **Solution PR:** https://github.com/iray-tno/hozo/pull/2775
-
-### [platers/obsidian-linter] fix: update stale Obsidian import replacement in worker build
-- **Base Commit:** `b517d2b88b6a73ef1cb68f006e2800e4b4ac5c73`
-- **Solution PR:** https://github.com/platers/obsidian-linter/pull/1699
-
-### [danhquach/poebuildtracker] Clear the high tar audit finding with an npm override
-- **Base Commit:** `fc49f2059d5a3d2740d3652e82a9352d29f17c8d`
-- **Solution PR:** https://github.com/danhquach/poebuildtracker/pull/10
+### [UM-services/UM.haberes.frontend-client] fix(liquidacion): enviar observaciones vacías como cadena vacía
+- **Base Commit:** `6586f97166d75e4cd4bfe5ac02469351802d2645`
+- **Solution PR:** https://github.com/UM-services/UM.haberes.frontend-client/pull/147
