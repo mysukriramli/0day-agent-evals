@@ -1,30 +1,18 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-15.
+> Uncontaminated bugs merged after 2026-12-16.
 
-### [zauberzeug/nicegui] Fix ValueError when changing a color after its class was removed
-- **Base Commit:** `80071b00b69a0ec4d2038d1201de786ae5556c44`
-- **Solution PR:** https://github.com/zauberzeug/nicegui/pull/6617
+### [ccxt/ccxt] fix(delta): correct the createOrder trigger and timeInForce features
+- **Base Commit:** `9efae2e4a64a57a1b7f18aba05def47478f1f819`
+- **Solution PR:** https://github.com/ccxt/ccxt/pull/31603
 
-### [trevorayunga/Eventhub-backend] feat: add GET /events/mine
-- **Base Commit:** `0c102524e71c0eda920a9fe7a1a8db2f13cb044c`
-- **Solution PR:** https://github.com/trevorayunga/Eventhub-backend/pull/25
+### [abdulgazieva1310-netizen/project-intern] Fix Jooble flag wiring in prod Helm values (#211)
+- **Base Commit:** `488ac26d36f83ef87944acb0f5b126167d493a82`
+- **Solution PR:** https://github.com/abdulgazieva1310-netizen/project-intern/pull/213
 
-### [SlavaKlkv/marketplace-autolisting] fix: include attempt, network cause and part in S3 upload errors
-- **Base Commit:** `c18f7c3ef202b190e15e16e96d8b3673d03a6631`
-- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/304
+### [XTM-One-Platform/xtm-one] fix(ctem-findings): combine the asset and query filters of list_exposure_findings with AND (#6017)
+- **Base Commit:** `d0762f8ec70cce6d5d22d4b5a45f7c3276172225`
+- **Solution PR:** https://github.com/XTM-One-Platform/xtm-one/pull/6025
 
-### [Rishiatweb/AU-VigilGraph] Redact relative URLs in replay headers and transport errors
-- **Base Commit:** `969e4d044736f6bd1ebbbae32ec9411d197714b3dde6f517797cc7c06fed7e9f`
-- **Solution PR:** https://github.com/Rishiatweb/AU-VigilGraph/pull/92
-
-### [brunolnetto/sagaz] fix(integrations): add late to the choreography.compensated control schema
-- **Base Commit:** `651aee5f641721d15dee42f87d1757006f6e9e9f`
-- **Solution PR:** https://github.com/brunolnetto/sagaz/pull/948
-
-### [marcusbandit/diablo] fix: a mail folder that ends on a full page is read to its end
-- **Base Commit:** `d4de27f7df5620c31c7a28ca6ba98b3c62a7b629`
-- **Solution PR:** https://github.com/marcusbandit/diablo/pull/792
-
-### [angr/angr] unicorn_engine: fix copy/merge state preservation and make cooldown/throughput thresholds tunable
-- **Base Commit:** `0e1c73e8ef6d0f9f65294315feabbe525cefaeef`
-- **Solution PR:** https://github.com/angr/angr/pull/7897
+### [woonstadrotterdam/monumenten] BRK-PB via WKPB-service v2_0, Drenthe-test overslaan bij aanmelding
+- **Base Commit:** `4b95bdcadd7eb85e8cae5d14ff3213902d02cfcc`
+- **Solution PR:** https://github.com/woonstadrotterdam/monumenten/pull/76

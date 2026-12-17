@@ -1,30 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-15.
+> Uncontaminated bugs merged after 2026-12-16.
 
-### [telekom/controlplane] fix(approval): ignore self-caused ApprovalExpiration events
-- **Base Commit:** `0978c690333d7f28f5f821b22c5b8cd4ddd8a505`
-- **Solution PR:** https://github.com/telekom/controlplane/pull/947
+### [nsgo-dev/nsgo] fix(linux): clear GTK drop-active border on NSGo windows
+- **Base Commit:** `0f505334de609d88aa147ba69229fc6b40da89a1`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4846
 
-### [evcc-io/evcc] EEBus: send MGCP total feed-in energy negative
-- **Base Commit:** `0fdcd02023eb5a184e92cf579984697538422b14`
-- **Solution PR:** https://github.com/evcc-io/evcc/pull/37207
+### [evcc-io/evcc] Circuit: time out phase currents on power read failure
+- **Base Commit:** `b11a05f991532b956c8df6855f87202360fdf0d4`
+- **Solution PR:** https://github.com/evcc-io/evcc/pull/37224
 
-### [SlashNephy/kotatsu] fix(web): kyusu が入れ替わっても、ライブ視聴の映像が止まったままにならないようにする
-- **Base Commit:** `d0c2fdac4d92f730a940a68ffaf944cf0fa06ae7`
-- **Solution PR:** https://github.com/SlashNephy/kotatsu/pull/2853
+### [coipond/coi] fix(tool): validate declared config_files entries against the shell-safe charset
+- **Base Commit:** `3a3135c32f9267bbe17b593d1b90654cb2b3dccd`
+- **Solution PR:** https://github.com/coipond/coi/pull/1356
 
-### [jmylchreest/lobslaw] fix(skills): refuse skills that shadow a builtin tool
-- **Base Commit:** `87d4f58e82f3a2836cc720fae2874c016bb9734c`
-- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/741
+### [coipond/coi] fix(cli): image exists exit 3 when the Incus check fails
+- **Base Commit:** `19f367f74612e45c32a23a9737afa95bf7f36d2c`
+- **Solution PR:** https://github.com/coipond/coi/pull/1361
 
-### [jmylchreest/lobslaw] fix(egress): block shared and embedded private address ranges
-- **Base Commit:** `87d4f58e82f3a2836cc720fae2874c016bb9734c`
-- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/742
+### [lf-edge/eve] publish: fix checkout failing on read-only Go module cache
+- **Base Commit:** `942e66d09db36fa8a2fa4b7b582ebce8bb3c7109`
+- **Solution PR:** https://github.com/lf-edge/eve/pull/7372
 
-### [SpecterOps/BloodHound] fix: keep Explore result details readable on hover BED-11032
-- **Base Commit:** `98a0990562d171670aebd2f8272ed8dea159cd6c`
-- **Solution PR:** https://github.com/SpecterOps/BloodHound/pull/3860
+### [yugo412/downradar] Give the monitors page a guest intro and an admin owner column
+- **Base Commit:** `70d4e1044e74acafe2c017ecce6fa2ace914e08e`
+- **Solution PR:** https://github.com/yugo412/downradar/pull/368
 
-### [jmylchreest/lobslaw] fix(console): show each member only their own plan
-- **Base Commit:** `3424bc21775a4eec46bffaddc28df30173491f29`
-- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/738
+### [version-fox/vfox] fix(config): preserve fractional seconds in cache durations
+- **Base Commit:** `8f7c5855d02e1129dd8abe3c1f358ae60539671e`
+- **Solution PR:** https://github.com/version-fox/vfox/pull/971

@@ -1,34 +1,22 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-15.
+> Uncontaminated bugs merged after 2026-12-16.
 
-### [kate8382/AURA] fix(tests): build dist once in Jest globalSetup to avoid parallel race
-- **Base Commit:** `78289abe613f592c3b100bf40051224be170c9ec`
-- **Solution PR:** https://github.com/kate8382/AURA/pull/218
+### [MESW-LES-2627/les-project-group-1] fix: auction details were wrong until refresh of the page
+- **Base Commit:** `3e5ade55f062c94fbd3421af9ee35aa5e2a49b28`
+- **Solution PR:** https://github.com/MESW-LES-2627/les-project-group-1/pull/165
 
-### [mxvincent/bun-playground] fix(workflow-report): name the steps of a nested workflow
-- **Base Commit:** `2ee1042117a536175912060f2cc289b94b9d1aac`
-- **Solution PR:** https://github.com/mxvincent/bun-playground/pull/462
+### [nuxt-modules/mcp-toolkit] fix(nitro): validate callback response status and guard webhook transport listeners
+- **Base Commit:** `dbe51c029fe3fc23e71e369299312da763f8824a`
+- **Solution PR:** https://github.com/nuxt-modules/mcp-toolkit/pull/648
 
-### [eslint/code-explorer] fix: update dependency react-resizable-panels to ^4.27.2
-- **Base Commit:** `c5614a7b6368531cfe84247c31978b0461cd01aa`
-- **Solution PR:** https://github.com/eslint/code-explorer/pull/678
+### [getpaseo/paseo] fix(website): keep homepage demo composers stable after browser translation
+- **Base Commit:** `f07880d84097a52b538a71d848e1a53571de1ffa`
+- **Solution PR:** https://github.com/getpaseo/paseo/pull/13692
 
-### [alrayyes/forge-dashboard] fix(forgejo): keep a conflict refusal that beats the first listing
-- **Base Commit:** `0f4b087fab82b0063eaa59b435592f6880355ae9`
-- **Solution PR:** https://github.com/alrayyes/forge-dashboard/pull/7638
+### [OpenSlides/openslides-client] Try fix flaky integration test
+- **Base Commit:** `15507b3dbec597018da0c23a77ed7107df84d2a6`
+- **Solution PR:** https://github.com/OpenSlides/openslides-client/pull/6828
 
-### [AmbireTech/ambire-common] Do not sync the colibri setting to mobile
-- **Base Commit:** `6fb85d2358ede8ff04b688dc79bfb77cc3718be1`
-- **Solution PR:** https://github.com/AmbireTech/ambire-common/pull/3118
-
-### [mxvincent/bun-playground] fix(rabbitmq): hide the content of a failed message unless logMessageContent is set
-- **Base Commit:** `3217315461147b6d2660275348abfc388eac566a`
-- **Solution PR:** https://github.com/mxvincent/bun-playground/pull/459
-
-### [mxvincent/bun-playground] fix(rabbitmq): keep the properties of a retried message
-- **Base Commit:** `f7be10265749360b065294257ae1df0ca8c7efa3`
-- **Solution PR:** https://github.com/mxvincent/bun-playground/pull/458
-
-### [morluto/rea] fix(ci): give mutation TypeScript checkers more heap
-- **Base Commit:** `9b09f6622376dbf3c53c86277aca0f69c76f81ab`
-- **Solution PR:** https://github.com/morluto/rea/pull/20113
+### [efrizalde/koko] [mobile] fix(composer): stash folded large pastes with the draft
+- **Base Commit:** `b6c1ac95c64fb3acf61439a1b4bea025bc175e57`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/983
