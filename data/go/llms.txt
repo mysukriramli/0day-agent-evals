@@ -1,30 +1,34 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-16.
+> Uncontaminated bugs merged after 2026-12-17.
 
-### [nsgo-dev/nsgo] fix(linux): clear GTK drop-active border on NSGo windows
-- **Base Commit:** `0f505334de609d88aa147ba69229fc6b40da89a1`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4846
+### [jmylchreest/lobslaw] docs: bring stale developer docs and configs in line with the code
+- **Base Commit:** `d6ff0595e7b0093fdaf7387316eca0a139669c66`
+- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/793
 
-### [evcc-io/evcc] Circuit: time out phase currents on power read failure
-- **Base Commit:** `b11a05f991532b956c8df6855f87202360fdf0d4`
-- **Solution PR:** https://github.com/evcc-io/evcc/pull/37224
+### [jmylchreest/lobslaw] fix(storage): seed config mounts when a node gains leadership
+- **Base Commit:** `d6ff0595e7b0093fdaf7387316eca0a139669c66`
+- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/791
 
-### [coipond/coi] fix(tool): validate declared config_files entries against the shell-safe charset
-- **Base Commit:** `3a3135c32f9267bbe17b593d1b90654cb2b3dccd`
-- **Solution PR:** https://github.com/coipond/coi/pull/1356
+### [Netcracker/qubership-opensearch] fix: match v-prefixed disaster recovery daemon tags in chart release
+- **Base Commit:** `ced7b7239317dd9573267f5d6dcc50830ede9796`
+- **Solution PR:** https://github.com/Netcracker/qubership-opensearch/pull/643
 
-### [coipond/coi] fix(cli): image exists exit 3 when the Incus check fails
-- **Base Commit:** `19f367f74612e45c32a23a9737afa95bf7f36d2c`
-- **Solution PR:** https://github.com/coipond/coi/pull/1361
+### [drzero42/nexorious] fix: offer every psprices deal region in the profile picker
+- **Base Commit:** `3718c1bf91cb893837c5c43ca6256a3a403395cc`
+- **Solution PR:** https://github.com/drzero42/nexorious/pull/2008
 
-### [lf-edge/eve] publish: fix checkout failing on read-only Go module cache
-- **Base Commit:** `942e66d09db36fa8a2fa4b7b582ebce8bb3c7109`
-- **Solution PR:** https://github.com/lf-edge/eve/pull/7372
+### [Chaguar/committer] [vc] Cancel blocked validation stream handoffs
+- **Base Commit:** `b92babf846899471a2063f99d1d62f7121ef3fd7`
+- **Solution PR:** https://github.com/Chaguar/committer/pull/993
 
-### [yugo412/downradar] Give the monitors page a guest intro and an admin owner column
-- **Base Commit:** `70d4e1044e74acafe2c017ecce6fa2ace914e08e`
-- **Solution PR:** https://github.com/yugo412/downradar/pull/368
+### [Chaguar/committer] [sidecar] Restore all durable transaction statuses during recovery
+- **Base Commit:** `b92babf846899471a2063f99d1d62f7121ef3fd7`
+- **Solution PR:** https://github.com/Chaguar/committer/pull/996
 
-### [version-fox/vfox] fix(config): preserve fractional seconds in cache durations
-- **Base Commit:** `8f7c5855d02e1129dd8abe3c1f358ae60539671e`
-- **Solution PR:** https://github.com/version-fox/vfox/pull/971
+### [Netcracker/qubership-opensearch] fix: [CPCAP-12710] remove InfluxDB mention from OpenSearch dashboard description
+- **Base Commit:** `62624884ad2f54c0378e616d63a632c4259fdc48`
+- **Solution PR:** https://github.com/Netcracker/qubership-opensearch/pull/640
+
+### [nsgo-dev/nsgo] fix(android): skip painting animated values inside hidden views
+- **Base Commit:** `f1beee509cd4e200efeb1faf784faddc8aa9b634`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4878

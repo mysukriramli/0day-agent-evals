@@ -1,22 +1,42 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-16.
+> Uncontaminated bugs merged after 2026-12-17.
 
-### [MESW-LES-2627/les-project-group-1] fix: auction details were wrong until refresh of the page
-- **Base Commit:** `3e5ade55f062c94fbd3421af9ee35aa5e2a49b28`
-- **Solution PR:** https://github.com/MESW-LES-2627/les-project-group-1/pull/165
+### [morluto/rea] fix(ci): distinguish cache deletion errors from HTTP 404 responses
+- **Base Commit:** `697c8491b945045049ba7df4b5450762dc514958`
+- **Solution PR:** https://github.com/morluto/rea/pull/20722
 
-### [nuxt-modules/mcp-toolkit] fix(nitro): validate callback response status and guard webhook transport listeners
-- **Base Commit:** `dbe51c029fe3fc23e71e369299312da763f8824a`
-- **Solution PR:** https://github.com/nuxt-modules/mcp-toolkit/pull/648
+### [stella/stella] fix(dev): use compose service health for startup readiness
+- **Base Commit:** `6856c0fb7696ba6e796e88b7f22d64c63719d4c0`
+- **Solution PR:** https://github.com/stella/stella/pull/11583
 
-### [getpaseo/paseo] fix(website): keep homepage demo composers stable after browser translation
-- **Base Commit:** `f07880d84097a52b538a71d848e1a53571de1ffa`
-- **Solution PR:** https://github.com/getpaseo/paseo/pull/13692
+### [keplergl/kepler.gl] fix(schemas): keep sub-millisecond precision in Arrow temporal saves
+- **Base Commit:** `da29983ff66bf8db1a833a050e370ddf1b37976b`
+- **Solution PR:** https://github.com/keplergl/kepler.gl/pull/4827
 
-### [OpenSlides/openslides-client] Try fix flaky integration test
-- **Base Commit:** `15507b3dbec597018da0c23a77ed7107df84d2a6`
-- **Solution PR:** https://github.com/OpenSlides/openslides-client/pull/6828
+### [rinaldolabs/sloth-amqp] fix(deps): require amqplib 2.4.2 or later
+- **Base Commit:** `70fb78662488424b75c6fc5fa280d6bf357a4c8c`
+- **Solution PR:** https://github.com/rinaldolabs/sloth-amqp/pull/466
 
-### [efrizalde/koko] [mobile] fix(composer): stash folded large pastes with the draft
-- **Base Commit:** `b6c1ac95c64fb3acf61439a1b4bea025bc175e57`
-- **Solution PR:** https://github.com/efrizalde/koko/pull/983
+### [classroomio/classroomio] fix(editor): defer editor state writes so blur during removal cannot throw
+- **Base Commit:** `ce0e0767c7ac1b0dc98cb48c27bece817da5f220`
+- **Solution PR:** https://github.com/classroomio/classroomio/pull/1804
+
+### [taskdeskdev/taskdesk] Antigravity: reject RE2-invalid regex escapes in tool schemas
+- **Base Commit:** `3107d3fd9394f417b184b1be99641fafeafd0868`
+- **Solution PR:** https://github.com/taskdeskdev/taskdesk/pull/4935
+
+### [taskdeskdev/taskdesk] Local browser: report running localhost dev-server errors as upstream errors
+- **Base Commit:** `3107d3fd9394f417b184b1be99641fafeafd0868`
+- **Solution PR:** https://github.com/taskdeskdev/taskdesk/pull/4937
+
+### [taskdeskdev/taskdesk] Chat titles: a title or summary that ends in a quoted word keeps its closing quote
+- **Base Commit:** `6524e63205121eee17fc39522598556fc9afde9e`
+- **Solution PR:** https://github.com/taskdeskdev/taskdesk/pull/4941
+
+### [taskdeskdev/taskdesk] Reply quote: a long run of emoji is never cut in half
+- **Base Commit:** `8ca4ccd7486d48355ed5865969784119b54f6c51`
+- **Solution PR:** https://github.com/taskdeskdev/taskdesk/pull/4922
+
+### [taskdeskdev/taskdesk] Dictation: a spoken bracket or quote keeps the sentence's period around it
+- **Base Commit:** `6524e63205121eee17fc39522598556fc9afde9e`
+- **Solution PR:** https://github.com/taskdeskdev/taskdesk/pull/4942
