@@ -1,42 +1,38 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-17.
+> Uncontaminated bugs merged after 2026-12-18.
 
-### [uvjim/linksys_velop] fix: prevent deleting devices in the frontend
-- **Base Commit:** `24769bf14e1285fc269f5c73bedf937a6e8331a5`
-- **Solution PR:** https://github.com/uvjim/linksys_velop/pull/861
+### [d-kavinraja/revora] fix(usage): reject custom period with start_date after end_date
+- **Base Commit:** `b96928e9ce893bc2aaf552bc34a502788ac4b8d3`
+- **Solution PR:** https://github.com/d-kavinraja/revora/pull/114
 
-### [sdsc-ordes/cellxpatient] fix(frontend): size spatial scale bar in microns and draw it dark on light box
-- **Base Commit:** `8586eb84f128608521bfda4dbcd072c85b11154e`
-- **Solution PR:** https://github.com/sdsc-ordes/cellxpatient/pull/36
+### [SlavaKlkv/marketplace-autolisting] fix(demo): walk job detail tabs with overview/pipeline scrolls and paused data/document tabs
+- **Base Commit:** `345cb1849fb366af122e87405f718076d871d92e`
+- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/430
 
-### [sdsc-ordes/cellxpatient] fix(build): name view in grid error and take breakdown rows from cell types
-- **Base Commit:** `8586eb84f128608521bfda4dbcd072c85b11154e`
-- **Solution PR:** https://github.com/sdsc-ordes/cellxpatient/pull/37
+### [Acemore/job-radar-backend] fix(export): clean up temporary files in /tmp after response
+- **Base Commit:** `d5b2783ad751e375ecad6389c33b7cdd37137cf0`
+- **Solution PR:** https://github.com/Acemore/job-radar-backend/pull/139
 
-### [sunghyunglee/kimchi-inspection-platform] fix: AI 서버의 사진 읽기 · 흐림 판단 예외도 약속한 오류 본문으로 응답
-- **Base Commit:** `4998d290e68c13247b0b2ca1b928bf84f90c4cc3`
-- **Solution PR:** https://github.com/sunghyunglee/kimchi-inspection-platform/pull/129
+### [pytorch/tensordict] [BugFix] state_dict() of a tensordict that holds a NonTensorStack compiles with fullgraph=True again
+- **Base Commit:** `cab4e364b8c7698fd3b5cf92c68ccaa506ccdf9e`
+- **Solution PR:** https://github.com/pytorch/tensordict/pull/3930
 
-### [vllm-project/vllm] [Bugfix] Avoid int32 row-offset overflow in MiniMax-M3 swiglu_oai kernel
-- **Base Commit:** `bf26f0df638cf15049e49a2115f03dff87508cfb`
-- **Solution PR:** https://github.com/vllm-project/vllm/pull/74801
+### [cupola-org/cupola] [Bug] Run asplos24_rtl_repair in a Docker container instead of on the host
+- **Base Commit:** `6ef1547179de2a745aafe78bf3bbed3303200ddc`
+- **Solution PR:** https://github.com/cupola-org/cupola/pull/246
 
-### [uvjim/linksys_velop] fix: prevent deleting devices in the frontend
-- **Base Commit:** `c72162f42845cd6e27285e634c7039ce9dc1195b`
-- **Solution PR:** https://github.com/uvjim/linksys_velop/pull/859
+### [ansible-collections/community.general] gitlab_instance_service_account: fix gitlab exception typo
+- **Base Commit:** `1ef6e0e89526b226d7fb14fdb820360dc302ae7c`
+- **Solution PR:** https://github.com/ansible-collections/community.general/pull/13601
 
-### [Pick-Your-AI/pick-your-ai-hardware] fix(pc-compat): report missing fit dimensions as blocking unknowns
-- **Base Commit:** `3bce0f6863bdb0aa161ebf64a74c08bc3bb3d897`
-- **Solution PR:** https://github.com/Pick-Your-AI/pick-your-ai-hardware/pull/17
+### [cupola-org/cupola] [Bug] Run eurosys25_wali in a Docker container instead of on the host
+- **Base Commit:** `6ef1547179de2a745aafe78bf3bbed3303200ddc`
+- **Solution PR:** https://github.com/cupola-org/cupola/pull/245
 
-### [TheurgicDuke771/DataQ] fix(tests): scratch databases and probe roles are named per xdist worker
-- **Base Commit:** `5160b75abd3266d6959b568a4d2788bde54b0ee2`
-- **Solution PR:** https://github.com/TheurgicDuke771/DataQ/pull/3099
+### [cogitor/hermes-hostyourai] Align Python checks with Hermes 3.11–3.14 support
+- **Base Commit:** `aa5a4f2e9065dc44a6339240817e0c7e4dabe2f3`
+- **Solution PR:** https://github.com/cogitor/hermes-hostyourai/pull/7
 
-### [leoncscott543/softkitchen] Exercise platform tests when only the test or fixture changes
-- **Base Commit:** `a23f86f08ae3b0c823994356591a849bcf06e685`
-- **Solution PR:** https://github.com/leoncscott543/softkitchen/pull/22
-
-### [fishinitself/mycenter] No giant tooltips: at most 200 characters, none on a card's text
-- **Base Commit:** `0319e979541be2ecf490360350b3192b3a15ab25`
-- **Solution PR:** https://github.com/fishinitself/mycenter/pull/292
+### [eh-homelab/ScadBuddy] fix(filament): refuse on_behalf_of without read_id in Python; test null and non-string on_behalf_of
+- **Base Commit:** `5ab3124e5246ae86cb05b5df8c949e5fb3766265`
+- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/10779

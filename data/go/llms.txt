@@ -1,34 +1,38 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-17.
+> Uncontaminated bugs merged after 2026-12-18.
 
-### [jmylchreest/lobslaw] docs: bring stale developer docs and configs in line with the code
-- **Base Commit:** `d6ff0595e7b0093fdaf7387316eca0a139669c66`
-- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/793
+### [opensro-dev/opensro] fix(caravan): share the single light escort slot with returning Hunters
+- **Base Commit:** `8fb0fa111369aa1279f0c696df4bf5f9ff35e72b`
+- **Solution PR:** https://github.com/opensro-dev/opensro/pull/6595
 
-### [jmylchreest/lobslaw] fix(storage): seed config mounts when a node gains leadership
-- **Base Commit:** `d6ff0595e7b0093fdaf7387316eca0a139669c66`
-- **Solution PR:** https://github.com/jmylchreest/lobslaw/pull/791
+### [matterbridge/matterclient] cache: fix cleared user_updated Props, GetChannelNameAndTeam race, and cleared self timezone
+- **Base Commit:** `bf9c36fb1493de9cb8a40551186699ab4287c8f1`
+- **Solution PR:** https://github.com/matterbridge/matterclient/pull/180
 
-### [Netcracker/qubership-opensearch] fix: match v-prefixed disaster recovery daemon tags in chart release
-- **Base Commit:** `ced7b7239317dd9573267f5d6dcc50830ede9796`
-- **Solution PR:** https://github.com/Netcracker/qubership-opensearch/pull/643
+### [c65llc/airframe] fix(ui): keep pending downloads reachable
+- **Base Commit:** `ad17fd894294652d1063ebaa2ef56e73ed0fd8fb`
+- **Solution PR:** https://github.com/c65llc/airframe/pull/364
 
-### [drzero42/nexorious] fix: offer every psprices deal region in the profile picker
-- **Base Commit:** `3718c1bf91cb893837c5c43ca6256a3a403395cc`
-- **Solution PR:** https://github.com/drzero42/nexorious/pull/2008
+### [matterbridge/matrixclient] features: avoid negative-caching transient errors in GetUserLocalTime
+- **Base Commit:** `758f2e7cd437dbfe21db1ee51381670b5c0d7c6e`
+- **Solution PR:** https://github.com/matterbridge/matrixclient/pull/89
 
-### [Chaguar/committer] [vc] Cancel blocked validation stream handoffs
-- **Base Commit:** `b92babf846899471a2063f99d1d62f7121ef3fd7`
-- **Solution PR:** https://github.com/Chaguar/committer/pull/993
+### [matterbridge/msteamsclient] messages: add GetMessagesWithStatus to report whether pagination reached conversation start
+- **Base Commit:** `1b4a6e943ed99d96d0d752c70cfa6b592d3b9cd9`
+- **Solution PR:** https://github.com/matterbridge/msteamsclient/pull/30
 
-### [Chaguar/committer] [sidecar] Restore all durable transaction statuses during recovery
-- **Base Commit:** `b92babf846899471a2063f99d1d62f7121ef3fd7`
-- **Solution PR:** https://github.com/Chaguar/committer/pull/996
+### [c65llc/gantry] fix(ui): keep pending downloads reachable
+- **Base Commit:** `7c964b61bb5973f13a46b003040997d342550c5b`
+- **Solution PR:** https://github.com/c65llc/gantry/pull/185
 
-### [Netcracker/qubership-opensearch] fix: [CPCAP-12710] remove InfluxDB mention from OpenSearch dashboard description
-- **Base Commit:** `62624884ad2f54c0378e616d63a632c4259fdc48`
-- **Solution PR:** https://github.com/Netcracker/qubership-opensearch/pull/640
+### [matterbridge/rocketchatclient] users: filter explicitly inactive users out of users.list prefetch cache
+- **Base Commit:** `6a2dd0012357fb46b5930ed4c9e7c5b0075b0220`
+- **Solution PR:** https://github.com/matterbridge/rocketchatclient/pull/21
 
-### [nsgo-dev/nsgo] fix(android): skip painting animated values inside hidden views
-- **Base Commit:** `f1beee509cd4e200efeb1faf784faddc8aa9b634`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/4878
+### [matterbridge/slackclient] channels: only retry users.conversations without im on scope errors and return early on failure
+- **Base Commit:** `443aa519dd28c80f0143cf228e974e519ce4a862`
+- **Solution PR:** https://github.com/matterbridge/slackclient/pull/32
+
+### [skadia-app/skadia] fix(tags): keep the latest location when the mini map loads
+- **Base Commit:** `391d60b7bcc11a7d64ccd03c9cd5e4efb1c76b30`
+- **Solution PR:** https://github.com/skadia-app/skadia/pull/480
