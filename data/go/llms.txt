@@ -1,38 +1,38 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-18.
+> Uncontaminated bugs merged after 2026-12-19.
 
-### [opensro-dev/opensro] fix(caravan): share the single light escort slot with returning Hunters
-- **Base Commit:** `8fb0fa111369aa1279f0c696df4bf5f9ff35e72b`
-- **Solution PR:** https://github.com/opensro-dev/opensro/pull/6595
+### [evcc-io/evcc] PSA: fix swapped position coordinates
+- **Base Commit:** `5aaacdb46c2c07ebb9229a682843d6cfd022fb03`
+- **Solution PR:** https://github.com/evcc-io/evcc/pull/37324
 
-### [matterbridge/matterclient] cache: fix cleared user_updated Props, GetChannelNameAndTeam race, and cleared self timezone
-- **Base Commit:** `bf9c36fb1493de9cb8a40551186699ab4287c8f1`
-- **Solution PR:** https://github.com/matterbridge/matterclient/pull/180
+### [matterbridge/msteamsclient] Preserve skypetoken-only sessions when optional Bearer-token endpoints fail without a refresh token
+- **Base Commit:** `f9801d369c8e64920e9721cb30497d66bc17d79d`
+- **Solution PR:** https://github.com/matterbridge/msteamsclient/pull/32
 
-### [c65llc/airframe] fix(ui): keep pending downloads reachable
-- **Base Commit:** `ad17fd894294652d1063ebaa2ef56e73ed0fd8fb`
-- **Solution PR:** https://github.com/c65llc/airframe/pull/364
+### [jimmitjoo/tjo] fix(starters): wire the cookie banner into the inertia starter
+- **Base Commit:** `e6ad3e13b7800cd93513578cc574a770de5b3120`
+- **Solution PR:** https://github.com/jimmitjoo/tjo/pull/611
 
-### [matterbridge/matrixclient] features: avoid negative-caching transient errors in GetUserLocalTime
-- **Base Commit:** `758f2e7cd437dbfe21db1ee51381670b5c0d7c6e`
-- **Solution PR:** https://github.com/matterbridge/matrixclient/pull/89
+### [autobrr/blabbrr] fix(previews): ask sites for English link previews
+- **Base Commit:** `06ab7a346cc0b446b2879768ba1ca6b29d357edb`
+- **Solution PR:** https://github.com/autobrr/blabbrr/pull/260
 
-### [matterbridge/msteamsclient] messages: add GetMessagesWithStatus to report whether pagination reached conversation start
-- **Base Commit:** `1b4a6e943ed99d96d0d752c70cfa6b592d3b9cd9`
-- **Solution PR:** https://github.com/matterbridge/msteamsclient/pull/30
+### [kmdkuk/MCing] test(controller): wait for updated values in the ConfigMap update spec
+- **Base Commit:** `61ddbdb2585d95c1f4e401995618a93ca9bc7485`
+- **Solution PR:** https://github.com/kmdkuk/MCing/pull/1148
 
-### [c65llc/gantry] fix(ui): keep pending downloads reachable
-- **Base Commit:** `7c964b61bb5973f13a46b003040997d342550c5b`
-- **Solution PR:** https://github.com/c65llc/gantry/pull/185
+### [wailsapp/wails] fix(v3): keep dropped files that follow a non-local one on GTK4
+- **Base Commit:** `3d2a194fa10e8c80772e4216bef5686f33a12f5a`
+- **Solution PR:** https://github.com/wailsapp/wails/pull/6573
 
-### [matterbridge/rocketchatclient] users: filter explicitly inactive users out of users.list prefetch cache
-- **Base Commit:** `6a2dd0012357fb46b5930ed4c9e7c5b0075b0220`
-- **Solution PR:** https://github.com/matterbridge/rocketchatclient/pull/21
+### [wailsapp/wails] fix(v3/windows): open context menus below the cursor
+- **Base Commit:** `b64935046b446618f1de7e3a2150f42f6e1fa316`
+- **Solution PR:** https://github.com/wailsapp/wails/pull/6335
 
-### [matterbridge/slackclient] channels: only retry users.conversations without im on scope errors and return early on failure
-- **Base Commit:** `443aa519dd28c80f0143cf228e974e519ce4a862`
-- **Solution PR:** https://github.com/matterbridge/slackclient/pull/32
+### [wailsapp/wails] fix(v3/linux): open the tray menu on left-click when the tray has no click action
+- **Base Commit:** `eb769f848bcf8e45f73074f963dc58ebbc091659`
+- **Solution PR:** https://github.com/wailsapp/wails/pull/6687
 
-### [skadia-app/skadia] fix(tags): keep the latest location when the mini map loads
-- **Base Commit:** `391d60b7bcc11a7d64ccd03c9cd5e4efb1c76b30`
-- **Solution PR:** https://github.com/skadia-app/skadia/pull/480
+### [papa0four/orkowatch] firewall check: a stopped firewalld is read by the status it answers with and is a finding
+- **Base Commit:** `539dcaa16d40daea183c7fd29f1fb4bdb5fa988a`
+- **Solution PR:** https://github.com/papa0four/orkowatch/pull/510

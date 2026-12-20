@@ -1,38 +1,26 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-18.
+> Uncontaminated bugs merged after 2026-12-19.
 
-### [d-kavinraja/revora] fix(usage): reject custom period with start_date after end_date
-- **Base Commit:** `b96928e9ce893bc2aaf552bc34a502788ac4b8d3`
-- **Solution PR:** https://github.com/d-kavinraja/revora/pull/114
+### [HairingX/ha_wavin_calefa_connect] Name entities as Wavin and the Sentio integration name them
+- **Base Commit:** `e2d79a2bb2590ac11cfbdf06993c61afe49d95a4`
+- **Solution PR:** https://github.com/HairingX/ha_wavin_calefa_connect/pull/4
 
-### [SlavaKlkv/marketplace-autolisting] fix(demo): walk job detail tabs with overview/pipeline scrolls and paused data/document tabs
-- **Base Commit:** `345cb1849fb366af122e87405f718076d871d92e`
-- **Solution PR:** https://github.com/SlavaKlkv/marketplace-autolisting/pull/430
+### [vllm-project/vllm] [Bugfix][KV Offload] Report failed filesystem stores after a flush
+- **Base Commit:** `4ff5618742550655e6a3e1fba2ca062eca4757fe`
+- **Solution PR:** https://github.com/vllm-project/vllm/pull/70282
 
-### [Acemore/job-radar-backend] fix(export): clean up temporary files in /tmp after response
-- **Base Commit:** `d5b2783ad751e375ecad6389c33b7cdd37137cf0`
-- **Solution PR:** https://github.com/Acemore/job-radar-backend/pull/139
+### [XTM-One-Platform/xtm-one] fix(platform-insights): give the object-count tests their own redis key (#6326)
+- **Base Commit:** `138fafce4e3a56b5d5c406465a773e09895b9408`
+- **Solution PR:** https://github.com/XTM-One-Platform/xtm-one/pull/6327
 
-### [pytorch/tensordict] [BugFix] state_dict() of a tensordict that holds a NonTensorStack compiles with fullgraph=True again
-- **Base Commit:** `cab4e364b8c7698fd3b5cf92c68ccaa506ccdf9e`
-- **Solution PR:** https://github.com/pytorch/tensordict/pull/3930
+### [Srinivasan-78/repo2graph] fix(mcp): flag max_paths drops; add hops to repo_neighbours JSON
+- **Base Commit:** `cef1e196acfed8a5eb710b3c38d1d80031c8cd44`
+- **Solution PR:** https://github.com/Srinivasan-78/repo2graph/pull/626
 
-### [cupola-org/cupola] [Bug] Run asplos24_rtl_repair in a Docker container instead of on the host
-- **Base Commit:** `6ef1547179de2a745aafe78bf3bbed3303200ddc`
-- **Solution PR:** https://github.com/cupola-org/cupola/pull/246
+### [eh-homelab/ScadBuddy] fix(camera): a task's still reads keep one chain when the page turns them off and on
+- **Base Commit:** `d251fc1751f6970663f4830bcc0223d8b55134e4`
+- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/11020
 
-### [ansible-collections/community.general] gitlab_instance_service_account: fix gitlab exception typo
-- **Base Commit:** `1ef6e0e89526b226d7fb14fdb820360dc302ae7c`
-- **Solution PR:** https://github.com/ansible-collections/community.general/pull/13601
-
-### [cupola-org/cupola] [Bug] Run eurosys25_wali in a Docker container instead of on the host
-- **Base Commit:** `6ef1547179de2a745aafe78bf3bbed3303200ddc`
-- **Solution PR:** https://github.com/cupola-org/cupola/pull/245
-
-### [cogitor/hermes-hostyourai] Align Python checks with Hermes 3.11–3.14 support
-- **Base Commit:** `aa5a4f2e9065dc44a6339240817e0c7e4dabe2f3`
-- **Solution PR:** https://github.com/cogitor/hermes-hostyourai/pull/7
-
-### [eh-homelab/ScadBuddy] fix(filament): refuse on_behalf_of without read_id in Python; test null and non-string on_behalf_of
-- **Base Commit:** `5ab3124e5246ae86cb05b5df8c949e5fb3766265`
-- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/10779
+### [tenax-lab/tenax] fix(examples): stop the D=8 GPU wait at once when the device class is wrong (#776)
+- **Base Commit:** `d3755674e48682e3f5a9b9ace9d7a69e487547e1`
+- **Solution PR:** https://github.com/tenax-lab/tenax/pull/1265

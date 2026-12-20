@@ -1,54 +1,54 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-18.
+> Uncontaminated bugs merged after 2026-12-19.
 
-### [docteur-turboss/trading-model] :bug:(decision-consumer): distinguer bougie incohérente et trou dans la raison du refus
-- **Base Commit:** `077d9c5ed4cbeb327867adc66df0f2f56c36a937`
-- **Solution PR:** https://github.com/docteur-turboss/trading-model/pull/4530
+### [valmisson/svelte-scrolling] fix(functions): pass element to scrollElement hooks
+- **Base Commit:** `f4b54acb140caa19857c9f42601ee59390e6359d`
+- **Solution PR:** https://github.com/valmisson/svelte-scrolling/pull/54
 
-### [morluto/rea] fix(website): clear partial results when a guide index fails to render
-- **Base Commit:** `c8af85e8cc83a16400e1b1592174099f6d9a95ce`
-- **Solution PR:** https://github.com/morluto/rea/pull/21788
+### [dreamshiftdev/dreamshift] Deduplicate untitled Calendar invites across accounts
+- **Base Commit:** `b52dd03cb94597911001c53fcb8fbe12835658c9`
+- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/5592
 
-### [morluto/rea] fix(doctor): say add, not refresh, for a missing client registration
-- **Base Commit:** `a4a3ce791b6fd1a9acdcdd0e4d2667a30e31b683`
-- **Solution PR:** https://github.com/morluto/rea/pull/21784
+### [x-real-ip/open-nutrilog] Put each change in one release-notes category, as before v8
+- **Base Commit:** `5e256cf8d5c39fcb683692459566322d1cf98d16`
+- **Solution PR:** https://github.com/x-real-ip/open-nutrilog/pull/65
 
-### [morluto/rea] fix(website): report missing and non-header targets in table headers lists
-- **Base Commit:** `c8af85e8cc83a16400e1b1592174099f6d9a95ce`
-- **Solution PR:** https://github.com/morluto/rea/pull/21790
+### [stella/stella] fix(api): resolve moved modules in the pinned title generator
+- **Base Commit:** `3f0bb5806c71276af96972a742ef78a44a629669`
+- **Solution PR:** https://github.com/stella/stella/pull/11842
 
-### [dreamshiftdev/dreamshift] Codex judge: ignore interrupted decisions when a retry returns no output
-- **Base Commit:** `3ba3b739a8dcdc6e5ff3fd44d48beb0085f0e0db`
-- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/5396
+### [appium/appium-ios] fix(remotexpc): keep an error listener on the mDNS sockets for the whole browse
+- **Base Commit:** `e7c5ad7a86976cbdaa1eb3deae1a928e3948d393`
+- **Solution PR:** https://github.com/appium/appium-ios/pull/329
 
-### [dreamshiftdev/dreamshift] Background agents: one tool use reads "1 tool", not "1 tools"
-- **Base Commit:** `3ba3b739a8dcdc6e5ff3fd44d48beb0085f0e0db`
-- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/5394
+### [morluto/rea] fix(website): recognize directory objects in GitHub source link checks
+- **Base Commit:** `2fcd42eee8d824dab38afd2c0e9ac3d20b35231a`
+- **Solution PR:** https://github.com/morluto/rea/pull/22110
 
-### [dreamshiftdev/dreamshift] Messengers: a done report whose summary starts with a heading shows it as a heading, not with its # marks as text
-- **Base Commit:** `3ba3b739a8dcdc6e5ff3fd44d48beb0085f0e0db`
-- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/5391
+### [appium/appium] fix(docutils): keep the environment when installing Python dependencies
+- **Base Commit:** `eb05b6a9974e22c37db36f6759045788a111f579`
+- **Solution PR:** https://github.com/appium/appium/pull/23357
 
-### [dreamshiftdev/dreamshift] Local browser: a Markdown page is titled by its first heading, never by a # comment in a code block
-- **Base Commit:** `3ba3b739a8dcdc6e5ff3fd44d48beb0085f0e0db`
-- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/5392
+### [morluto/rea] fix(website): skip non-CSS style blocks in link checks and localization
+- **Base Commit:** `f800bba4de71b8d9532643d1096882776c12502a`
+- **Solution PR:** https://github.com/morluto/rea/pull/22159
 
-### [morluto/rea] fix(website): audit CSS URLs inside inline SVG style blocks
-- **Base Commit:** `18f89454b21650fe80624592f472caad7760cb4e`
-- **Solution PR:** https://github.com/morluto/rea/pull/21774
+### [morluto/rea] fix(website): reject malformed GitHub user avatar routes before refreshing contributors
+- **Base Commit:** `f800bba4de71b8d9532643d1096882776c12502a`
+- **Solution PR:** https://github.com/morluto/rea/pull/22134
 
-### [morluto/rea] fix(website): preserve history state when copying section links
-- **Base Commit:** `c8af85e8cc83a16400e1b1592174099f6d9a95ce`
-- **Solution PR:** https://github.com/morluto/rea/pull/21787
+### [morluto/rea] fix(website): omit embedded data and fallback markup from contents labels
+- **Base Commit:** `f800bba4de71b8d9532643d1096882776c12502a`
+- **Solution PR:** https://github.com/morluto/rea/pull/22158
 
-### [morluto/rea] fix(website): reject contributor avatars tied to another user ID
-- **Base Commit:** `18f89454b21650fe80624592f472caad7760cb4e`
-- **Solution PR:** https://github.com/morluto/rea/pull/21776
+### [alma-oss/spirit-design-system] chore(deps): upgrade `html-dom-parser` and `html-react-parser` #DS-1980
+- **Base Commit:** `8de66c7aa34cb91b1c56adcb3ef8f26586a30604`
+- **Solution PR:** https://github.com/alma-oss/spirit-design-system/pull/3245
 
-### [dreamshiftdev/dreamshift] Published pages: a public page keeps the app's colors, so a chart drawn with var(--accent) shows its line
-- **Base Commit:** `3ba3b739a8dcdc6e5ff3fd44d48beb0085f0e0db`
-- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/5389
+### [urzeye/ophel] fix(prompt): fix Enter newline clearing Lexical editors in Ctrl+Enter mode
+- **Base Commit:** `c6e1ae7c27e7e86ba0cc2de121a9647812f2c84a`
+- **Solution PR:** https://github.com/urzeye/ophel/pull/1147
 
-### [docteur-turboss/trading-model] :bug:(financial-scraper): paginer la route des signaux par curseur (observed_at, id)
-- **Base Commit:** `077d9c5ed4cbeb327867adc66df0f2f56c36a937`
-- **Solution PR:** https://github.com/docteur-turboss/trading-model/pull/4534
+### [morluto/rea] fix(website): preserve drafts created after page preflight
+- **Base Commit:** `212c2c30f48818e8e3d8ce24a64572e4e79c05d1`
+- **Solution PR:** https://github.com/morluto/rea/pull/22157
