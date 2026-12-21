@@ -1,38 +1,38 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-19.
+> Uncontaminated bugs merged after 2026-12-20.
 
-### [evcc-io/evcc] PSA: fix swapped position coordinates
-- **Base Commit:** `5aaacdb46c2c07ebb9229a682843d6cfd022fb03`
-- **Solution PR:** https://github.com/evcc-io/evcc/pull/37324
+### [wake/purdex] fix(spa): the changes view's plus rule sits outside the agent-text block of index.css
+- **Base Commit:** `7045afcd7628ccc6bda1b34ccfb9269f231cd492`
+- **Solution PR:** https://github.com/wake/purdex/pull/4070
 
-### [matterbridge/msteamsclient] Preserve skypetoken-only sessions when optional Bearer-token endpoints fail without a refresh token
-- **Base Commit:** `f9801d369c8e64920e9721cb30497d66bc17d79d`
-- **Solution PR:** https://github.com/matterbridge/msteamsclient/pull/32
+### [cubetiqlabs/runway] fix: refresh cached :latest runner image and symlink Rust tools into /usr/local/bin
+- **Base Commit:** `77549faac1319c422c47565aad8b6eac5ff6d66e`
+- **Solution PR:** https://github.com/cubetiqlabs/runway/pull/20
 
-### [jimmitjoo/tjo] fix(starters): wire the cookie banner into the inertia starter
-- **Base Commit:** `e6ad3e13b7800cd93513578cc574a770de5b3120`
-- **Solution PR:** https://github.com/jimmitjoo/tjo/pull/611
+### [OpenMachineLabs/openmachine] fix(om): stop a reused port from failing TestJoinStatus
+- **Base Commit:** `7240a98aaf1a99841bb7a82ce49ed82762ebc431`
+- **Solution PR:** https://github.com/OpenMachineLabs/openmachine/pull/454
 
-### [autobrr/blabbrr] fix(previews): ask sites for English link previews
-- **Base Commit:** `06ab7a346cc0b446b2879768ba1ca6b29d357edb`
-- **Solution PR:** https://github.com/autobrr/blabbrr/pull/260
+### [Netcracker/pgskipper-operator] fix: [CPCAP-17065] fix vulnerabilities from the 27.1 SCA scan
+- **Base Commit:** `02f68f199c4314be4f5fe5155e56eab25edb66c5`
+- **Solution PR:** https://github.com/Netcracker/pgskipper-operator/pull/952
 
-### [kmdkuk/MCing] test(controller): wait for updated values in the ConfigMap update spec
-- **Base Commit:** `61ddbdb2585d95c1f4e401995618a93ca9bc7485`
-- **Solution PR:** https://github.com/kmdkuk/MCing/pull/1148
+### [SlashNephy/kotatsu] fix: 録画設定の既定値に CM の見分け方を渡されたら、エラーにする
+- **Base Commit:** `44cf72b54e2eb8814c0989e29e4e3487677bb039`
+- **Solution PR:** https://github.com/SlashNephy/kotatsu/pull/3008
 
-### [wailsapp/wails] fix(v3): keep dropped files that follow a non-local one on GTK4
-- **Base Commit:** `3d2a194fa10e8c80772e4216bef5686f33a12f5a`
-- **Solution PR:** https://github.com/wailsapp/wails/pull/6573
+### [schreibtischhelden/openlitfass] fix(web): show prices with two decimals in the app
+- **Base Commit:** `973d89c77a8f1264663c3dfee669d9a6f38cb0c6`
+- **Solution PR:** https://github.com/schreibtischhelden/openlitfass/pull/220
 
-### [wailsapp/wails] fix(v3/windows): open context menus below the cursor
-- **Base Commit:** `b64935046b446618f1de7e3a2150f42f6e1fa316`
-- **Solution PR:** https://github.com/wailsapp/wails/pull/6335
+### [OpenMachineLabs/openmachine] fix(memory): fit the startup brief in what agents' hooks show in full
+- **Base Commit:** `47f29ac1ad137484600ec8d86e9f84603757be7f`
+- **Solution PR:** https://github.com/OpenMachineLabs/openmachine/pull/453
 
-### [wailsapp/wails] fix(v3/linux): open the tray menu on left-click when the tray has no click action
-- **Base Commit:** `eb769f848bcf8e45f73074f963dc58ebbc091659`
-- **Solution PR:** https://github.com/wailsapp/wails/pull/6687
+### [hyperledger-labs/fabric-smart-client] test(chaguar): wait for the restarted consenter before stopping another
+- **Base Commit:** `60f7a61ac16b0558313d8bdfe601176b4bf9316b`
+- **Solution PR:** https://github.com/hyperledger-labs/fabric-smart-client/pull/3082
 
-### [papa0four/orkowatch] firewall check: a stopped firewalld is read by the status it answers with and is a finding
-- **Base Commit:** `539dcaa16d40daea183c7fd29f1fb4bdb5fa988a`
-- **Solution PR:** https://github.com/papa0four/orkowatch/pull/510
+### [kimdre/doco-cd] fix(compose): count only service replicas and require consecutive ready samples
+- **Base Commit:** `aa3c248f7e97ecf550015b1abf4dd3ce034b18a0`
+- **Solution PR:** https://github.com/kimdre/doco-cd/pull/2360

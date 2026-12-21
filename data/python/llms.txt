@@ -1,26 +1,22 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-19.
+> Uncontaminated bugs merged after 2026-12-20.
 
-### [HairingX/ha_wavin_calefa_connect] Name entities as Wavin and the Sentio integration name them
-- **Base Commit:** `e2d79a2bb2590ac11cfbdf06993c61afe49d95a4`
-- **Solution PR:** https://github.com/HairingX/ha_wavin_calefa_connect/pull/4
+### [pydantic/pydantic-ai] Queue the Pax draft as a follow-up when text is pasted while a question waits, instead of joining it
+- **Base Commit:** `4c8a1b83e5828d20385c8fcd8cca4d28605e9886`
+- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/19036
 
-### [vllm-project/vllm] [Bugfix][KV Offload] Report failed filesystem stores after a flush
-- **Base Commit:** `4ff5618742550655e6a3e1fba2ca062eca4757fe`
-- **Solution PR:** https://github.com/vllm-project/vllm/pull/70282
+### [pytorch/tensordict] [BugFix] A tensorclass's get_at gives the rows that obj[index].field gives for a list of tensors
+- **Base Commit:** `78291a8725cb4378ffd40c671c7ca83f999fa234`
+- **Solution PR:** https://github.com/pytorch/tensordict/pull/3961
 
-### [XTM-One-Platform/xtm-one] fix(platform-insights): give the object-count tests their own redis key (#6326)
-- **Base Commit:** `138fafce4e3a56b5d5c406465a773e09895b9408`
-- **Solution PR:** https://github.com/XTM-One-Platform/xtm-one/pull/6327
+### [jan-tdy/japyscope-remote] Fix non-finite input in astronomy transforms
+- **Base Commit:** `82981daac1c56a39f31f436ebbef792ddce4293e`
+- **Solution PR:** https://github.com/jan-tdy/japyscope-remote/pull/370
 
-### [Srinivasan-78/repo2graph] fix(mcp): flag max_paths drops; add hops to repo_neighbours JSON
-- **Base Commit:** `cef1e196acfed8a5eb710b3c38d1d80031c8cd44`
-- **Solution PR:** https://github.com/Srinivasan-78/repo2graph/pull/626
+### [ansys/pymapdl] fix: create missing parent directories in download target paths
+- **Base Commit:** `1795b19bd87d4f83204968b30aa15774b3226782`
+- **Solution PR:** https://github.com/ansys/pymapdl/pull/5018
 
-### [eh-homelab/ScadBuddy] fix(camera): a task's still reads keep one chain when the page turns them off and on
-- **Base Commit:** `d251fc1751f6970663f4830bcc0223d8b55134e4`
-- **Solution PR:** https://github.com/eh-homelab/ScadBuddy/pull/11020
-
-### [tenax-lab/tenax] fix(examples): stop the D=8 GPU wait at once when the device class is wrong (#776)
-- **Base Commit:** `d3755674e48682e3f5a9b9ace9d7a69e487547e1`
-- **Solution PR:** https://github.com/tenax-lab/tenax/pull/1265
+### [AstrBotDevs/AstrBot] fix(dashboard): keep the marketplace fallback session open across source URLs
+- **Base Commit:** `8831d9502575f0aa6fbe5a2f77339b3e94954819`
+- **Solution PR:** https://github.com/AstrBotDevs/AstrBot/pull/10428
