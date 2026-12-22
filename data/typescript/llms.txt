@@ -1,42 +1,26 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-20.
+> Uncontaminated bugs merged after 2026-12-21.
 
-### [open-mercato/open-mercato] fix(sales): preserve later document edits when refusing stale undo (#13494)
-- **Base Commit:** `4fbb217a1af09aa20ddb73cd869df681b32e2685`
-- **Solution PR:** https://github.com/open-mercato/open-mercato/pull/13496
+### [dreamshiftdev/dreamshift] Keep the zero baseline in PowerPoint combination charts
+- **Base Commit:** `68b9eb7525960e3642cb118b8cb49abfdfd81024`
+- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/7027
 
-### [open-mercato/open-mercato] fix(sales): reserve stock again after undoing order cancellation (#8404)
-- **Base Commit:** `dbbe9ecb05684a4d7242e35e701be4c42c2bbc48`
-- **Solution PR:** https://github.com/open-mercato/open-mercato/pull/13336
+### [suenot/profitmaker] Log the state of the price list once, not every minute
+- **Base Commit:** `642dbda6a63623e5e235723e9218139c5313b672`
+- **Solution PR:** https://github.com/suenot/profitmaker/pull/337
 
-### [eecs485staff/primer-spec] Center the settings theme previews instead of space-around
-- **Base Commit:** `c456b09a36c27dd9eb17e43b769c3d33d820a039`
-- **Solution PR:** https://github.com/eecs485staff/primer-spec/pull/309
+### [morluto/rea] fix(ci): check website changes to showcase artwork
+- **Base Commit:** `195c78736a99b0353d7d375eb1baadc27ea8dd55`
+- **Solution PR:** https://github.com/morluto/rea/pull/23261
 
-### [aws/aws-cdk-cli] fix(toolkit-lib): ECS hotswap drops EFS, FSx and S3 Files volume configuration from the task definition
-- **Base Commit:** `a163dc33f820edae797dfe6974ab80154e7bc72c`
-- **Solution PR:** https://github.com/aws/aws-cdk-cli/pull/2243
+### [morluto/rea] fix(browser): name the malformed screenshot in comparison input errors
+- **Base Commit:** `b9b2f137f067ebea2a0bd5a48bd27b777f22055e`
+- **Solution PR:** https://github.com/morluto/rea/pull/23390
 
-### [aws/aws-cdk-cli] fix(cdk-assets-lib): concurrent pushes can race and fail
-- **Base Commit:** `98b1bcf13f18d898997ce5d0ca700daac5d37b09`
-- **Solution PR:** https://github.com/aws/aws-cdk-cli/pull/2245
+### [mega-yfue/eufy-sdk] fix(rtc): rotate the signalling port before failing a server over
+- **Base Commit:** `da05a1d3236fec21e2c65ba8e47f4b8f1b2d80b5`
+- **Solution PR:** https://github.com/mega-yfue/eufy-sdk/pull/837
 
-### [open-mercato/open-mercato] fix(ui): dismiss pay-link save toasts after Strict Mode replay on v0.9 (#7751)
-- **Base Commit:** `a2842d70d1d41c00c3a1011e7e9cbc7599c2f453`
-- **Solution PR:** https://github.com/open-mercato/open-mercato/pull/13329
-
-### [internxt/website] []fix/temp mail issue
-- **Base Commit:** `c291d48a2dbc0c2cbab8079f27bb9eedc033adac`
-- **Solution PR:** https://github.com/internxt/website/pull/2339
-
-### [open-mercato/open-mercato] fix(qa): skip transient queue locks during Playwright discovery on v0.10 (#8308)
-- **Base Commit:** `dbbe9ecb05684a4d7242e35e701be4c42c2bbc48`
-- **Solution PR:** https://github.com/open-mercato/open-mercato/pull/13404
-
-### [measure-sh/measure] fix(ios): drop unresolved leading frames from app hang stacks
-- **Base Commit:** `d2398b8197ece8320eb9b3510ee2127f63029c1a`
-- **Solution PR:** https://github.com/measure-sh/measure/pull/5260
-
-### [farbenbuilds/ventiws] fix(server): match ws non-GET upgrade response
-- **Base Commit:** `da101739e7bb0e759120f25feab1fc78f6c3a743`
-- **Solution PR:** https://github.com/farbenbuilds/ventiws/pull/106
+### [SigNoz/signoz] fix(metricreductionrule): reject reduction rules on span metrics
+- **Base Commit:** `b9cecd5c49b0b35f44458dbfd0ad2a5d670fa80c`
+- **Solution PR:** https://github.com/SigNoz/signoz/pull/14100

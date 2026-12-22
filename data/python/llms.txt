@@ -1,22 +1,34 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-20.
+> Uncontaminated bugs merged after 2026-12-21.
 
-### [pydantic/pydantic-ai] Queue the Pax draft as a follow-up when text is pasted while a question waits, instead of joining it
-- **Base Commit:** `4c8a1b83e5828d20385c8fcd8cca4d28605e9886`
-- **Solution PR:** https://github.com/pydantic/pydantic-ai/pull/19036
+### [XTM-One-Platform/xtm-one] fix(ctem): count the case's own loop reminder run in the stall check (#6505)
+- **Base Commit:** `c3b3c1d6d5ed0d8cc7d0d56c983a4d882c8e3e79`
+- **Solution PR:** https://github.com/XTM-One-Platform/xtm-one/pull/6508
 
-### [pytorch/tensordict] [BugFix] A tensorclass's get_at gives the rows that obj[index].field gives for a list of tensors
-- **Base Commit:** `78291a8725cb4378ffd40c671c7ca83f999fa234`
-- **Solution PR:** https://github.com/pytorch/tensordict/pull/3961
+### [neuml/txtai] fix(agent): paginate MCP tools/list responses in MCPTool.load
+- **Base Commit:** `87077c30ffafa6a672b3721c1ffd564460d518be`
+- **Solution PR:** https://github.com/neuml/txtai/pull/1984
 
-### [jan-tdy/japyscope-remote] Fix non-finite input in astronomy transforms
-- **Base Commit:** `82981daac1c56a39f31f436ebbef792ddce4293e`
-- **Solution PR:** https://github.com/jan-tdy/japyscope-remote/pull/370
+### [pytorch/tensordict] [BugFix] Option getters and mode blocks no longer raise while another thread switches the same option
+- **Base Commit:** `3dd6733d68a002a14c75482f8047511b6ba9001a`
+- **Solution PR:** https://github.com/pytorch/tensordict/pull/3977
 
-### [ansys/pymapdl] fix: create missing parent directories in download target paths
-- **Base Commit:** `1795b19bd87d4f83204968b30aa15774b3226782`
-- **Solution PR:** https://github.com/ansys/pymapdl/pull/5018
+### [DmytroPalahin/repo-kanon] 🐛 fix(rules): keep the grades of Scorecard out of the security alerts
+- **Base Commit:** `9df0bb0cf98d08a9a8a94b59461fb9eba925dff1`
+- **Solution PR:** https://github.com/DmytroPalahin/repo-kanon/pull/36
 
-### [AstrBotDevs/AstrBot] fix(dashboard): keep the marketplace fallback session open across source URLs
-- **Base Commit:** `8831d9502575f0aa6fbe5a2f77339b3e94954819`
-- **Solution PR:** https://github.com/AstrBotDevs/AstrBot/pull/10428
+### [DmytroPalahin/repo-kanon] 👷 ci: test Python 3.9 on an Intel machine of macOS
+- **Base Commit:** `d1a1747f8c2c88859b9812ddd66b49ac7e5c8979`
+- **Solution PR:** https://github.com/DmytroPalahin/repo-kanon/pull/34
+
+### [amd/gaia] fix(agents): size large-result summaries from the loaded window
+- **Base Commit:** `511c541d9c761a08514865759dc3d49e63145547`
+- **Solution PR:** https://github.com/amd/gaia/pull/11224
+
+### [Trusted-AI/adversarial-robustness-toolbox] Fix L-inf step in AutoConjugateGradient and RescalingAutoConjugateGradient
+- **Base Commit:** `f918e7335d2ac11d8d15b48c69f70086e302c269`
+- **Solution PR:** https://github.com/Trusted-AI/adversarial-robustness-toolbox/pull/2967
+
+### [realopen-ai/realopen-ai] fix: Recover from malformed tool calls
+- **Base Commit:** `a22d3cb1ce2ebd61b49a614dba4da64a01df2e28`
+- **Solution PR:** https://github.com/realopen-ai/realopen-ai/pull/170

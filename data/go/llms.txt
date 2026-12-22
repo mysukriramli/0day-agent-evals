@@ -1,38 +1,42 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-20.
+> Uncontaminated bugs merged after 2026-12-21.
 
-### [wake/purdex] fix(spa): the changes view's plus rule sits outside the agent-text block of index.css
-- **Base Commit:** `7045afcd7628ccc6bda1b34ccfb9269f231cd492`
-- **Solution PR:** https://github.com/wake/purdex/pull/4070
+### [a-h-i/autark8s] fix(ci): the docs-fences check fails when it can't read a page
+- **Base Commit:** `489dc96a10f919a46f555d9f3fecdb2dcafa86d4`
+- **Solution PR:** https://github.com/a-h-i/autark8s/pull/1001
 
-### [cubetiqlabs/runway] fix: refresh cached :latest runner image and symlink Rust tools into /usr/local/bin
-- **Base Commit:** `77549faac1319c422c47565aad8b6eac5ff6d66e`
-- **Solution PR:** https://github.com/cubetiqlabs/runway/pull/20
+### [atqamz/hand] fix(iroh): stop the client tests failing at random
+- **Base Commit:** `b9a7aa63c8272519f2e014b67514749b51e523d9`
+- **Solution PR:** https://github.com/atqamz/hand/pull/1820
 
-### [OpenMachineLabs/openmachine] fix(om): stop a reused port from failing TestJoinStatus
-- **Base Commit:** `7240a98aaf1a99841bb7a82ce49ed82762ebc431`
-- **Solution PR:** https://github.com/OpenMachineLabs/openmachine/pull/454
+### [mulesoft-anypoint/terraform-provider-anypoint] fix(apim_flexgateway): detect removed inbound tls with several upstreams
+- **Base Commit:** `6b4a2ba3fbcb3b0dc2e299e52a25435629e19a97`
+- **Solution PR:** https://github.com/mulesoft-anypoint/terraform-provider-anypoint/pull/229
 
-### [Netcracker/pgskipper-operator] fix: [CPCAP-17065] fix vulnerabilities from the 27.1 SCA scan
-- **Base Commit:** `02f68f199c4314be4f5fe5155e56eab25edb66c5`
-- **Solution PR:** https://github.com/Netcracker/pgskipper-operator/pull/952
+### [mulesoft-anypoint/terraform-provider-anypoint] fix(apim_flexgateway): no diff when deployment_gateway_version is unset
+- **Base Commit:** `6b4a2ba3fbcb3b0dc2e299e52a25435629e19a97`
+- **Solution PR:** https://github.com/mulesoft-anypoint/terraform-provider-anypoint/pull/228
 
-### [SlashNephy/kotatsu] fix: 録画設定の既定値に CM の見分け方を渡されたら、エラーにする
-- **Base Commit:** `44cf72b54e2eb8814c0989e29e4e3487677bb039`
-- **Solution PR:** https://github.com/SlashNephy/kotatsu/pull/3008
+### [ladrost/princesspink] new lib/logging and telemetry version
+- **Base Commit:** `89ff3d8a7e09e90c220d81cc1ada81d18ae9ccc9`
+- **Solution PR:** https://github.com/ladrost/princesspink/pull/269
 
-### [schreibtischhelden/openlitfass] fix(web): show prices with two decimals in the app
-- **Base Commit:** `973d89c77a8f1264663c3dfee669d9a6f38cb0c6`
-- **Solution PR:** https://github.com/schreibtischhelden/openlitfass/pull/220
+### [a-h-i/autark8s] test(cli): the auction watcher's tests take a port no connection is given
+- **Base Commit:** `21693a59053f746554e3d9e63b2b0df1c51f3725`
+- **Solution PR:** https://github.com/a-h-i/autark8s/pull/998
 
-### [OpenMachineLabs/openmachine] fix(memory): fit the startup brief in what agents' hooks show in full
-- **Base Commit:** `47f29ac1ad137484600ec8d86e9f84603757be7f`
-- **Solution PR:** https://github.com/OpenMachineLabs/openmachine/pull/453
+### [ModAVD/ModAVDManager] CI 测试不再向使用统计上报
+- **Base Commit:** `0e458c9b6d4435fb02f60e1ad55fdfa2b42d9b3e`
+- **Solution PR:** https://github.com/ModAVD/ModAVDManager/pull/586
 
-### [hyperledger-labs/fabric-smart-client] test(chaguar): wait for the restarted consenter before stopping another
-- **Base Commit:** `60f7a61ac16b0558313d8bdfe601176b4bf9316b`
-- **Solution PR:** https://github.com/hyperledger-labs/fabric-smart-client/pull/3082
+### [elastic/beats] ci: fix beats-pipeline-scheduler failing since the Python 3.13 bump
+- **Base Commit:** `e40bf816ec67ab94a108546c106e70d1fb37537a`
+- **Solution PR:** https://github.com/elastic/beats/pull/55240
 
-### [kimdre/doco-cd] fix(compose): count only service replicas and require consecutive ready samples
-- **Base Commit:** `aa3c248f7e97ecf550015b1abf4dd3ce034b18a0`
-- **Solution PR:** https://github.com/kimdre/doco-cd/pull/2360
+### [atqamz/hand] fix: give the real fetches in the skills temp folder test the shipped limits
+- **Base Commit:** `b9a7aa63c8272519f2e014b67514749b51e523d9`
+- **Solution PR:** https://github.com/atqamz/hand/pull/1819
+
+### [a-h-i/autark8s] fix(cli): hetzner host rescue and reset name the broken host file
+- **Base Commit:** `21693a59053f746554e3d9e63b2b0df1c51f3725`
+- **Solution PR:** https://github.com/a-h-i/autark8s/pull/997
