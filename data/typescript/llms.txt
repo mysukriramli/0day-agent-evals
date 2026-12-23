@@ -1,26 +1,18 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-21.
+> Uncontaminated bugs merged after 2026-12-22.
 
-### [dreamshiftdev/dreamshift] Keep the zero baseline in PowerPoint combination charts
-- **Base Commit:** `68b9eb7525960e3642cb118b8cb49abfdfd81024`
-- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/7027
+### [raphael-dubois/hublot] fix(deps): mettre à jour serde_json et quatre versions retirées
+- **Base Commit:** `052aab7ec4679bc8f26652863dfd6430e80a5a16`
+- **Solution PR:** https://github.com/raphael-dubois/hublot/pull/75
 
-### [suenot/profitmaker] Log the state of the price list once, not every minute
-- **Base Commit:** `642dbda6a63623e5e235723e9218139c5313b672`
-- **Solution PR:** https://github.com/suenot/profitmaker/pull/337
+### [StanislavKozachenko/chatbot] Store full replies after a disconnect and skip failed ones
+- **Base Commit:** `1953499a165eb19b62ed85e8302b5079f7819a04`
+- **Solution PR:** https://github.com/StanislavKozachenko/chatbot/pull/74
 
-### [morluto/rea] fix(ci): check website changes to showcase artwork
-- **Base Commit:** `195c78736a99b0353d7d375eb1baadc27ea8dd55`
-- **Solution PR:** https://github.com/morluto/rea/pull/23261
+### [open-mercato/open-mercato] fix(ui): forward submit.ariaDescribedBy in FormActionButtons
+- **Base Commit:** `d9c70ae14d2529f475b14598454ce82d5c1a4455`
+- **Solution PR:** https://github.com/open-mercato/open-mercato/pull/14044
 
-### [morluto/rea] fix(browser): name the malformed screenshot in comparison input errors
-- **Base Commit:** `b9b2f137f067ebea2a0bd5a48bd27b777f22055e`
-- **Solution PR:** https://github.com/morluto/rea/pull/23390
-
-### [mega-yfue/eufy-sdk] fix(rtc): rotate the signalling port before failing a server over
-- **Base Commit:** `da05a1d3236fec21e2c65ba8e47f4b8f1b2d80b5`
-- **Solution PR:** https://github.com/mega-yfue/eufy-sdk/pull/837
-
-### [SigNoz/signoz] fix(metricreductionrule): reject reduction rules on span metrics
-- **Base Commit:** `b9cecd5c49b0b35f44458dbfd0ad2a5d670fa80c`
-- **Solution PR:** https://github.com/SigNoz/signoz/pull/14100
+### [frodriguezmtnz/plantinum-showcase] fix(deps): override mysql2 ^3.25.0 (GHSA-f763-mv98-7rv9)
+- **Base Commit:** `3ec2d70af94ab0ae6516a12b45cb4b10a9efb43b`
+- **Solution PR:** https://github.com/frodriguezmtnz/plantinum-showcase/pull/114

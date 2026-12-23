@@ -1,42 +1,18 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-21.
+> Uncontaminated bugs merged after 2026-12-22.
 
-### [a-h-i/autark8s] fix(ci): the docs-fences check fails when it can't read a page
-- **Base Commit:** `489dc96a10f919a46f555d9f3fecdb2dcafa86d4`
-- **Solution PR:** https://github.com/a-h-i/autark8s/pull/1001
+### [thomassbooth/floe] Scroll session and theme lists that are taller than the screen
+- **Base Commit:** `56d285e9813270ad8f94640ec600b6762a38ebaf`
+- **Solution PR:** https://github.com/thomassbooth/floe/pull/58
 
-### [atqamz/hand] fix(iroh): stop the client tests failing at random
-- **Base Commit:** `b9a7aa63c8272519f2e014b67514749b51e523d9`
-- **Solution PR:** https://github.com/atqamz/hand/pull/1820
+### [thomassbooth/floe] Keep wide characters and whole words in a selection
+- **Base Commit:** `9ef558bdb4edcb529c996735488da3faf29c250a`
+- **Solution PR:** https://github.com/thomassbooth/floe/pull/57
 
-### [mulesoft-anypoint/terraform-provider-anypoint] fix(apim_flexgateway): detect removed inbound tls with several upstreams
-- **Base Commit:** `6b4a2ba3fbcb3b0dc2e299e52a25435629e19a97`
-- **Solution PR:** https://github.com/mulesoft-anypoint/terraform-provider-anypoint/pull/229
+### [thomassbooth/floe] Click only what the status bar shows
+- **Base Commit:** `9ef558bdb4edcb529c996735488da3faf29c250a`
+- **Solution PR:** https://github.com/thomassbooth/floe/pull/56
 
-### [mulesoft-anypoint/terraform-provider-anypoint] fix(apim_flexgateway): no diff when deployment_gateway_version is unset
-- **Base Commit:** `6b4a2ba3fbcb3b0dc2e299e52a25435629e19a97`
-- **Solution PR:** https://github.com/mulesoft-anypoint/terraform-provider-anypoint/pull/228
-
-### [ladrost/princesspink] new lib/logging and telemetry version
-- **Base Commit:** `89ff3d8a7e09e90c220d81cc1ada81d18ae9ccc9`
-- **Solution PR:** https://github.com/ladrost/princesspink/pull/269
-
-### [a-h-i/autark8s] test(cli): the auction watcher's tests take a port no connection is given
-- **Base Commit:** `21693a59053f746554e3d9e63b2b0df1c51f3725`
-- **Solution PR:** https://github.com/a-h-i/autark8s/pull/998
-
-### [ModAVD/ModAVDManager] CI 测试不再向使用统计上报
-- **Base Commit:** `0e458c9b6d4435fb02f60e1ad55fdfa2b42d9b3e`
-- **Solution PR:** https://github.com/ModAVD/ModAVDManager/pull/586
-
-### [elastic/beats] ci: fix beats-pipeline-scheduler failing since the Python 3.13 bump
-- **Base Commit:** `e40bf816ec67ab94a108546c106e70d1fb37537a`
-- **Solution PR:** https://github.com/elastic/beats/pull/55240
-
-### [atqamz/hand] fix: give the real fetches in the skills temp folder test the shipped limits
-- **Base Commit:** `b9a7aa63c8272519f2e014b67514749b51e523d9`
-- **Solution PR:** https://github.com/atqamz/hand/pull/1819
-
-### [a-h-i/autark8s] fix(cli): hetzner host rescue and reset name the broken host file
-- **Base Commit:** `21693a59053f746554e3d9e63b2b0df1c51f3725`
-- **Solution PR:** https://github.com/a-h-i/autark8s/pull/997
+### [thomassbooth/floe] Paste into the prompt that is open, not the window behind it
+- **Base Commit:** `9ef558bdb4edcb529c996735488da3faf29c250a`
+- **Solution PR:** https://github.com/thomassbooth/floe/pull/55

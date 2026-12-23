@@ -1,34 +1,22 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-21.
+> Uncontaminated bugs merged after 2026-12-22.
 
-### [XTM-One-Platform/xtm-one] fix(ctem): count the case's own loop reminder run in the stall check (#6505)
-- **Base Commit:** `c3b3c1d6d5ed0d8cc7d0d56c983a4d882c8e3e79`
-- **Solution PR:** https://github.com/XTM-One-Platform/xtm-one/pull/6508
+### [OICWS/Coscribe] [tools] Preserve Word section orientation when changing paper size
+- **Base Commit:** `d5bbe76071f86c32a3b2f0bd0a73fdca30f47f49`
+- **Solution PR:** https://github.com/OICWS/Coscribe/pull/1908
 
-### [neuml/txtai] fix(agent): paginate MCP tools/list responses in MCPTool.load
-- **Base Commit:** `87077c30ffafa6a672b3721c1ffd564460d518be`
-- **Solution PR:** https://github.com/neuml/txtai/pull/1984
+### [OICWS/Coscribe] [tools] Preserve identifier digits when adding an Excel chart
+- **Base Commit:** `d5bbe76071f86c32a3b2f0bd0a73fdca30f47f49`
+- **Solution PR:** https://github.com/OICWS/Coscribe/pull/1907
 
-### [pytorch/tensordict] [BugFix] Option getters and mode blocks no longer raise while another thread switches the same option
-- **Base Commit:** `3dd6733d68a002a14c75482f8047511b6ba9001a`
-- **Solution PR:** https://github.com/pytorch/tensordict/pull/3977
+### [OICWS/Coscribe] [frontend] Preserve delivered file path identity in task outputs
+- **Base Commit:** `d5bbe76071f86c32a3b2f0bd0a73fdca30f47f49`
+- **Solution PR:** https://github.com/OICWS/Coscribe/pull/1906
 
-### [DmytroPalahin/repo-kanon] 🐛 fix(rules): keep the grades of Scorecard out of the security alerts
-- **Base Commit:** `9df0bb0cf98d08a9a8a94b59461fb9eba925dff1`
-- **Solution PR:** https://github.com/DmytroPalahin/repo-kanon/pull/36
+### [itsjustFred/trading-platform] fix(data): load a stored but incomplete Dukascopy day again
+- **Base Commit:** `d08f0e61c5c3e51623c2158b6774d6577c564184`
+- **Solution PR:** https://github.com/itsjustFred/trading-platform/pull/846
 
-### [DmytroPalahin/repo-kanon] 👷 ci: test Python 3.9 on an Intel machine of macOS
-- **Base Commit:** `d1a1747f8c2c88859b9812ddd66b49ac7e5c8979`
-- **Solution PR:** https://github.com/DmytroPalahin/repo-kanon/pull/34
-
-### [amd/gaia] fix(agents): size large-result summaries from the loaded window
-- **Base Commit:** `511c541d9c761a08514865759dc3d49e63145547`
-- **Solution PR:** https://github.com/amd/gaia/pull/11224
-
-### [Trusted-AI/adversarial-robustness-toolbox] Fix L-inf step in AutoConjugateGradient and RescalingAutoConjugateGradient
-- **Base Commit:** `f918e7335d2ac11d8d15b48c69f70086e302c269`
-- **Solution PR:** https://github.com/Trusted-AI/adversarial-robustness-toolbox/pull/2967
-
-### [realopen-ai/realopen-ai] fix: Recover from malformed tool calls
-- **Base Commit:** `a22d3cb1ce2ebd61b49a614dba4da64a01df2e28`
-- **Solution PR:** https://github.com/realopen-ai/realopen-ai/pull/170
+### [Dennis-Otto/repo-blueprint] fix(release): the row that says why the checks wait stands on the last commit
+- **Base Commit:** `4ebd3b0fafdfbcc0b71c853a2d1f1c0c846168ea`
+- **Solution PR:** https://github.com/Dennis-Otto/repo-blueprint/pull/1479
