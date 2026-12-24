@@ -1,18 +1,22 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-22.
+> Uncontaminated bugs merged after 2026-12-23.
 
-### [thomassbooth/floe] Scroll session and theme lists that are taller than the screen
-- **Base Commit:** `56d285e9813270ad8f94640ec600b6762a38ebaf`
-- **Solution PR:** https://github.com/thomassbooth/floe/pull/58
+### [Netcracker/qubership-consul] fix: increase progressDeadlineSeconds and restore timeout
+- **Base Commit:** `1914f1681ff1daf6efa47cdf0e8df627a1870a10`
+- **Solution PR:** https://github.com/Netcracker/qubership-consul/pull/354
 
-### [thomassbooth/floe] Keep wide characters and whole words in a selection
-- **Base Commit:** `9ef558bdb4edcb529c996735488da3faf29c250a`
-- **Solution PR:** https://github.com/thomassbooth/floe/pull/57
+### [JRpersonal/streborn] fix(announcements): Bluetooth music goes on by itself after a spoken announcement
+- **Base Commit:** `b15c0a0c098574b4c902c6454329fb1f7e2edff9`
+- **Solution PR:** https://github.com/JRpersonal/streborn/pull/2762
 
-### [thomassbooth/floe] Click only what the status bar shows
-- **Base Commit:** `9ef558bdb4edcb529c996735488da3faf29c250a`
-- **Solution PR:** https://github.com/thomassbooth/floe/pull/56
+### [amphoralabs/amphora] Sign the released images in the format Amphora's image check reads
+- **Base Commit:** `3045d6894d0313d4ea997efcde569590b6433b8f`
+- **Solution PR:** https://github.com/amphoralabs/amphora/pull/197
 
-### [thomassbooth/floe] Paste into the prompt that is open, not the window behind it
-- **Base Commit:** `9ef558bdb4edcb529c996735488da3faf29c250a`
-- **Solution PR:** https://github.com/thomassbooth/floe/pull/55
+### [k0sproject/k0s] [Backport release-1.37] Reject file modes when not creating files
+- **Base Commit:** `ac3f7ac81e46d4850fa0a868e06a80b8984303ea`
+- **Solution PR:** https://github.com/k0sproject/k0s/pull/9198
+
+### [k0sproject/k0s] [Backport release-1.37] Kubelet: Ignore useless interfaces for --node-ip
+- **Base Commit:** `d18f64810a8d2498ec539e753f1a9a7772d734ce`
+- **Solution PR:** https://github.com/k0sproject/k0s/pull/9170

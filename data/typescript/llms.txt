@@ -1,18 +1,30 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-22.
+> Uncontaminated bugs merged after 2026-12-23.
 
-### [raphael-dubois/hublot] fix(deps): mettre à jour serde_json et quatre versions retirées
-- **Base Commit:** `052aab7ec4679bc8f26652863dfd6430e80a5a16`
-- **Solution PR:** https://github.com/raphael-dubois/hublot/pull/75
+### [Borewit/music-metadata] fix(musepack): read the sample rate of SV7 from the right bits
+- **Base Commit:** `6936618788fe20258049ee1ab4c625e2e1c5fc80`
+- **Solution PR:** https://github.com/Borewit/music-metadata/pull/3156
 
-### [StanislavKozachenko/chatbot] Store full replies after a disconnect and skip failed ones
-- **Base Commit:** `1953499a165eb19b62ed85e8302b5079f7819a04`
-- **Solution PR:** https://github.com/StanislavKozachenko/chatbot/pull/74
+### [outline/outline] fix: Collection notification task fails for members of multiple groups
+- **Base Commit:** `e70ac4813500d9fca2f2dabc024d57f745d7f547`
+- **Solution PR:** https://github.com/outline/outline/pull/15166
 
-### [open-mercato/open-mercato] fix(ui): forward submit.ariaDescribedBy in FormActionButtons
-- **Base Commit:** `d9c70ae14d2529f475b14598454ce82d5c1a4455`
-- **Solution PR:** https://github.com/open-mercato/open-mercato/pull/14044
+### [wshno/wshno] fix(e2e): bump koa to 3.3.1 for GHSA-hmmp-q352-cg4j
+- **Base Commit:** `826e18e44bcf63a2a1bf3cb2fdf3004c41e0850b`
+- **Solution PR:** https://github.com/wshno/wshno/pull/115
 
-### [frodriguezmtnz/plantinum-showcase] fix(deps): override mysql2 ^3.25.0 (GHSA-f763-mv98-7rv9)
-- **Base Commit:** `3ec2d70af94ab0ae6516a12b45cb4b10a9efb43b`
-- **Solution PR:** https://github.com/frodriguezmtnz/plantinum-showcase/pull/114
+### [wshno/romslig] fix(e2e): bump koa to 3.3.1 for GHSA-hmmp-q352-cg4j
+- **Base Commit:** `609d4d0327d59fd3c623472ef84dc8d64c84e8af`
+- **Solution PR:** https://github.com/wshno/romslig/pull/136
+
+### [cat1454/UD_NEXUS] [T-537] Bỏ khóa cả cuộc thi khi Giám khảo chỉ xem bài
+- **Base Commit:** `6a142f98854f784d97e6e582eaabc6b85c255f28`
+- **Solution PR:** https://github.com/cat1454/UD_NEXUS/pull/539
+
+### [harrisiirak/cron-parser] fix: keep wildcard days in sync with month overrides
+- **Base Commit:** `9042cfcc11f2da1e6f5e2c0db5ed899a217d539b`
+- **Solution PR:** https://github.com/harrisiirak/cron-parser/pull/506
+
+### [harrisiirak/cron-parser] feat(parser): support the @midnight predefined expression
+- **Base Commit:** `9042cfcc11f2da1e6f5e2c0db5ed899a217d539b`
+- **Solution PR:** https://github.com/harrisiirak/cron-parser/pull/509
