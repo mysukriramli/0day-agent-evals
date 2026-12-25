@@ -1,54 +1,10 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-23.
+> Uncontaminated bugs merged after 2026-12-24.
 
-### [mchittineni/bengaluru-traffic] fix(analysis): report missing downstream coverage
-- **Base Commit:** `2ed79c988c17a04d65ffb5c96fead9433f5e27e9`
-- **Solution PR:** https://github.com/mchittineni/bengaluru-traffic/pull/31
+### [Ajimaru/OctoPrint-TempETA] fix: bind the settings page once instead of on every tooltip
+- **Base Commit:** `f4771ec173233b5914fb2108297e767dc5601e88`
+- **Solution PR:** https://github.com/Ajimaru/OctoPrint-TempETA/pull/158
 
-### [timlaing/ha_tuya_ble] fix: use classic login for EL605A knob lock
-- **Base Commit:** `3bae3f326c4b30f1793085500cded4a537374e3d`
-- **Solution PR:** https://github.com/timlaing/ha_tuya_ble/pull/363
-
-### [mmiura-2351/mc-server-dashboard-v2] Create the server with the version step 1 showed
-- **Base Commit:** `6bc3f5ddba2ef28216e07758cb057c07e41c1ab8`
-- **Solution PR:** https://github.com/mmiura-2351/mc-server-dashboard-v2/pull/5505
-
-### [mchittineni/bengaluru-traffic] fix(collector): preserve existing traffic CSV samples
-- **Base Commit:** `f4de5e75756b20ab216b31e3ca5a6f13115dd4cc`
-- **Solution PR:** https://github.com/mchittineni/bengaluru-traffic/pull/33
-
-### [EvoScientist/EvoScientist] fix(channels): keep parentheses in markdown link URLs
-- **Base Commit:** `8099735e2548d7e5765c6b152251c158ce380139`
-- **Solution PR:** https://github.com/EvoScientist/EvoScientist/pull/1023
-
-### [mchittineni/cloud-platform-skills] Release Bash directory locks on exit
-- **Base Commit:** `6f91d3bb4911af6bc93c5892175ef1eafe4d2680`
-- **Solution PR:** https://github.com/mchittineni/cloud-platform-skills/pull/70
-
-### [timlaing/ha_tuya_ble] fix: withhold uuid and device_id from credentials repr
-- **Base Commit:** `ad994cfc991a7c35cc058d3c9b40fe3a6b5bda3e`
-- **Solution PR:** https://github.com/timlaing/ha_tuya_ble/pull/364
-
-### [mchittineni/cloud-platform-skills] fix: finish cleanup in the shutdown examples
-- **Base Commit:** `2c2bd7d56041a0696370ac365b8c3792819f9b5e`
-- **Solution PR:** https://github.com/mchittineni/cloud-platform-skills/pull/68
-
-### [mchittineni/cloud-platform-skills] fix: report unknown version cycles in freshness checks
-- **Base Commit:** `111323ab9139be2ca853d59ebe9e71d2c3a47c1f`
-- **Solution PR:** https://github.com/mchittineni/cloud-platform-skills/pull/66
-
-### [mchittineni/cloud-platform-skills] fix: preserve freshness workflow exit statuses
-- **Base Commit:** `87f75ca24dfaab01c2e85c57c3e9e807eece4c97`
-- **Solution PR:** https://github.com/mchittineni/cloud-platform-skills/pull/65
-
-### [mchittineni/bengaluru-traffic] fix(forecast): align delayed samples with the collection grid
-- **Base Commit:** `ff2b71cfa6247969e5dc9f82b87180d0553cffd9`
-- **Solution PR:** https://github.com/mchittineni/bengaluru-traffic/pull/34
-
-### [mchittineni/ultimate-ai-engineering-guide] ci: skip the success comment on fork pull requests
-- **Base Commit:** `b6fc1be5e56d918a08be0e67d50b712e12ebdf98`
-- **Solution PR:** https://github.com/mchittineni/ultimate-ai-engineering-guide/pull/38
-
-### [mchittineni/ultimate-devops-guide] ci: skip the success comment on fork pull requests
-- **Base Commit:** `c6ea25c7979bda3e68ca15e44a3b80ab0b678a0a`
-- **Solution PR:** https://github.com/mchittineni/ultimate-devops-guide/pull/58
+### [PulseStats/PulseStats] fix(css_zombie, css_ze): name an unidentified zombie in the chain infection message
+- **Base Commit:** `75f3f18b0ecf2742c490ee6cf6bf5ee66c433808`
+- **Solution PR:** https://github.com/PulseStats/PulseStats/pull/850

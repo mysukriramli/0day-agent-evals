@@ -1,22 +1,34 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-23.
+> Uncontaminated bugs merged after 2026-12-24.
 
-### [Netcracker/qubership-consul] fix: increase progressDeadlineSeconds and restore timeout
-- **Base Commit:** `1914f1681ff1daf6efa47cdf0e8df627a1870a10`
-- **Solution PR:** https://github.com/Netcracker/qubership-consul/pull/354
+### [autobrr/blabbrr] fix(desktop): keep list highlights under the pointer
+- **Base Commit:** `bf180190308150096b694f9d0fda3e431ee78ce9`
+- **Solution PR:** https://github.com/autobrr/blabbrr/pull/336
 
-### [JRpersonal/streborn] fix(announcements): Bluetooth music goes on by itself after a spoken announcement
-- **Base Commit:** `b15c0a0c098574b4c902c6454329fb1f7e2edff9`
-- **Solution PR:** https://github.com/JRpersonal/streborn/pull/2762
+### [alrayyes/form-handler] ci: run mechanics on every pull request
+- **Base Commit:** `137277d5f180bc223ed692c3fe76428c9b9fc6e5`
+- **Solution PR:** https://github.com/alrayyes/form-handler/pull/308
 
-### [amphoralabs/amphora] Sign the released images in the format Amphora's image check reads
-- **Base Commit:** `3045d6894d0313d4ea997efcde569590b6433b8f`
-- **Solution PR:** https://github.com/amphoralabs/amphora/pull/197
+### [caas-team/GoKubeDownscaler] fix: only downscale Services of type LoadBalancer
+- **Base Commit:** `3bcb422621af59914d5eb90155af3491bdcd3dfc`
+- **Solution PR:** https://github.com/caas-team/GoKubeDownscaler/pull/684
 
-### [k0sproject/k0s] [Backport release-1.37] Reject file modes when not creating files
-- **Base Commit:** `ac3f7ac81e46d4850fa0a868e06a80b8984303ea`
-- **Solution PR:** https://github.com/k0sproject/k0s/pull/9198
+### [MinhTuLeHoang/minhthetus-cli] Release v1.17.1 - Skip duplicate Homebrew upgrade prompt
+- **Base Commit:** `33ba0e017fc143d7c9e65a382027b5c7f3f4fa41`
+- **Solution PR:** https://github.com/MinhTuLeHoang/minhthetus-cli/pull/84
 
-### [k0sproject/k0s] [Backport release-1.37] Kubelet: Ignore useless interfaces for --node-ip
-- **Base Commit:** `d18f64810a8d2498ec539e753f1a9a7772d734ce`
-- **Solution PR:** https://github.com/k0sproject/k0s/pull/9170
+### [alrayyes/form-handler] ci: pin goreleaser and ltex in one place each
+- **Base Commit:** `502f85ffe8f8edfe66222f4c1c8d5d0f3ecbee77`
+- **Solution PR:** https://github.com/alrayyes/form-handler/pull/306
+
+### [nattokin/go-backlog] fix!: return an error for a base URL with a query or a fragment
+- **Base Commit:** `b8c194f217b731583e6edfe27be6dae22f5381a0`
+- **Solution PR:** https://github.com/nattokin/go-backlog/pull/1152
+
+### [Netcracker/qubership-open-telemetry-collector] fix(ci): query Jaeger v3 for integration traces
+- **Base Commit:** `8cf0ab26ada8cbfcd2d0d39cc53fc5afab142e64`
+- **Solution PR:** https://github.com/Netcracker/qubership-open-telemetry-collector/pull/255
+
+### [Netcracker/qubership-logging-operator] fix(deps): update github.com/netcracker/qubership-logging-operator/api digest to 6841061
+- **Base Commit:** `6841061a096ba741bfd0a51098005f85f1f889db`
+- **Solution PR:** https://github.com/Netcracker/qubership-logging-operator/pull/929
