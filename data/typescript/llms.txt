@@ -1,18 +1,38 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-24.
+> Uncontaminated bugs merged after 2026-12-25.
 
-### [nikzlabs/shipit] Fix chat crash on a Codex tool call with null arguments
-- **Base Commit:** `e7a30f52e4e6b8af306e8fbd8df2e471d87f1629`
-- **Solution PR:** https://github.com/nikzlabs/shipit/pull/3531
+### [farming-labs/farm.js] fix(doctor): stop reporting installed Farm.js packages as missing
+- **Base Commit:** `932943c5c98d0eb68056648b19b71d93585515d4`
+- **Solution PR:** https://github.com/farming-labs/farm.js/pull/4026
 
-### [morluto/rea] fix(mega-drive): bound checksum window by declared ROM range
-- **Base Commit:** `3caaac8f3e0cbf86002dde5bc692bd125292910c`
-- **Solution PR:** https://github.com/morluto/rea/pull/24337
+### [dreamshiftdev/dreamshift] fix(server): hold due jobs while a scheduled repair starts (#8075)
+- **Base Commit:** `0efc017a82ce5bb5ab3c24dbd0dc0cadbd87136d`
+- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/8076
 
-### [wisecom-oy/atlas] fix(sharepoint): roll back file tracking when a library fails partway
-- **Base Commit:** `697705f24ff486e4d367974d398706c018a9efed`
-- **Solution PR:** https://github.com/wisecom-oy/atlas/pull/1174
+### [pulsatrixtechnologies/sagax] Windows: end the lease contention test file and fix the Linux applications folder path
+- **Base Commit:** `eb28082a08a81f8a7918bd444a598021b874e1e8`
+- **Solution PR:** https://github.com/pulsatrixtechnologies/sagax/pull/10870
 
-### [morluto/rea] fix(native-toolchain): reject short reads before classifying compiler markers
-- **Base Commit:** `2bef4344be58789c3f69968dc541e25ceb476076`
-- **Solution PR:** https://github.com/morluto/rea/pull/24368
+### [Monolith3D/BuildThrough] fix(joins): a build sees a belt change on the first page it has of the step
+- **Base Commit:** `928633c60ad1b58f31d4724df1abc56cc066979b`
+- **Solution PR:** https://github.com/Monolith3D/BuildThrough/pull/321
+
+### [yusuke0610/devforge] fix(deps): nixpkgs を更新し、本番イメージの brotli の脆弱性を解消する
+- **Base Commit:** `2df866187884ebaef5605a9713c691045508d2b5`
+- **Solution PR:** https://github.com/yusuke0610/devforge/pull/752
+
+### [iiloni/foundation] fix(scripts): never lose a run's memory limit without a word (FND-27)
+- **Base Commit:** `7235c062d5387b4fb196536a02fa52daf0813972`
+- **Solution PR:** https://github.com/iiloni/foundation/pull/25
+
+### [dreamshiftdev/dreamshift] Own agent loop: keep unread prompts queued when stopped during setup
+- **Base Commit:** `78439f652816ca38e1ce4888b36b64a14a85e5a9`
+- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/8074
+
+### [DOS/Rate] fix(extension): allowlist eligibility codes for 403 submit errors
+- **Base Commit:** `fe568210a9ae9f1042141b37ab12192801b86f66`
+- **Solution PR:** https://github.com/DOS/Rate/pull/5105
+
+### [morluto/rea] fix(cli): select partial control evidence only from analysis failures
+- **Base Commit:** `e90e2e82789da921c73e8bd9e83008950e7fc733`
+- **Solution PR:** https://github.com/morluto/rea/pull/25130

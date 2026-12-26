@@ -1,34 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-24.
+> Uncontaminated bugs merged after 2026-12-25.
 
-### [autobrr/blabbrr] fix(desktop): keep list highlights under the pointer
-- **Base Commit:** `bf180190308150096b694f9d0fda3e431ee78ce9`
-- **Solution PR:** https://github.com/autobrr/blabbrr/pull/336
+### [autobrr/blabbrr] test(simnet): hang up on clients accepted during shutdown
+- **Base Commit:** `938e1969cde52da606a9b8cd8bfe34685a49feae`
+- **Solution PR:** https://github.com/autobrr/blabbrr/pull/415
 
-### [alrayyes/form-handler] ci: run mechanics on every pull request
-- **Base Commit:** `137277d5f180bc223ed692c3fe76428c9b9fc6e5`
-- **Solution PR:** https://github.com/alrayyes/form-handler/pull/308
+### [kubermatic-labs/sonic-operator] fix(kubectl-sonic): report a timed-out wait as a timeout
+- **Base Commit:** `0afff736fd94f0147702d232f9dcd2797e664488`
+- **Solution PR:** https://github.com/kubermatic-labs/sonic-operator/pull/271
 
-### [caas-team/GoKubeDownscaler] fix: only downscale Services of type LoadBalancer
-- **Base Commit:** `3bcb422621af59914d5eb90155af3491bdcd3dfc`
-- **Solution PR:** https://github.com/caas-team/GoKubeDownscaler/pull/684
+### [workngn/workngn] Try again when a Mac doesn't eject a test's disk at once
+- **Base Commit:** `57b6e5a36a96c7e621f59b64487dfa5bcb3ece4c`
+- **Solution PR:** https://github.com/workngn/workngn/pull/615
 
-### [MinhTuLeHoang/minhthetus-cli] Release v1.17.1 - Skip duplicate Homebrew upgrade prompt
-- **Base Commit:** `33ba0e017fc143d7c9e65a382027b5c7f3f4fa41`
-- **Solution PR:** https://github.com/MinhTuLeHoang/minhthetus-cli/pull/84
+### [kkohtaka/kubernetesimal] Remove the endpoint with a merge patch in the CP-055 test
+- **Base Commit:** `1526e6c1ce898c766d3fe6702ce62c337a11eef7`
+- **Solution PR:** https://github.com/kkohtaka/kubernetesimal/pull/590
 
-### [alrayyes/form-handler] ci: pin goreleaser and ltex in one place each
-- **Base Commit:** `502f85ffe8f8edfe66222f4c1c8d5d0f3ecbee77`
-- **Solution PR:** https://github.com/alrayyes/form-handler/pull/306
+### [apache/skywalking-banyandb] refactor(encoding): remove unused XOR encoder and decoder
+- **Base Commit:** `8d2f47a01e09aaa1c3f3ca7c8b7fc54cfcea7d73`
+- **Solution PR:** https://github.com/apache/skywalking-banyandb/pull/1590
 
-### [nattokin/go-backlog] fix!: return an error for a base URL with a query or a fragment
-- **Base Commit:** `b8c194f217b731583e6edfe27be6dae22f5381a0`
-- **Solution PR:** https://github.com/nattokin/go-backlog/pull/1152
+### [lufox-digital/ofelia] fix(config): reject addresses that the mailer cannot parse
+- **Base Commit:** `9d1edc86330e5bf99093fedce9b55f7f553315b7`
+- **Solution PR:** https://github.com/lufox-digital/ofelia/pull/1084
 
-### [Netcracker/qubership-open-telemetry-collector] fix(ci): query Jaeger v3 for integration traces
-- **Base Commit:** `8cf0ab26ada8cbfcd2d0d39cc53fc5afab142e64`
-- **Solution PR:** https://github.com/Netcracker/qubership-open-telemetry-collector/pull/255
-
-### [Netcracker/qubership-logging-operator] fix(deps): update github.com/netcracker/qubership-logging-operator/api digest to 6841061
-- **Base Commit:** `6841061a096ba741bfd0a51098005f85f1f889db`
-- **Solution PR:** https://github.com/Netcracker/qubership-logging-operator/pull/929
+### [Netcracker/qubership-logging-operator] fix(deps): update github.com/netcracker/qubership-logging-operator/api digest to 3e946a0
+- **Base Commit:** `3e946a0558efcbc1967db5df6af9a5953a2b5ebc`
+- **Solution PR:** https://github.com/Netcracker/qubership-logging-operator/pull/934

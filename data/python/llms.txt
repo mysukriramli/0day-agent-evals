@@ -1,10 +1,30 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-24.
+> Uncontaminated bugs merged after 2026-12-25.
 
-### [Ajimaru/OctoPrint-TempETA] fix: bind the settings page once instead of on every tooltip
-- **Base Commit:** `f4771ec173233b5914fb2108297e767dc5601e88`
-- **Solution PR:** https://github.com/Ajimaru/OctoPrint-TempETA/pull/158
+### [moos-labs/Sherbo-Gsi-attempt] fix(#394): silence verdict fixture deterministic margin
+- **Base Commit:** `ca80080b5f7ee8e1ee3aac547167683d4ff3fc14`
+- **Solution PR:** https://github.com/moos-labs/Sherbo-Gsi-attempt/pull/395
 
-### [PulseStats/PulseStats] fix(css_zombie, css_ze): name an unidentified zombie in the chain infection message
-- **Base Commit:** `75f3f18b0ecf2742c490ee6cf6bf5ee66c433808`
-- **Solution PR:** https://github.com/PulseStats/PulseStats/pull/850
+### [nazarli-shabnam/clevis] fix(api): keep manual test and resend sends out of auto-pause state
+- **Base Commit:** `ef111541386c4de9564adf8cb48a62f77c392038`
+- **Solution PR:** https://github.com/nazarli-shabnam/clevis/pull/2435
+
+### [pytorch/tensordict] [BugFix] A compiled shift of a lazy stack's rows is right if a row lacks an entry
+- **Base Commit:** `02af3c55b84eeaed3b9f870f727f213b29ac81ab`
+- **Solution PR:** https://github.com/pytorch/tensordict/pull/4216
+
+### [mjs/imapclient] Fix FETCH parsing when a keyword contains an unclosed [
+- **Base Commit:** `8ef261b7565f5bd09011658b154737bc504f9e6d`
+- **Solution PR:** https://github.com/mjs/imapclient/pull/686
+
+### [nazarli-shabnam/clevis] fix(ui): the waiver revoke dialog says the check counts again only from the next scan
+- **Base Commit:** `b3c6874a07ddf8428df45ddca2ce3343847ab2ba`
+- **Solution PR:** https://github.com/nazarli-shabnam/clevis/pull/2428
+
+### [mozman/ezdxf] Fix GeoProxy crash for features without a geometry
+- **Base Commit:** `bbec1426c528dcdd3616d134b70f292603727172`
+- **Solution PR:** https://github.com/mozman/ezdxf/pull/1587
+
+### [nazarli-shabnam/clevis] fix(api): don't send invitation reminders to people who are already members
+- **Base Commit:** `a401c332327be89739d70a3fac171d46cf7da137`
+- **Solution PR:** https://github.com/nazarli-shabnam/clevis/pull/2332
