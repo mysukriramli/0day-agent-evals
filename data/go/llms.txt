@@ -1,30 +1,22 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-25.
+> Uncontaminated bugs merged after 2026-12-26.
 
-### [autobrr/blabbrr] test(simnet): hang up on clients accepted during shutdown
-- **Base Commit:** `938e1969cde52da606a9b8cd8bfe34685a49feae`
-- **Solution PR:** https://github.com/autobrr/blabbrr/pull/415
+### [Tnsor-Labs/brokoli] fix: mask secrets in the server log, the traces and the item records
+- **Base Commit:** `d4090d425abd0338f4fc8db0d62ed361df99c1b6`
+- **Solution PR:** https://github.com/Tnsor-Labs/brokoli/pull/1323
 
-### [kubermatic-labs/sonic-operator] fix(kubectl-sonic): report a timed-out wait as a timeout
-- **Base Commit:** `0afff736fd94f0147702d232f9dcd2797e664488`
-- **Solution PR:** https://github.com/kubermatic-labs/sonic-operator/pull/271
+### [lantervale/ember] test(ui): the fetchpriority pictures stay below Chrome's view
+- **Base Commit:** `ddab4013667d4893b7a188a4b21b9520ca103399`
+- **Solution PR:** https://github.com/lantervale/ember/pull/1626
 
-### [workngn/workngn] Try again when a Mac doesn't eject a test's disk at once
-- **Base Commit:** `57b6e5a36a96c7e621f59b64487dfa5bcb3ece4c`
-- **Solution PR:** https://github.com/workngn/workngn/pull/615
+### [workngn/workngn] Let a screen reader say that an assignee is an agent, on the board, in lists and in search
+- **Base Commit:** `4d7606c8a6d5a7a6b099990a8bd585ee21ee1beb`
+- **Solution PR:** https://github.com/workngn/workngn/pull/1288
 
-### [kkohtaka/kubernetesimal] Remove the endpoint with a merge patch in the CP-055 test
-- **Base Commit:** `1526e6c1ce898c766d3fe6702ce62c337a11eef7`
-- **Solution PR:** https://github.com/kkohtaka/kubernetesimal/pull/590
+### [nwverse/persona] test: fix three small test failures from the full CI run on main
+- **Base Commit:** `457e6f41bfd4d75fd587ea3e178f74c8bfb7482b`
+- **Solution PR:** https://github.com/nwverse/persona/pull/44658
 
-### [apache/skywalking-banyandb] refactor(encoding): remove unused XOR encoder and decoder
-- **Base Commit:** `8d2f47a01e09aaa1c3f3ca7c8b7fc54cfcea7d73`
-- **Solution PR:** https://github.com/apache/skywalking-banyandb/pull/1590
-
-### [lufox-digital/ofelia] fix(config): reject addresses that the mailer cannot parse
-- **Base Commit:** `9d1edc86330e5bf99093fedce9b55f7f553315b7`
-- **Solution PR:** https://github.com/lufox-digital/ofelia/pull/1084
-
-### [Netcracker/qubership-logging-operator] fix(deps): update github.com/netcracker/qubership-logging-operator/api digest to 3e946a0
-- **Base Commit:** `3e946a0558efcbc1967db5df6af9a5953a2b5ebc`
-- **Solution PR:** https://github.com/Netcracker/qubership-logging-operator/pull/934
+### [nwverse/persona] fix(web): let the layout client load without subscribing to the store
+- **Base Commit:** `d0865a8346de88ed0720fa6f07277233470187c0`
+- **Solution PR:** https://github.com/nwverse/persona/pull/44653
