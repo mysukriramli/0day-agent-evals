@@ -1,10 +1,38 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-26.
+> Uncontaminated bugs merged after 2026-12-27.
 
-### [markup-carve/carve-js] Keep the output file when a run is refused
-- **Base Commit:** `2e98da35dde7c214b4aa927ad996061630502bba`
-- **Solution PR:** https://github.com/markup-carve/carve-js/pull/6990
+### [yamcodes/arkenv] Correct the Next.js and Docker guide
+- **Base Commit:** `ddea4b698d7185977a3047d6baba98e24bdd9d7a`
+- **Solution PR:** https://github.com/yamcodes/arkenv/pull/2323
 
-### [tyldra/markyn] fix(windows): open in the colors of the theme
-- **Base Commit:** `530b31eb8e37bf0fd852f375914cbb15e69154ca`
-- **Solution PR:** https://github.com/tyldra/markyn/pull/30
+### [efrizalde/koko] [mobile] fix(snooze-wake): never remind again for a stale older wake
+- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2250
+
+### [efrizalde/koko] [mobile] fix(spoken-status): keep each thread's pending step apart
+- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2249
+
+### [efrizalde/koko] [client] fix(skill-source): read a prototype-named scope as unknown
+- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2248
+
+### [efrizalde/koko] [daemon] fix(link-state): only call an open pull a draft
+- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2247
+
+### [efrizalde/koko] [client] fix(terminal-text): strip string escapes whole, payload and all
+- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2246
+
+### [efrizalde/koko] [daemon] fix(restricted-model): never adopt a quoted model named for something else
+- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2245
+
+### [efrizalde/koko] [mobile] fix(camera-recording): never record or attach on a nonsensical size
+- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2244
+
+### [efrizalde/koko] [mobile] fix(image-zoom): treat a nonsensical size as unknown
+- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2243

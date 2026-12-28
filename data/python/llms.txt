@@ -1,14 +1,18 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-26.
+> Uncontaminated bugs merged after 2026-12-27.
 
-### [roboflow/supervision] fix: make `target_video_path` optional in traffic analysis examples
-- **Base Commit:** `30d269b3a7ff8840b8eeb15ebad17bc033452afa`
-- **Solution PR:** https://github.com/roboflow/supervision/pull/3435
+### [MyoHub/myosuite] Record Stable-Baselines3 policies in checkpoint manifests
+- **Base Commit:** `2c1bf676bd5274e21551a2c691be37ab92a35ec6`
+- **Solution PR:** https://github.com/MyoHub/myosuite/pull/1152
 
-### [roboflow/supervision] fix(geometry): prevent unsigned integer wraparound in `Rect.pad`
-- **Base Commit:** `e0d1775dc6b97d07bbd740e1dd8fe21eb27147a2`
-- **Solution PR:** https://github.com/roboflow/supervision/pull/3440
+### [FalkorDB/GraphRAG-SDK] fix(ingestion): keep record chunk ids distinct when a key contains ::
+- **Base Commit:** `5e6d1f7e211b0a7a4a68f9d106de11ec4484dd3c`
+- **Solution PR:** https://github.com/FalkorDB/GraphRAG-SDK/pull/485
 
-### [xorbitsai/inference] fix(router): recover a broken tokenization pool after caller cancellation
-- **Base Commit:** `2c59d8dfd2645e28d52e4e28c3b859d79cfd414d`
-- **Solution PR:** https://github.com/xorbitsai/inference/pull/6878
+### [ansys/pymapdl] fix: support local paths with spaces in file, lgwrite and mpread
+- **Base Commit:** `1795b19bd87d4f83204968b30aa15774b3226782`
+- **Solution PR:** https://github.com/ansys/pymapdl/pull/5019
+
+### [sgl-project/sglang-omni] [Fix][SGLive] Check the newline and save shortcuts in the Windows dictation report
+- **Base Commit:** `0a342eccd3c1bb317f33ae9ae69a8d686fd1c29d`
+- **Solution PR:** https://github.com/sgl-project/sglang-omni/pull/6716

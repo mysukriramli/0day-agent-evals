@@ -1,22 +1,54 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-26.
+> Uncontaminated bugs merged after 2026-12-27.
 
-### [Tnsor-Labs/brokoli] fix: mask secrets in the server log, the traces and the item records
-- **Base Commit:** `d4090d425abd0338f4fc8db0d62ed361df99c1b6`
-- **Solution PR:** https://github.com/Tnsor-Labs/brokoli/pull/1323
+### [alrayyes/hush-hush] ci: run the race detector without coverage
+- **Base Commit:** `f8a398b4c0b36bbdd3cc24ad6cf53d003a0cb9c8`
+- **Solution PR:** https://github.com/alrayyes/hush-hush/pull/1482
 
-### [lantervale/ember] test(ui): the fetchpriority pictures stay below Chrome's view
-- **Base Commit:** `ddab4013667d4893b7a188a4b21b9520ca103399`
-- **Solution PR:** https://github.com/lantervale/ember/pull/1626
+### [alrayyes/hush-hush-go] ci: run the race detector without coverage
+- **Base Commit:** `baf921ae855d6e9a37323446d2dd60a5f73ef8b2`
+- **Solution PR:** https://github.com/alrayyes/hush-hush-go/pull/458
 
-### [workngn/workngn] Let a screen reader say that an assignee is an agent, on the board, in lists and in search
-- **Base Commit:** `4d7606c8a6d5a7a6b099990a8bd585ee21ee1beb`
-- **Solution PR:** https://github.com/workngn/workngn/pull/1288
+### [alrayyes/hush-hush-cli] ci: run the race detector without coverage
+- **Base Commit:** `acaf636b0f32662a8485cfa55d6db0c1e3994194`
+- **Solution PR:** https://github.com/alrayyes/hush-hush-cli/pull/508
 
-### [nwverse/persona] test: fix three small test failures from the full CI run on main
-- **Base Commit:** `457e6f41bfd4d75fd587ea3e178f74c8bfb7482b`
-- **Solution PR:** https://github.com/nwverse/persona/pull/44658
+### [lantervale/ember] fix(ui): a transition whose property is named no more is cancelled
+- **Base Commit:** `cf38666b08ef37371a33b2a9ca944c49bc4cedf1`
+- **Solution PR:** https://github.com/lantervale/ember/pull/1895
 
-### [nwverse/persona] fix(web): let the layout client load without subscribing to the store
-- **Base Commit:** `d0865a8346de88ed0720fa6f07277233470187c0`
-- **Solution PR:** https://github.com/nwverse/persona/pull/44653
+### [tripsyapp/cli] fix: verify requested email IDs before returning MCP content
+- **Base Commit:** `b062cd28e31e0777ef6dd450739d583e84c929e9`
+- **Solution PR:** https://github.com/tripsyapp/cli/pull/102
+
+### [tripsyapp/cli] fix: verify MCP document attachment responses before reporting success
+- **Base Commit:** `68fee265a2d79f2d8900abdd9616373f75fd0dc6`
+- **Solution PR:** https://github.com/tripsyapp/cli/pull/104
+
+### [lantervale/light] fix(dom): an image of an empty address is broken at once
+- **Base Commit:** `61107f63a158715f63498c9949e9c3507443cd4c`
+- **Solution PR:** https://github.com/lantervale/light/pull/539
+
+### [tripsyapp/cli] fix: keep malformed API success responses out of MCP tools
+- **Base Commit:** `ccb598b2e9c763a7f7f4f1a5b6db9fb34421dc5f`
+- **Solution PR:** https://github.com/tripsyapp/cli/pull/86
+
+### [tripsyapp/cli] fix: restore safe MCP guidance for transportation and document uploads
+- **Base Commit:** `ccb598b2e9c763a7f7f4f1a5b6db9fb34421dc5f`
+- **Solution PR:** https://github.com/tripsyapp/cli/pull/87
+
+### [tripsyapp/cli] fix: restore safe MCP guidance for response and pagination limits
+- **Base Commit:** `ccb598b2e9c763a7f7f4f1a5b6db9fb34421dc5f`
+- **Solution PR:** https://github.com/tripsyapp/cli/pull/74
+
+### [tripsyapp/cli] fix: give MCP clients safe guidance after a request deadline
+- **Base Commit:** `4802437a55167754c97087c42eaf3f6d9b3ffdd0`
+- **Solution PR:** https://github.com/tripsyapp/cli/pull/105
+
+### [tripsyapp/cli] fix: keep integer decoding diagnostics out of MCP responses
+- **Base Commit:** `ccb598b2e9c763a7f7f4f1a5b6db9fb34421dc5f`
+- **Solution PR:** https://github.com/tripsyapp/cli/pull/91
+
+### [tripsyapp/cli] fix: reject malformed pagination before returning partial lists
+- **Base Commit:** `ccb598b2e9c763a7f7f4f1a5b6db9fb34421dc5f`
+- **Solution PR:** https://github.com/tripsyapp/cli/pull/98
