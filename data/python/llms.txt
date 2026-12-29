@@ -1,18 +1,26 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-27.
+> Uncontaminated bugs merged after 2026-12-28.
 
-### [MyoHub/myosuite] Record Stable-Baselines3 policies in checkpoint manifests
-- **Base Commit:** `2c1bf676bd5274e21551a2c691be37ab92a35ec6`
-- **Solution PR:** https://github.com/MyoHub/myosuite/pull/1152
+### [earthobservations/wetterdienst] fix: answer the same request in the same order each time (GH-5268)
+- **Base Commit:** `d5ecc411d8941ce62fd8a02eed0a9821e4feb7e3`
+- **Solution PR:** https://github.com/earthobservations/wetterdienst/pull/5278
 
-### [FalkorDB/GraphRAG-SDK] fix(ingestion): keep record chunk ids distinct when a key contains ::
-- **Base Commit:** `5e6d1f7e211b0a7a4a68f9d106de11ec4484dd3c`
-- **Solution PR:** https://github.com/FalkorDB/GraphRAG-SDK/pull/485
+### [c2siorg/tensormap] fix(ir): use defaults for cleared optional layer fields
+- **Base Commit:** `2c90810649cc74e97d3375664135a10161acff42`
+- **Solution PR:** https://github.com/c2siorg/tensormap/pull/895
 
-### [ansys/pymapdl] fix: support local paths with spaces in file, lgwrite and mpread
-- **Base Commit:** `1795b19bd87d4f83204968b30aa15774b3226782`
-- **Solution PR:** https://github.com/ansys/pymapdl/pull/5019
+### [fishinitself/mycenter] The notifications bell is calm when on
+- **Base Commit:** `85bbdc16fab0eda0f4f4f3be5228f5a518613725`
+- **Solution PR:** https://github.com/fishinitself/mycenter/pull/677
 
-### [sgl-project/sglang-omni] [Fix][SGLive] Check the newline and save shortcuts in the Windows dictation report
-- **Base Commit:** `0a342eccd3c1bb317f33ae9ae69a8d686fd1c29d`
-- **Solution PR:** https://github.com/sgl-project/sglang-omni/pull/6716
+### [chunkhound/chunkhound] fix(daemon): do not leave the startup lock behind on Windows
+- **Base Commit:** `16d08eb7119ae0e31c5028989a5d73da7c20c133`
+- **Solution PR:** https://github.com/chunkhound/chunkhound/pull/823
+
+### [BlessedRebuS/Krawl] Fix: set utc timestamp on credential logs
+- **Base Commit:** `407b201627a14ef0042deae69d18977d303a47c4`
+- **Solution PR:** https://github.com/BlessedRebuS/Krawl/pull/411
+
+### [c2siorg/tensormap] fix(data-process): scale columns before computing correlation
+- **Base Commit:** `2862055cc3fc9244e8cc9dc7fc4fc42c1b89d08d`
+- **Solution PR:** https://github.com/c2siorg/tensormap/pull/892

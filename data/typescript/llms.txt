@@ -1,38 +1,22 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-27.
+> Uncontaminated bugs merged after 2026-12-28.
 
-### [yamcodes/arkenv] Correct the Next.js and Docker guide
-- **Base Commit:** `ddea4b698d7185977a3047d6baba98e24bdd9d7a`
-- **Solution PR:** https://github.com/yamcodes/arkenv/pull/2323
+### [MawanRequiem/PoorCloud] fix(monitoring): show measured zero RAM for running services (#7)
+- **Base Commit:** `2708b7ee0956130b1f7e4013fd9ba87f2e11e22d`
+- **Solution PR:** https://github.com/MawanRequiem/PoorCloud/pull/87
 
-### [efrizalde/koko] [mobile] fix(snooze-wake): never remind again for a stale older wake
-- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
-- **Solution PR:** https://github.com/efrizalde/koko/pull/2250
+### [EllieAtWHL/my-portfolio-website] WEB-385 Rename competition to "Women's Super League"
+- **Base Commit:** `31a5e4388b86e888ebe637ee46722957e30faf57`
+- **Solution PR:** https://github.com/EllieAtWHL/my-portfolio-website/pull/360
 
-### [efrizalde/koko] [mobile] fix(spoken-status): keep each thread's pending step apart
-- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
-- **Solution PR:** https://github.com/efrizalde/koko/pull/2249
+### [eddie-splatoon/shakemikuji] fix: スマホで結果が出ると、ページの幅が広がったまま戻らない不具合を直す
+- **Base Commit:** `f3dc468b3994b438e9e37a16d93f2c13eca47b8b8d2388af0fc979a7e6f77862`
+- **Solution PR:** https://github.com/eddie-splatoon/shakemikuji/pull/4
 
-### [efrizalde/koko] [client] fix(skill-source): read a prototype-named scope as unknown
-- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
-- **Solution PR:** https://github.com/efrizalde/koko/pull/2248
+### [appium/appium-ios] fix(simctl): fix stdout flushing and stdin EPIPE in convertPlistToJson
+- **Base Commit:** `c2f78b43893978aa0ac61096caf0768bbf735717`
+- **Solution PR:** https://github.com/appium/appium-ios/pull/371
 
-### [efrizalde/koko] [daemon] fix(link-state): only call an open pull a draft
-- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
-- **Solution PR:** https://github.com/efrizalde/koko/pull/2247
-
-### [efrizalde/koko] [client] fix(terminal-text): strip string escapes whole, payload and all
-- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
-- **Solution PR:** https://github.com/efrizalde/koko/pull/2246
-
-### [efrizalde/koko] [daemon] fix(restricted-model): never adopt a quoted model named for something else
-- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
-- **Solution PR:** https://github.com/efrizalde/koko/pull/2245
-
-### [efrizalde/koko] [mobile] fix(camera-recording): never record or attach on a nonsensical size
-- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
-- **Solution PR:** https://github.com/efrizalde/koko/pull/2244
-
-### [efrizalde/koko] [mobile] fix(image-zoom): treat a nonsensical size as unknown
-- **Base Commit:** `74e7be7a99174d0623fcc649bb1d56e2dfcc3be3`
-- **Solution PR:** https://github.com/efrizalde/koko/pull/2243
+### [splincode-taiga-labs/taiga-ui-playwright] fix: check thumbnail card size without requiring text
+- **Base Commit:** `615dffb3a6866d8e3b6499c29c2da6f11a65d5b4`
+- **Solution PR:** https://github.com/splincode-taiga-labs/taiga-ui-playwright/pull/199
