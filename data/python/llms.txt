@@ -1,26 +1,38 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-28.
+> Uncontaminated bugs merged after 2026-12-29.
 
-### [earthobservations/wetterdienst] fix: answer the same request in the same order each time (GH-5268)
-- **Base Commit:** `d5ecc411d8941ce62fd8a02eed0a9821e4feb7e3`
-- **Solution PR:** https://github.com/earthobservations/wetterdienst/pull/5278
+### [kongo09/philips-airpurifier-coap] fix: never raise from Coordinator.shutdown()
+- **Base Commit:** `dc736b8e9f856d052a1afc74c6d79276159361c9`
+- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/393
 
-### [c2siorg/tensormap] fix(ir): use defaults for cleared optional layer fields
-- **Base Commit:** `2c90810649cc74e97d3375664135a10161acff42`
-- **Solution PR:** https://github.com/c2siorg/tensormap/pull/895
+### [kongo09/philips-airpurifier-coap] fix: recognise the low heating level
+- **Base Commit:** `badf7036dccb5102857889020e1ababba2a08eb1`
+- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/440
 
-### [fishinitself/mycenter] The notifications bell is calm when on
-- **Base Commit:** `85bbdc16fab0eda0f4f4f3be5228f5a518613725`
-- **Solution PR:** https://github.com/fishinitself/mycenter/pull/677
+### [kongo09/philips-airpurifier-coap] Fix duplicate select entities via UNAVAILABLE_SELECTS
+- **Base Commit:** `dc736b8e9f856d052a1afc74c6d79276159361c9`
+- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/351
 
-### [chunkhound/chunkhound] fix(daemon): do not leave the startup lock behind on Windows
-- **Base Commit:** `16d08eb7119ae0e31c5028989a5d73da7c20c133`
-- **Solution PR:** https://github.com/chunkhound/chunkhound/pull/823
+### [kongo09/philips-airpurifier-coap] Use UnitOfDensity.MICROGRAMS_PER_CUBIC_METER (fixes #378)
+- **Base Commit:** `964ef214fc7de1aa6d98f9e392b7c404426f6ee5`
+- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/401
 
-### [BlessedRebuS/Krawl] Fix: set utc timestamp on credential logs
-- **Base Commit:** `407b201627a14ef0042deae69d18977d303a47c4`
-- **Solution PR:** https://github.com/BlessedRebuS/Krawl/pull/411
+### [kongo09/philips-airpurifier-coap] fix(climate): CX3120 Auto mode and current temperature
+- **Base Commit:** `964ef214fc7de1aa6d98f9e392b7c404426f6ee5`
+- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/399
 
-### [c2siorg/tensormap] fix(data-process): scale columns before computing correlation
-- **Base Commit:** `2862055cc3fc9244e8cc9dc7fc4fc42c1b89d08d`
-- **Solution PR:** https://github.com/c2siorg/tensormap/pull/892
+### [kongo09/philips-airpurifier-coap] fix: show the mode of the CX3550
+- **Base Commit:** `44415460b2db360b287c3e44fd56b4a035402b3b`
+- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/442
+
+### [SanctumLabs/ujumbe] refactor: streamline SMS submission handling in consumer
+- **Base Commit:** `6b097ec4754917091dc1c0c5e04d7df52ecec573`
+- **Solution PR:** https://github.com/SanctumLabs/ujumbe/pull/75
+
+### [kongo09/philips-airpurifier-coap] fix: show the target humidity that was sent
+- **Base Commit:** `12592c1b9ef5a4b610e9a715b0b93f2b0b1fe1fe`
+- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/448
+
+### [Kinto/kinto] fix(batch): return a validation error instead of 500 for a non-mapping request body
+- **Base Commit:** `8b3ed97354f9ed27f65456132a13d35ddb78535a`
+- **Solution PR:** https://github.com/Kinto/kinto/pull/3853

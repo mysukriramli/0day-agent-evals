@@ -1,22 +1,42 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-28.
+> Uncontaminated bugs merged after 2026-12-29.
 
-### [MawanRequiem/PoorCloud] fix(monitoring): show measured zero RAM for running services (#7)
-- **Base Commit:** `2708b7ee0956130b1f7e4013fd9ba87f2e11e22d`
-- **Solution PR:** https://github.com/MawanRequiem/PoorCloud/pull/87
+### [morluto/rea] fix(cli): stop completing flags as --format values
+- **Base Commit:** `73b308d0cb51795662c3a4c75817e2e48692fcfd`
+- **Solution PR:** https://github.com/morluto/rea/pull/26798
 
-### [EllieAtWHL/my-portfolio-website] WEB-385 Rename competition to "Women's Super League"
-- **Base Commit:** `31a5e4388b86e888ebe637ee46722957e30faf57`
-- **Solution PR:** https://github.com/EllieAtWHL/my-portfolio-website/pull/360
+### [morluto/rea] fix(browser): show when web bundle source map limits require opt-in
+- **Base Commit:** `73b308d0cb51795662c3a4c75817e2e48692fcfd`
+- **Solution PR:** https://github.com/morluto/rea/pull/26799
 
-### [eddie-splatoon/shakemikuji] fix: スマホで結果が出ると、ページの幅が広がったまま戻らない不具合を直す
-- **Base Commit:** `f3dc468b3994b438e9e37a16d93f2c13eca47b8b8d2388af0fc979a7e6f77862`
-- **Solution PR:** https://github.com/eddie-splatoon/shakemikuji/pull/4
+### [slothworks-apps/orbital] CI: a job that never ran no longer counts as passed
+- **Base Commit:** `f5b9d050b7d3ca74fc66f6726b491cd91b00543b`
+- **Solution PR:** https://github.com/slothworks-apps/orbital/pull/270
 
-### [appium/appium-ios] fix(simctl): fix stdout flushing and stdin EPIPE in convertPlistToJson
-- **Base Commit:** `c2f78b43893978aa0ac61096caf0768bbf735717`
-- **Solution PR:** https://github.com/appium/appium-ios/pull/371
+### [jcosta33/sourdaw] fix(ai-runtime): explain where keyboard shortcuts are managed
+- **Base Commit:** `6bd4446bdc6f4fd9a06e9b43d4461feb4687263e`
+- **Solution PR:** https://github.com/jcosta33/sourdaw/pull/10331
 
-### [splincode-taiga-labs/taiga-ui-playwright] fix: check thumbnail card size without requiring text
-- **Base Commit:** `615dffb3a6866d8e3b6499c29c2da6f11a65d5b4`
-- **Solution PR:** https://github.com/splincode-taiga-labs/taiga-ui-playwright/pull/199
+### [SigNoz/signoz] fix(ruler): lock rule manager map reads
+- **Base Commit:** `f02f23d76696a6f2a6b661fc62e49b431f0e9a3d`
+- **Solution PR:** https://github.com/SigNoz/signoz/pull/14256
+
+### [jeffreytse/cactus-tunnel] fix: prevent misbehaving peers from crashing the process
+- **Base Commit:** `b5082458b99d1ae14c9390a07b2e4ddb16bde38f`
+- **Solution PR:** https://github.com/jeffreytse/cactus-tunnel/pull/17
+
+### [AnkushGitRepo/marketmitra] fix(screener): show no P/B for negative book value
+- **Base Commit:** `3e0b8cb7d60269374981c270d452c20eb2986b54`
+- **Solution PR:** https://github.com/AnkushGitRepo/marketmitra/pull/984
+
+### [jcosta33/sourdaw] fix: show keyboard focus on the timeline canvas
+- **Base Commit:** `f8eaa4ad17adcbe13b415d0c59fbd75f2d919c2e`
+- **Solution PR:** https://github.com/jcosta33/sourdaw/pull/10293
+
+### [jcosta33/sourdaw] fix(delivery): make local checks CI-owned and testing advisory
+- **Base Commit:** `16cbe350edd19a540c908b7a72ff35b5a8e8be67`
+- **Solution PR:** https://github.com/jcosta33/sourdaw/pull/10398
+
+### [INTAFACED/intafaced] A weekly buy or a stop can be ordered right after the page was opened
+- **Base Commit:** `872be011a7ca721e8d7a36b88f4ba1661551360d`
+- **Solution PR:** https://github.com/INTAFACED/intafaced/pull/20447
