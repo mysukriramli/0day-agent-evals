@@ -1,42 +1,38 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-29.
+> Uncontaminated bugs merged after 2026-12-30.
 
-### [morluto/rea] fix(cli): stop completing flags as --format values
-- **Base Commit:** `73b308d0cb51795662c3a4c75817e2e48692fcfd`
-- **Solution PR:** https://github.com/morluto/rea/pull/26798
+### [systemli/ticker-admin] 💄 Show the ticker name as heading
+- **Base Commit:** `a7a2d3cdd686220d4702141650c42ae1f9a852e1`
+- **Solution PR:** https://github.com/systemli/ticker-admin/pull/957
 
-### [morluto/rea] fix(browser): show when web bundle source map limits require opt-in
-- **Base Commit:** `73b308d0cb51795662c3a4c75817e2e48692fcfd`
-- **Solution PR:** https://github.com/morluto/rea/pull/26799
+### [getkimchi/kimchi] fix(tui): show the hand pointer over image previews in iTerm2 and after clicks in cmux
+- **Base Commit:** `2b2dbdcd0b5fbeae72c5edd0e3d7cbf0967bc3a0`
+- **Solution PR:** https://github.com/getkimchi/kimchi/pull/2278
 
-### [slothworks-apps/orbital] CI: a job that never ran no longer counts as passed
-- **Base Commit:** `f5b9d050b7d3ca74fc66f6726b491cd91b00543b`
-- **Solution PR:** https://github.com/slothworks-apps/orbital/pull/270
+### [storybookjs/storybook] Core: Mock linked workspace packages through their ESM entry
+- **Base Commit:** `dbfc7139b8528fa34049c09e66938917543318e7`
+- **Solution PR:** https://github.com/storybookjs/storybook/pull/38557
 
-### [jcosta33/sourdaw] fix(ai-runtime): explain where keyboard shortcuts are managed
-- **Base Commit:** `6bd4446bdc6f4fd9a06e9b43d4461feb4687263e`
-- **Solution PR:** https://github.com/jcosta33/sourdaw/pull/10331
+### [jcosta33/sourdaw] fix(browser): contain deletion keys while browsing effects
+- **Base Commit:** `bdd6e076a8708cd98a5d899eb46b18a693e7dfa4`
+- **Solution PR:** https://github.com/jcosta33/sourdaw/pull/10948
 
-### [SigNoz/signoz] fix(ruler): lock rule manager map reads
-- **Base Commit:** `f02f23d76696a6f2a6b661fc62e49b431f0e9a3d`
-- **Solution PR:** https://github.com/SigNoz/signoz/pull/14256
+### [dreamshiftdev/dreamshift] Scheduled runs: Run now starts after an error, a Stop or in Later
+- **Base Commit:** `2c91e591ef761e53c6494d80b6773dcb60f02862`
+- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/9162
 
-### [jeffreytse/cactus-tunnel] fix: prevent misbehaving peers from crashing the process
-- **Base Commit:** `b5082458b99d1ae14c9390a07b2e4ddb16bde38f`
-- **Solution PR:** https://github.com/jeffreytse/cactus-tunnel/pull/17
+### [storybookjs/storybook] CLI: Read .editorconfig when formatting an edited file
+- **Base Commit:** `dbfc7139b8528fa34049c09e66938917543318e7`
+- **Solution PR:** https://github.com/storybookjs/storybook/pull/38558
 
-### [AnkushGitRepo/marketmitra] fix(screener): show no P/B for negative book value
-- **Base Commit:** `3e0b8cb7d60269374981c270d452c20eb2986b54`
-- **Solution PR:** https://github.com/AnkushGitRepo/marketmitra/pull/984
+### [dreamshiftdev/dreamshift] Server security: decide port exposure by the first ufw rule that fits (DENY order, LIMIT, comma ports)
+- **Base Commit:** `2c91e591ef761e53c6494d80b6773dcb60f02862`
+- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/9161
 
-### [jcosta33/sourdaw] fix: show keyboard focus on the timeline canvas
-- **Base Commit:** `f8eaa4ad17adcbe13b415d0c59fbd75f2d919c2e`
-- **Solution PR:** https://github.com/jcosta33/sourdaw/pull/10293
+### [storybookjs/storybook] CSF Tools: Add no semicolon before an inserted comment
+- **Base Commit:** `dbfc7139b8528fa34049c09e66938917543318e7`
+- **Solution PR:** https://github.com/storybookjs/storybook/pull/38559
 
-### [jcosta33/sourdaw] fix(delivery): make local checks CI-owned and testing advisory
-- **Base Commit:** `16cbe350edd19a540c908b7a72ff35b5a8e8be67`
-- **Solution PR:** https://github.com/jcosta33/sourdaw/pull/10398
-
-### [INTAFACED/intafaced] A weekly buy or a stop can be ordered right after the page was opened
-- **Base Commit:** `872be011a7ca721e8d7a36b88f4ba1661551360d`
-- **Solution PR:** https://github.com/INTAFACED/intafaced/pull/20447
+### [tmmachine/throwers-app] fix(ci): usar tag migrate en smoke test de Publish image
+- **Base Commit:** `5beb0d55eed5e627f9cad8cdcce1e88033f3b612`
+- **Solution PR:** https://github.com/tmmachine/throwers-app/pull/83

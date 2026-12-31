@@ -1,26 +1,22 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-29.
+> Uncontaminated bugs merged after 2026-12-30.
 
-### [ugreen-nas-control/ugreen-nas-control] fix(led): dim iDX6011 Pro LAN 2 again when the controller returns at night
-- **Base Commit:** `607b73e96c62003bae17d4b12cf26c51cbe1d3fd`
-- **Solution PR:** https://github.com/ugreen-nas-control/ugreen-nas-control/pull/467
+### [nsgo-dev/nsgo] fix(web): scroll to the match that Ref.Find selects on iOS and Windows
+- **Base Commit:** `0883a5ef34e7a9254c378fcf601333d2684c86eb`
+- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/7521
 
-### [ugreen-nas-control/ugreen-nas-control] fix(case): make the DXP4800 Plus RAM socket overlap visible
-- **Base Commit:** `607b73e96c62003bae17d4b12cf26c51cbe1d3fd`
-- **Solution PR:** https://github.com/ugreen-nas-control/ugreen-nas-control/pull/466
+### [echocat/caretakerd] Fix `caretakerctl status` returning HTTP 405 and correct CLI exit codes
+- **Base Commit:** `71c822bbba3dc319871eb8d03f5ae7550af9daf1`
+- **Solution PR:** https://github.com/echocat/caretakerd/pull/115
 
-### [cubbit/dittofs] fix(metadata): refuse a commit's ref that no read accepts
-- **Base Commit:** `49bec8d3ce902e491ea53b9ee393a97c1ee53433`
-- **Solution PR:** https://github.com/cubbit/dittofs/pull/9266
+### [evcc-io/evcc] Alfen, ChargeX, Delta: don't disable enabled charger after restart
+- **Base Commit:** `5b905b3e962a034ac3ee47629649d54c6484aeb7`
+- **Solution PR:** https://github.com/evcc-io/evcc/pull/37710
 
-### [Tnsor-Labs/brokoli] fix(cmd): a Java bundle does not count the classes under META-INF/versions
-- **Base Commit:** `e03b1e56e949b83ce434bd6b0310e244e65caaf4`
-- **Solution PR:** https://github.com/Tnsor-Labs/brokoli/pull/1406
+### [JRpersonal/streborn] fix(remote): the More tab of the phone page no longer scrolls sideways on narrow phones in Spanish, Italian, Polish and Ukrainian
+- **Base Commit:** `3c231005e6430abf5db77a1ddbdda7da67a2615f`
+- **Solution PR:** https://github.com/JRpersonal/streborn/pull/2965
 
-### [checkmarble/marble-backend] fix: check inbox membership when snoozing a case (MAR-2622)
-- **Base Commit:** `36a0f63d8afb0d50872604b65f9f5a7b87568eb3`
-- **Solution PR:** https://github.com/checkmarble/marble-backend/pull/2263
-
-### [amphoralabs/amphora] Let a model server take up to 5 seconds to answer the readiness check
-- **Base Commit:** `ac83b3fc3df953764102c41f7a3afd7be1352a6a`
-- **Solution PR:** https://github.com/amphoralabs/amphora/pull/216
+### [wake/purdex] fix(profile): onProblem 裡停掉 driver 後不再收到 onInitialSettled（#4484）
+- **Base Commit:** `9316d0af4abe6e96a838e3813a5968eb78002b89`
+- **Solution PR:** https://github.com/wake/purdex/pull/4534

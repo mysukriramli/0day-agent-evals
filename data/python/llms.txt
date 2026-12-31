@@ -1,38 +1,34 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-29.
+> Uncontaminated bugs merged after 2026-12-30.
 
-### [kongo09/philips-airpurifier-coap] fix: never raise from Coordinator.shutdown()
-- **Base Commit:** `dc736b8e9f856d052a1afc74c6d79276159361c9`
-- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/393
+### [ultralytics/yolov5] Fix screenshot routing for local paths starting with `screen`
+- **Base Commit:** `ab2defbdf9dd4d593f32727371612c58bf041cbd`
+- **Solution PR:** https://github.com/ultralytics/yolov5/pull/13972
 
-### [kongo09/philips-airpurifier-coap] fix: recognise the low heating level
-- **Base Commit:** `badf7036dccb5102857889020e1ababba2a08eb1`
-- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/440
+### [mobius-os/mobius] Renew a member's project access daily, not in its last ten days
+- **Base Commit:** `48361f0f325bb7f7310147c1a4cfa63a03f5df09`
+- **Solution PR:** https://github.com/mobius-os/mobius/pull/3221
 
-### [kongo09/philips-airpurifier-coap] Fix duplicate select entities via UNAVAILABLE_SELECTS
-- **Base Commit:** `dc736b8e9f856d052a1afc74c6d79276159361c9`
-- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/351
+### [rjmurillo/ai-agents] fix(receipts): name the receipts library as a rendered folder
+- **Base Commit:** `ac95dfae3d01b2a99e6760018f59bf8b1e4fc3a4`
+- **Solution PR:** https://github.com/rjmurillo/ai-agents/pull/8681
 
-### [kongo09/philips-airpurifier-coap] Use UnitOfDensity.MICROGRAMS_PER_CUBIC_METER (fixes #378)
-- **Base Commit:** `964ef214fc7de1aa6d98f9e392b7c404426f6ee5`
-- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/401
+### [QuinniLab/RaidBriefer] Update The Ticket story objectives to match the wiki
+- **Base Commit:** `94edd1da28e5f19b028b1c0afcaa3d91b3baa3f6`
+- **Solution PR:** https://github.com/QuinniLab/RaidBriefer/pull/96
 
-### [kongo09/philips-airpurifier-coap] fix(climate): CX3120 Auto mode and current temperature
-- **Base Commit:** `964ef214fc7de1aa6d98f9e392b7c404426f6ee5`
-- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/399
+### [mariospapadimas/claude-chatbot-python] Fix entry focus after button clicks
+- **Base Commit:** `7d98a85e9ab7f3ffe11b4f47881650f9726355a9`
+- **Solution PR:** https://github.com/mariospapadimas/claude-chatbot-python/pull/14
 
-### [kongo09/philips-airpurifier-coap] fix: show the mode of the CX3550
-- **Base Commit:** `44415460b2db360b287c3e44fd56b4a035402b3b`
-- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/442
+### [SAP/python-pyodata] service: fix function imports without return type in async and batch calls
+- **Base Commit:** `bdfe4d83e3c77ca84084ce38a69325040f6f14ef`
+- **Solution PR:** https://github.com/SAP/python-pyodata/pull/346
 
-### [SanctumLabs/ujumbe] refactor: streamline SMS submission handling in consumer
-- **Base Commit:** `6b097ec4754917091dc1c0c5e04d7df52ecec573`
-- **Solution PR:** https://github.com/SanctumLabs/ujumbe/pull/75
+### [d-kavinraja/revora] fix(usage): reject malformed token usage filters (#110)
+- **Base Commit:** `a38dc9a6e208821ad863acd7f2686e7bbd3f2338`
+- **Solution PR:** https://github.com/d-kavinraja/revora/pull/144
 
-### [kongo09/philips-airpurifier-coap] fix: show the target humidity that was sent
-- **Base Commit:** `12592c1b9ef5a4b610e9a715b0b93f2b0b1fe1fe`
-- **Solution PR:** https://github.com/kongo09/philips-airpurifier-coap/pull/448
-
-### [Kinto/kinto] fix(batch): return a validation error instead of 500 for a non-mapping request body
-- **Base Commit:** `8b3ed97354f9ed27f65456132a13d35ddb78535a`
-- **Solution PR:** https://github.com/Kinto/kinto/pull/3853
+### [iller7/type-as-you-speak] fix(gui): the visited link role rides the theme accent too (#1059)
+- **Base Commit:** `c6b43bc4c11193ec2e6efdd9e5cd7e9254586a97`
+- **Solution PR:** https://github.com/iller7/type-as-you-speak/pull/1064
