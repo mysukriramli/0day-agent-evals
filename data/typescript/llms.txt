@@ -1,38 +1,14 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-30.
+> Uncontaminated bugs merged after 2026-12-31.
 
-### [systemli/ticker-admin] 💄 Show the ticker name as heading
-- **Base Commit:** `a7a2d3cdd686220d4702141650c42ae1f9a852e1`
-- **Solution PR:** https://github.com/systemli/ticker-admin/pull/957
+### [Map1en/VRCX-0] fix(feed): keep loading older rows after a column changes mid-load
+- **Base Commit:** `4cb0e5a11996ce70950dbbe74c41f891553122dc`
+- **Solution PR:** https://github.com/Map1en/VRCX-0/pull/683
 
-### [getkimchi/kimchi] fix(tui): show the hand pointer over image previews in iTerm2 and after clicks in cmux
-- **Base Commit:** `2b2dbdcd0b5fbeae72c5edd0e3d7cbf0967bc3a0`
-- **Solution PR:** https://github.com/getkimchi/kimchi/pull/2278
+### [vibest-dev/vibest] fix(inbox): do not start the quiet window when a user-created automation fires
+- **Base Commit:** `dba0c61ca35922cf74c545a5188a6a2c657aa3b7`
+- **Solution PR:** https://github.com/vibest-dev/vibest/pull/2149
 
-### [storybookjs/storybook] Core: Mock linked workspace packages through their ESM entry
-- **Base Commit:** `dbfc7139b8528fa34049c09e66938917543318e7`
-- **Solution PR:** https://github.com/storybookjs/storybook/pull/38557
-
-### [jcosta33/sourdaw] fix(browser): contain deletion keys while browsing effects
-- **Base Commit:** `bdd6e076a8708cd98a5d899eb46b18a693e7dfa4`
-- **Solution PR:** https://github.com/jcosta33/sourdaw/pull/10948
-
-### [dreamshiftdev/dreamshift] Scheduled runs: Run now starts after an error, a Stop or in Later
-- **Base Commit:** `2c91e591ef761e53c6494d80b6773dcb60f02862`
-- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/9162
-
-### [storybookjs/storybook] CLI: Read .editorconfig when formatting an edited file
-- **Base Commit:** `dbfc7139b8528fa34049c09e66938917543318e7`
-- **Solution PR:** https://github.com/storybookjs/storybook/pull/38558
-
-### [dreamshiftdev/dreamshift] Server security: decide port exposure by the first ufw rule that fits (DENY order, LIMIT, comma ports)
-- **Base Commit:** `2c91e591ef761e53c6494d80b6773dcb60f02862`
-- **Solution PR:** https://github.com/dreamshiftdev/dreamshift/pull/9161
-
-### [storybookjs/storybook] CSF Tools: Add no semicolon before an inserted comment
-- **Base Commit:** `dbfc7139b8528fa34049c09e66938917543318e7`
-- **Solution PR:** https://github.com/storybookjs/storybook/pull/38559
-
-### [tmmachine/throwers-app] fix(ci): usar tag migrate en smoke test de Publish image
-- **Base Commit:** `5beb0d55eed5e627f9cad8cdcce1e88033f3b612`
-- **Solution PR:** https://github.com/tmmachine/throwers-app/pull/83
+### [404-PF/git-broom] Stop counting unbounded quantifiers toward the ticket pattern limit
+- **Base Commit:** `0fc0744f38b77e44f96e430bad85cdea0d0a6012`
+- **Solution PR:** https://github.com/404-PF/git-broom/pull/514

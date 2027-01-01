@@ -1,34 +1,38 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-30.
+> Uncontaminated bugs merged after 2026-12-31.
 
-### [ultralytics/yolov5] Fix screenshot routing for local paths starting with `screen`
-- **Base Commit:** `ab2defbdf9dd4d593f32727371612c58bf041cbd`
-- **Solution PR:** https://github.com/ultralytics/yolov5/pull/13972
+### [iller7/type-as-you-speak] fix: complete the failure-line migration lifecycle missed
+- **Base Commit:** `515e4fd160e8fc3f62d9c93ffe4b310b83a7bd6c`
+- **Solution PR:** https://github.com/iller7/type-as-you-speak/pull/1141
 
-### [mobius-os/mobius] Renew a member's project access daily, not in its last ten days
-- **Base Commit:** `48361f0f325bb7f7310147c1a4cfa63a03f5df09`
-- **Solution PR:** https://github.com/mobius-os/mobius/pull/3221
+### [HKUDS/DeepTutor] fix(notebook): type the DOCX equation wrapper path for mypy
+- **Base Commit:** `f86a5ed2880c0d9afc58ec3848f200d128d6bcd2`
+- **Solution PR:** https://github.com/HKUDS/DeepTutor/pull/4250
 
-### [rjmurillo/ai-agents] fix(receipts): name the receipts library as a rendered folder
-- **Base Commit:** `ac95dfae3d01b2a99e6760018f59bf8b1e4fc3a4`
-- **Solution PR:** https://github.com/rjmurillo/ai-agents/pull/8681
+### [Fuzzy-Team/Fuzzy-Macro] [Fix] Don't mistake the Instant Converter for a field booster
+- **Base Commit:** `91ed77aa76ea368929b787e6cde446c4112f0338`
+- **Solution PR:** https://github.com/Fuzzy-Team/Fuzzy-Macro/pull/1227
 
-### [QuinniLab/RaidBriefer] Update The Ticket story objectives to match the wiki
-- **Base Commit:** `94edd1da28e5f19b028b1c0afcaa3d91b3baa3f6`
-- **Solution PR:** https://github.com/QuinniLab/RaidBriefer/pull/96
+### [pyTooling/pyTooling.Sphinx] Errors of directives and pages of reports, when Sphinx reads documents in parallel
+- **Base Commit:** `2bd94a6217c3ba609bb2196ff497cb87c9304e4a`
+- **Solution PR:** https://github.com/pyTooling/pyTooling.Sphinx/pull/187
 
-### [mariospapadimas/claude-chatbot-python] Fix entry focus after button clicks
-- **Base Commit:** `7d98a85e9ab7f3ffe11b4f47881650f9726355a9`
-- **Solution PR:** https://github.com/mariospapadimas/claude-chatbot-python/pull/14
+### [HKUDS/DeepTutor] fix(practice): resolve choice labels before matching option text
+- **Base Commit:** `56da57427326408203f5f7cc14f1ffea7493f863`
+- **Solution PR:** https://github.com/HKUDS/DeepTutor/pull/4112
 
-### [SAP/python-pyodata] service: fix function imports without return type in async and batch calls
-- **Base Commit:** `bdfe4d83e3c77ca84084ce38a69325040f6f14ef`
-- **Solution PR:** https://github.com/SAP/python-pyodata/pull/346
+### [converge-ai-labs/agent-foundation] fix(service): use supported endpoints and auth for Remote MCP presets
+- **Base Commit:** `f3b4030b93243e146be9d493025e084df965312a`
+- **Solution PR:** https://github.com/converge-ai-labs/agent-foundation/pull/2676
 
-### [d-kavinraja/revora] fix(usage): reject malformed token usage filters (#110)
-- **Base Commit:** `a38dc9a6e208821ad863acd7f2686e7bbd3f2338`
-- **Solution PR:** https://github.com/d-kavinraja/revora/pull/144
+### [HKUDS/DeepTutor] fix(memory): share one robust JSON extractor across consolidator parsers
+- **Base Commit:** `ab8a689c387d18c0395d38468b9b212f22c2eee6`
+- **Solution PR:** https://github.com/HKUDS/DeepTutor/pull/4172
 
-### [iller7/type-as-you-speak] fix(gui): the visited link role rides the theme accent too (#1059)
-- **Base Commit:** `c6b43bc4c11193ec2e6efdd9e5cd7e9254586a97`
-- **Solution PR:** https://github.com/iller7/type-as-you-speak/pull/1064
+### [xorbitsai/xagent] fix(model): limit sequential Auto retries only when a later candidate fits
+- **Base Commit:** `dacbf2626a2116f360ac60d049661349cfb9067b`
+- **Solution PR:** https://github.com/xorbitsai/xagent/pull/4496
+
+### [sktime/skpro] [BUG] `EmpiricalCoverage` excludes interval endpoints
+- **Base Commit:** `e788872c134eaa4eb012d0780750796451a710c0`
+- **Solution PR:** https://github.com/sktime/skpro/pull/1516

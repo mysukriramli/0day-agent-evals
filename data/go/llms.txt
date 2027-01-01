@@ -1,22 +1,30 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-30.
+> Uncontaminated bugs merged after 2026-12-31.
 
-### [nsgo-dev/nsgo] fix(web): scroll to the match that Ref.Find selects on iOS and Windows
-- **Base Commit:** `0883a5ef34e7a9254c378fcf601333d2684c86eb`
-- **Solution PR:** https://github.com/nsgo-dev/nsgo/pull/7521
+### [Ken501/proxmox-operator] Evict every pod, also when one can't be
+- **Base Commit:** `d0bc8fe75d7d2ee41b626a7821aa645e37630e08`
+- **Solution PR:** https://github.com/Ken501/proxmox-operator/pull/481
 
-### [echocat/caretakerd] Fix `caretakerctl status` returning HTTP 405 and correct CLI exit codes
-- **Base Commit:** `71c822bbba3dc319871eb8d03f5ae7550af9daf1`
-- **Solution PR:** https://github.com/echocat/caretakerd/pull/115
+### [katl-dev/katl] extensions: refuse an image that overrides a base template instance
+- **Base Commit:** `b7f007087b04e0701beb50b09e17ce6e853a197d`
+- **Solution PR:** https://github.com/katl-dev/katl/pull/2125
 
-### [evcc-io/evcc] Alfen, ChargeX, Delta: don't disable enabled charger after restart
-- **Base Commit:** `5b905b3e962a034ac3ee47629649d54c6484aeb7`
-- **Solution PR:** https://github.com/evcc-io/evcc/pull/37710
+### [lantervale/ember] fix(layout): a stretched item keeps its proportions in a flex box that wraps, as in Chrome
+- **Base Commit:** `9084e93bd37a421bc91554c364f2389ab03f9c15`
+- **Solution PR:** https://github.com/lantervale/ember/pull/2237
 
-### [JRpersonal/streborn] fix(remote): the More tab of the phone page no longer scrolls sideways on narrow phones in Spanish, Italian, Polish and Ukrainian
-- **Base Commit:** `3c231005e6430abf5db77a1ddbdda7da67a2615f`
-- **Solution PR:** https://github.com/JRpersonal/streborn/pull/2965
+### [alrayyes/forgejo-mirror-sync] ci: wait for bun-audit before deploying reports
+- **Base Commit:** `21af2ee0962c07e75061e73318ac328754c53984`
+- **Solution PR:** https://github.com/alrayyes/forgejo-mirror-sync/pull/149
 
-### [wake/purdex] fix(profile): onProblem 裡停掉 driver 後不再收到 onInitialSettled（#4484）
-- **Base Commit:** `9316d0af4abe6e96a838e3813a5968eb78002b89`
-- **Solution PR:** https://github.com/wake/purdex/pull/4534
+### [kitproj/go2lean] End the rewrite of literal arguments if one of them does not lift (#1818)
+- **Base Commit:** `d6bbd232b323995f723c3499d9b8d0b891758a60`
+- **Solution PR:** https://github.com/kitproj/go2lean/pull/1819
+
+### [evcc-io/evcc] Network: only resolve single-label .local hostnames using mDNS
+- **Base Commit:** `6f764a08df649df8679b0d93eada0a029cde8b02`
+- **Solution PR:** https://github.com/evcc-io/evcc/pull/37746
+
+### [sharanyashetty013-droid/midsave] fix: exit non-zero when all runs finish before kill
+- **Base Commit:** `aa0e4e680b187ca6fd637ec0f6d871f61a88570b`
+- **Solution PR:** https://github.com/sharanyashetty013-droid/midsave/pull/44
