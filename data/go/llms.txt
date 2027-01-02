@@ -1,30 +1,34 @@
 # Zero-Day Go Evals
-> Uncontaminated bugs merged after 2026-12-31.
+> Uncontaminated bugs merged after 2027-01-01.
 
-### [Ken501/proxmox-operator] Evict every pod, also when one can't be
-- **Base Commit:** `d0bc8fe75d7d2ee41b626a7821aa645e37630e08`
-- **Solution PR:** https://github.com/Ken501/proxmox-operator/pull/481
+### [osscontainertools/kaniko] hint: fix flaky stale package index detection
+- **Base Commit:** `61b989ce1e81b1967ff70ee4dfea5e11aaacb10b`
+- **Solution PR:** https://github.com/osscontainertools/kaniko/pull/1857
 
-### [katl-dev/katl] extensions: refuse an image that overrides a base template instance
-- **Base Commit:** `b7f007087b04e0701beb50b09e17ce6e853a197d`
-- **Solution PR:** https://github.com/katl-dev/katl/pull/2125
+### [human-in-command/visum] fix: exclude drafts and junk mails in JMAP read methods (#1576)
+- **Base Commit:** `97a1d36b331c5c38afba76cbda64f36673c3c7be`
+- **Solution PR:** https://github.com/human-in-command/visum/pull/1587
 
-### [lantervale/ember] fix(layout): a stretched item keeps its proportions in a flex box that wraps, as in Chrome
-- **Base Commit:** `9084e93bd37a421bc91554c364f2389ab03f9c15`
-- **Solution PR:** https://github.com/lantervale/ember/pull/2237
+### [mantoujun12/AstrBot-Go] fix: keep downloads quiet while paused
+- **Base Commit:** `6590cdd6e120d40df7e05fcf55a1977d3890b795`
+- **Solution PR:** https://github.com/mantoujun12/AstrBot-Go/pull/367
 
-### [alrayyes/forgejo-mirror-sync] ci: wait for bun-audit before deploying reports
-- **Base Commit:** `21af2ee0962c07e75061e73318ac328754c53984`
-- **Solution PR:** https://github.com/alrayyes/forgejo-mirror-sync/pull/149
+### [mantoujun12/AstrBot-Go] fix: discard stale skill editor file loads
+- **Base Commit:** `6590cdd6e120d40df7e05fcf55a1977d3890b795`
+- **Solution PR:** https://github.com/mantoujun12/AstrBot-Go/pull/368
 
-### [kitproj/go2lean] End the rewrite of literal arguments if one of them does not lift (#1818)
-- **Base Commit:** `d6bbd232b323995f723c3499d9b8d0b891758a60`
-- **Solution PR:** https://github.com/kitproj/go2lean/pull/1819
+### [mantoujun12/AstrBot-Go] fix: surface session rename dashboard errors
+- **Base Commit:** `6590cdd6e120d40df7e05fcf55a1977d3890b795`
+- **Solution PR:** https://github.com/mantoujun12/AstrBot-Go/pull/362
 
-### [evcc-io/evcc] Network: only resolve single-label .local hostnames using mDNS
-- **Base Commit:** `6f764a08df649df8679b0d93eada0a029cde8b02`
-- **Solution PR:** https://github.com/evcc-io/evcc/pull/37746
+### [katl-dev/katl] katlc: answer node status when the running generation is damaged
+- **Base Commit:** `4278e975a789ce1902550dfbd74c59a8f30c9367`
+- **Solution PR:** https://github.com/katl-dev/katl/pull/2316
 
-### [sharanyashetty013-droid/midsave] fix: exit non-zero when all runs finish before kill
-- **Base Commit:** `aa0e4e680b187ca6fd637ec0f6d871f61a88570b`
-- **Solution PR:** https://github.com/sharanyashetty013-droid/midsave/pull/44
+### [katl-dev/katl] katlc: name the unfinished operation when a plan is refused
+- **Base Commit:** `4372c06874f990702a45373c728709d8e84dcc6c`
+- **Solution PR:** https://github.com/katl-dev/katl/pull/2302
+
+### [katl-dev/katl] configapply: say why a unit did not start
+- **Base Commit:** `4372c06874f990702a45373c728709d8e84dcc6c`
+- **Solution PR:** https://github.com/katl-dev/katl/pull/2301

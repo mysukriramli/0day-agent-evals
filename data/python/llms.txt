@@ -1,38 +1,30 @@
 # Zero-Day Python Evals
-> Uncontaminated bugs merged after 2026-12-31.
+> Uncontaminated bugs merged after 2027-01-01.
 
-### [iller7/type-as-you-speak] fix: complete the failure-line migration lifecycle missed
-- **Base Commit:** `515e4fd160e8fc3f62d9c93ffe4b310b83a7bd6c`
-- **Solution PR:** https://github.com/iller7/type-as-you-speak/pull/1141
+### [andrewbolster/bolster] fix: stop the calendar year rollover breaking loaders and tests
+- **Base Commit:** `4d8de8459b4ac4f0343aa5761364d3a08777b5d0`
+- **Solution PR:** https://github.com/andrewbolster/bolster/pull/2581
 
-### [HKUDS/DeepTutor] fix(notebook): type the DOCX equation wrapper path for mypy
-- **Base Commit:** `f86a5ed2880c0d9afc58ec3848f200d128d6bcd2`
-- **Solution PR:** https://github.com/HKUDS/DeepTutor/pull/4250
+### [pytorch/tensordict] [BugFix] Compiled log_prob and get_dist run the network of a nested last sequence
+- **Base Commit:** `4c3267d2ca038eb2d4befc8cb30681c32a2f17cb`
+- **Solution PR:** https://github.com/pytorch/tensordict/pull/4459
 
-### [Fuzzy-Team/Fuzzy-Macro] [Fix] Don't mistake the Instant Converter for a field booster
-- **Base Commit:** `91ed77aa76ea368929b787e6cde446c4112f0338`
-- **Solution PR:** https://github.com/Fuzzy-Team/Fuzzy-Macro/pull/1227
+### [hdigital/parlgov-web] Fix rounding of vote shares
+- **Base Commit:** `0ae5df6ceee75fc65b2509dadbd0bd50d2bb62d9`
+- **Solution PR:** https://github.com/hdigital/parlgov-web/pull/117
 
-### [pyTooling/pyTooling.Sphinx] Errors of directives and pages of reports, when Sphinx reads documents in parallel
-- **Base Commit:** `2bd94a6217c3ba609bb2196ff497cb87c9304e4a`
-- **Solution PR:** https://github.com/pyTooling/pyTooling.Sphinx/pull/187
+### [momir64/docker-hub] [UI-01] Fixes from cross-testing
+- **Base Commit:** `44cd39b5326ceb40e00edde66d9cfde859f203d2`
+- **Solution PR:** https://github.com/momir64/docker-hub/pull/66
 
-### [HKUDS/DeepTutor] fix(practice): resolve choice labels before matching option text
-- **Base Commit:** `56da57427326408203f5f7cc14f1ffea7493f863`
-- **Solution PR:** https://github.com/HKUDS/DeepTutor/pull/4112
+### [pyinfra-dev/pyinfra] fix(facts.pipx): parse PEP 440 epoch, dev and local versions
+- **Base Commit:** `b6439b1b02114facd7227323ab4e57db4dee0c48`
+- **Solution PR:** https://github.com/pyinfra-dev/pyinfra/pull/2379
 
-### [converge-ai-labs/agent-foundation] fix(service): use supported endpoints and auth for Remote MCP presets
-- **Base Commit:** `f3b4030b93243e146be9d493025e084df965312a`
-- **Solution PR:** https://github.com/converge-ai-labs/agent-foundation/pull/2676
+### [momir64/docker-hub] [ACC-01] Fixes from cross-testing
+- **Base Commit:** `44cd39b5326ceb40e00edde66d9cfde859f203d2`
+- **Solution PR:** https://github.com/momir64/docker-hub/pull/67
 
-### [HKUDS/DeepTutor] fix(memory): share one robust JSON extractor across consolidator parsers
-- **Base Commit:** `ab8a689c387d18c0395d38468b9b212f22c2eee6`
-- **Solution PR:** https://github.com/HKUDS/DeepTutor/pull/4172
-
-### [xorbitsai/xagent] fix(model): limit sequential Auto retries only when a later candidate fits
-- **Base Commit:** `dacbf2626a2116f360ac60d049661349cfb9067b`
-- **Solution PR:** https://github.com/xorbitsai/xagent/pull/4496
-
-### [sktime/skpro] [BUG] `EmpiricalCoverage` excludes interval endpoints
-- **Base Commit:** `e788872c134eaa4eb012d0780750796451a710c0`
-- **Solution PR:** https://github.com/sktime/skpro/pull/1516
+### [fishinitself/mycenter] A recap's task is settled when first told; only the latest search answer is kept
+- **Base Commit:** `181291fdd5ba352339f30f50e4742087bf333ee8`
+- **Solution PR:** https://github.com/fishinitself/mycenter/pull/854

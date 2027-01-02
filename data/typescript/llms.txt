@@ -1,14 +1,58 @@
 # Zero-Day Typescript Evals
-> Uncontaminated bugs merged after 2026-12-31.
+> Uncontaminated bugs merged after 2027-01-01.
 
-### [Map1en/VRCX-0] fix(feed): keep loading older rows after a column changes mid-load
-- **Base Commit:** `4cb0e5a11996ce70950dbbe74c41f891553122dc`
-- **Solution PR:** https://github.com/Map1en/VRCX-0/pull/683
+### [efrizalde/koko] [mobile] fix(usage): an unreadable reset time must not read NaNd NaNh
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2560
 
-### [vibest-dev/vibest] fix(inbox): do not start the quiet window when a user-created automation fires
-- **Base Commit:** `dba0c61ca35922cf74c545a5188a6a2c657aa3b7`
-- **Solution PR:** https://github.com/vibest-dev/vibest/pull/2149
+### [efrizalde/koko] [daemon] fix(preview): refuse the Alibaba metadata address in probes
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2559
 
-### [404-PF/git-broom] Stop counting unbounded quantifiers toward the ticket pattern limit
-- **Base Commit:** `0fc0744f38b77e44f96e430bad85cdea0d0a6012`
-- **Solution PR:** https://github.com/404-PF/git-broom/pull/514
+### [efrizalde/koko] [mobile] fix(tools): a missing variable must not leave Check offered
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2558
+
+### [efrizalde/koko] [desktop] fix(diff): keep removed and added lines that look like file headers
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2557
+
+### [efrizalde/koko] [daemon] fix(preview): a malformed range on an empty file must not read as unsatisfiable
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2556
+
+### [efrizalde/koko] [mobile] fix(side-chat): a blank saved operation id must not block a fresh start
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2555
+
+### [efrizalde/koko] [desktop] fix(file-find): keep a $0 replacement literal
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2554
+
+### [efrizalde/koko] [mobile] fix(tools): an unknown MCP server status must not read as waiting to start
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2549
+
+### [efrizalde/koko] [store] fix(tokens): one damaged token id must not keep the rest active
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2548
+
+### [efrizalde/koko] [desktop] fix(kit): speak segmented count and unavailable reason
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2547
+
+### [efrizalde/koko] [store] fix(broker): one damaged loan record must not block the rest
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2546
+
+### [efrizalde/koko] [mobile] fix(turn-footer): an unknown ending must not read as a turn limit
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2545
+
+### [efrizalde/koko] [desktop] fix(kit): speak the radio row description with its title
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2544
+
+### [efrizalde/koko] [mobile] fix(status): an unknown status must not crash the task rows
+- **Base Commit:** `4dcaca7d27cb1a14bde82e59d8db4e7be95eefda`
+- **Solution PR:** https://github.com/efrizalde/koko/pull/2542
